@@ -72,4 +72,8 @@ Your local `.academy/` folder holds a plan, a checkpoint and one Markdown record
 
 **Current scope · 0.1.** A Markdown protocol, sample lessons and optional checks. Behavior depends on your host and model. The automated checks validate records and repository structure. Independent evaluations across all named hosts are still pending.
 
+## License
+
+SenPai Academy is licensed under the [Apache License 2.0](LICENSE) (SPDX `Apache-2.0`). This covers the code, agent instructions, teaching materials, examples, documentation and artwork in this repository.
+
 <p align="center"><img src="assets/logo.png" width="104" alt="An open book bound in chains with a red bookmark"></p>
