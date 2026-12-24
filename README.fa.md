@@ -2,36 +2,117 @@
   <img src="assets/banner.png" width="100%" alt="سنپای آکادمی، سازگار با Obsidian">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <strong>فارسی</strong> · <a href="examples/obsidian/Home.md">دیدن دوره‌ها</a> · <a href="OBSIDIAN.md">راهنمای Obsidian</a> · <a href="SPEC.md">مشخصات پروژه</a></p>
+<p align="center">
+  <a href="README.md">English</a> · <strong>فارسی</strong> &nbsp; / &nbsp;
+  <a href="#start">شروع سریع</a> ·
+  <a href="https://matinsenpai.github.io/senpai-academy/fa.html">پخش ویدئو</a> ·
+  <a href="examples/obsidian/Home.md">دوره‌های نمونه</a> ·
+  <a href="OBSIDIAN.md">Obsidian</a> ·
+  <a href="SPEC.md">ساختار پروژه</a>
+</p>
 
-# سنپای آکادمی
+<h1 align="center">با ایجنت خودت، دانشگاهت رو بساز.</h1>
 
-**با ایجنت خودت، دانشگاهت رو بساز.**
+**سنپای آکادمی** ایجنتی رو که همین حالا داری به مدرس شخصی‌ت تبدیل می‌کنه. بگو چی می‌خوای یاد بگیری، یه تمرین کوتاه انجام بده و هر وقت گیر کردی سرنخ بگیر. درس‌ها توی فایل‌های Markdown می‌مونن و با عوض کردن ایجنت می‌تونی از همون‌جا ادامه بدی.
 
-صبح ژاپنی تمرین کن، عصر سراغ Rust برو و آخر هفته همون تمرین نیمه‌کارهٔ طراحی رو ادامه بده. هر دوره درس‌ها، اشتباه‌ها و برنامهٔ مرور خودش رو داره. همه‌شون رو می‌تونی یک‌جا توی **Obsidian** ببینی.
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/fa.html"><img src="assets/preview.gif" width="512" alt="پیش‌نمایش موج کاغذ، یادگیری ژاپنی، هفت نقش آموزشی و مرور درس در Obsidian."></a>
+</p>
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/fa.html"><strong>▶ تماشای موج کاغذ · ۲۹ ثانیه</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">دانلود 1080p</a> &nbsp; · &nbsp;
+  <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip">دانلود دفتر نمونه</a>
+</p>
 
-برای شروع، ایجنتی که بتونه فایل‌های Markdown رو بخونه کافیه. نیازی به نصب افزونه یا ساخت حساب آکادمی نداری.
+<a id="start"></a>
 
-## با یه سؤال شروع کن
+## اولین درس رو شروع کن
 
-[فایل زیپ پروژه](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) رو بگیر و از حالت فشرده خارج کن. اگه Git داری، این دو دستور رو بزن.
+۱. [فایل پروژه](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) رو بگیر و از حالت فشرده خارج کن.
+
+۲. همون پوشه رو توی **Claude Code**، **OpenCode**، **Hermes**، **OpenMausBot** یا هر ایجنتی که Markdown می‌خونه باز کن. [راهنمای راه‌اندازی](adapters/README.md)
+
+۳. یکی از پیام‌های زیر رو کپی کن. هدف، زبان و زمان رو به سلیقهٔ خودت تغییر بده.
+
+<details>
+<summary>راه‌اندازی با Git و OpenCode</summary>
 
 ```sh
-git clone https://github.com/MatinSenPai/senpai-academy.git
+git clone --single-branch https://github.com/MatinSenPai/senpai-academy.git
 cd senpai-academy
+opencode
 ```
 
-ایجنتت رو توی همین پوشه باز کن. اگه OpenCode نصب داری، دستور `opencode` رو اجرا کن. با `/models` مدل رو انتخاب کن. اگه دنبال گزینهٔ رایگانی، از بین مدل‌های موجود اون‌هایی رو ببین که برچسب Free دارن.
+دستور آخر به نصب OpenCode نیاز داره. با `/models` مدل دلخواهت رو انتخاب کن. اگه دنبال مدل رایگانی، برچسب Free رو بین گزینه‌های موجود بررسی کن. خود آکادمی حساب یا افزونه نمی‌خواد.
 
-این پیام رو امتحان کن.
+</details>
 
-> فایل AGENTS.md رو بخون. امروز ۱۵ دقیقه وقت دارم. برای سفر بهم ژاپنی یاد بده. یه موقعیت توی ایستگاه قطار طراحی کن و منتظر جوابم بمون. توضیحات رو فارسی بده. درس‌هام رو توی Academy/Courses/japanese ذخیره کن و فهرست Obsidian رو هم به‌روز نگه دار.
+**ژاپنی برای سفر**
 
-مثلاً توی جملهٔ زیر باید بین に و で انتخاب کنی.
+```text
+فایل AGENTS.md رو بخون. امروز ۱۵ دقیقه وقت دارم. برای سفر بهم ژاپنی یاد بده.
+یه موقعیت توی ایستگاه قطار طراحی کن و منتظر جوابم بمون. توضیحات رو فارسی بده.
+درس‌هام رو توی Academy/Courses/japanese ذخیره کن و فهرست Obsidian رو به‌روز نگه دار.
+```
 
-> 券売機は駅＿あります。
+<details>
+<summary><strong>یه موضوع دیگه انتخاب کن</strong> · برنامه‌نویسی، طراحی، فرانسوی یا موضوع دلخواه</summary>
 
-اول حدس بزن و دلیل انتخابت رو بگو. بعد [درس ژاپنی](examples/obsidian/Courses/japanese/sessions/0001.md#reflection) رو باز کن.
+**Rust** · قبل از اجرای کد نتیجه رو پیش‌بینی کن.
+
+```text
+فایل AGENTS.md رو بخون. توی ۱۰ دقیقه مفهوم مالکیت در Rust رو بهم یاد بده.
+یه تابع کوتاه نشونم بده تا حدس بزنم بعد از فراخوانی هنوز می‌تونم رشته رو چاپ کنم یا نه.
+قبل از راهنمایی دلیلم رو بپرس. دوره رو توی Academy/Courses/rust نگه دار.
+```
+
+**طراحی** · کاری کن که اطلاعات روی پوستر راحت‌تر به چشم بیاد.
+
+```text
+فایل AGENTS.md رو بخون. با تمرین ساخت پوستر یه کارگاه، سلسله‌مراتب بصری رو بهم یاد بده.
+تیتر، ساعت و مکان رو بده تا فقط با فاصله‌گذاری گروه‌بندی‌شون کنم.
+انتخاب‌هام رو نقد کن و این دوره رو توی Academy/Courses/design ذخیره کن.
+```
+
+**فرانسوی** · محل قرار رو با یک پیام عوض کن.
+
+```text
+فایل AGENTS.md رو بخون. به فرانسوی جایی رو برای قرار پیشنهاد بده و منتظر جوابم بمون.
+ازم بخواه جای دیگه‌ای پیشنهاد بدم. اگه گیر کردم یه سرنخ بده.
+این دوره رو جدا توی Academy/Courses/french ذخیره کن.
+```
+
+**موضوع دلخواه** · جاهای خالی رو پر کن. درس اول توی چت می‌مونه.
+
+```text
+فایل AGENTS.md رو بخون. می‌خوام [مهارت] رو یاد بگیرم تا بتونم [هدف مشخص].
+به زبان [زبان دلخواه] درس بده. امروز [تعداد دقیقه] وقت دارم.
+یه تمرین کوچیک بده و منتظر جوابم بمون. قبل از ذخیره ازم اجازه بگیر.
+```
+
+</details>
+
+## همین‌جا یه درس رو امتحان کن
+
+می‌خوای به دوستت بگی دستگاه بلیت کجاست. جای خالی رو با **に** پر می‌کنی یا **で**؟
+
+### 券売機は駅＿あります。
+
+<details>
+<summary>یه سرنخ بده</summary>
+
+به فعل **あります** نگاه کن. داری می‌گی یه چیز کجا قرار داره یا کسی کجا کاری انجام می‌ده؟
+
+</details>
+
+<details>
+<summary>جواب و دلیلش رو ببین</summary>
+
+**券売機は駅にあります。** دستگاه بلیت توی ایستگاهه. اینجا **に** جای دستگاه رو نشون می‌ده. توی جملهٔ **駅で切符を買います** داری توی ایستگاه بلیت می‌خری. این بار **で** محل انجام کار رو مشخص می‌کنه.
+
+حالا با [نقشهٔ کتابخانه](examples/obsidian/Courses/japanese/sessions/0002.md#reflection) دوباره امتحان کن. اگه از سرنخ استفاده کردی، جواب اول به‌عنوان تمرین با کمک ثبت می‌شه.
+
+</details>
 
 ## همهٔ دوره‌ها در یک دفتر
 
@@ -44,7 +125,7 @@ cd senpai-academy
 | [Rust](examples/obsidian/Courses/rust/Overview.md) | [قرض گرفتن متن](examples/obsidian/Courses/rust/sessions/0001.md#reflection) | [تمرین نیمه‌کاره رو ادامه بده](examples/obsidian/Courses/rust/NEXT.md) |
 | [فرانسوی](examples/obsidian/Courses/french/Overview.md) | [تغییر محل قرار](examples/obsidian/Courses/french/sessions/0001.md#reflection) | جای دیگه‌ای رو پیشنهاد بده |
 
-برای دیدن دمو پیش از شروع، از پوشهٔ `examples/obsidian` در جای خصوصی یک کپی بگیر و همون کپی رو به‌عنوان Vault باز کن. هر پنج درس نمونه ساختگی‌ان. تمرین شخصی رو توی پوشهٔ نمونه‌ها ذخیره نکن.
+[دفتر نمونه](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip) رو از حالت فشرده خارج کن و پوشهٔ `Academy` داخلش رو توی Obsidian باز کن. پنج درس ساختگی برای تمرین داره. این کپی رو از یادداشت‌های شخصی‌ت جدا نگه دار.
 
 ## وقتی گیر می‌کنی چه اتفاقی می‌افته؟
 
@@ -59,6 +140,17 @@ cd senpai-academy
 
 یک ایجنت می‌تونه هر [هفت نقش آموزشی](teaching/ROLES.md) رو داشته باشه. اگه محیطت اجازه بده، بازبین جدا هم می‌تونه در ارزیابی کمک کنه.
 
+## وسط تمرین ایجنت رو عوض کن
+
+از ایجنت اول بخواه تمرین رو متوقف کنه و وضعیتش رو نگه داره. بعد **همون پوشهٔ پروژه** رو با ایجنت بعدی باز کن و برای دورهٔ Rust این پیام رو بده.
+
+```text
+فایل AGENTS.md و یادداشت ادامهٔ دورهٔ Rust رو بخون. داشتم به چه سؤالی جواب می‌دادم؟
+بگو چه سرنخ‌هایی گرفته بودم و نوبت مرور چیه. منتظر جوابم بمون.
+```
+
+[برنامه](examples/obsidian/Courses/rust/PROFILE.md) · [درس کامل](examples/obsidian/Courses/rust/sessions/0001.md) · [تمرین نیمه‌کاره](examples/obsidian/Courses/rust/NEXT.md) · [صف مرور](examples/obsidian/Courses/rust/Overview.md#review)
+
 ## یادداشت‌هات کجا می‌مونن؟
 
 با اجازهٔ تو، ایجنت نوشته‌ها رو داخل `Academy/` نگه می‌داره. برای تغییر سیستم یا ایجنت، بعد از توقف درس همین پوشه رو خصوصی منتقل کن. گرفتن نسخهٔ تازه از GitHub یادداشت‌هات رو منتقل نمی‌کنه. اگه از نسخهٔ قبلی استفاده می‌کردی، می‌تونی [یک کپی از دورهٔ قدیمی بگیری](OBSIDIAN.md#already-using-version-01).
@@ -70,3 +162,17 @@ cd senpai-academy
 ## مجوز
 
 سنپای آکادمی پروژه‌ای مستقل با [مجوز Apache-2.0](LICENSE) است. نشان‌های تجاری متعلق به صاحبان خودشون هستن.
+
+---
+
+<p align="center">
+  <img src="assets/logo.png" width="74" alt="Matin SenPai"><br>
+  <strong>Matin SenPai · 先輩</strong><br>
+  <a href="https://matinsenpai.com/">Website</a> ·
+  <a href="https://www.youtube.com/@Matin_SenPai">YouTube</a> ·
+  <a href="https://t.me/MatinSenPaii">Telegram</a> ·
+  <a href="https://www.instagram.com/matinsenpai">Instagram</a> ·
+  <a href="https://x.com/MatinSenPai">X</a> ·
+  <a href="https://linktr.ee/matinsenpai">Linktree</a><br>
+  <a href="mailto:senpaimatin@gmail.com">senpaimatin@gmail.com</a>
+</p>

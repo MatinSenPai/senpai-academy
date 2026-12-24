@@ -33,9 +33,28 @@ class Package(unittest.TestCase):
                 target = "".join(target).split("#", 1)[0]
                 if not target or target.startswith("https://"):
                     continue
+                if target.startswith("mailto:"):
+                    self.assertRegex(target, r"^mailto:[^@\s?]+@[^@\s?]+\.[^@\s?]+$", name)
+                    continue
                 dest = (doc.parent / target).resolve()
                 self.assertIn(ROOT, dest.parents, name)
                 self.assertTrue(dest.is_file(), f"{name} -> {target}")
+
+    def test_demo_links_match_across_languages(self):
+        def destinations(name):
+            body = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn('src="assets/preview.gif"', body)
+            self.assertIn('id="start"', body)
+            self.assertEqual(body.count("<details>"), body.count("</details>"))
+            links = set(re.findall(r'href="([^"]+)"', body))
+            self.assertTrue(any(link.endswith(".mp4") for link in links))
+            self.assertTrue(any(link.startswith("mailto:") for link in links))
+            return {url for url in links if url.startswith(("https://", "mailto:"))
+                    and "github.io/" not in url}
+
+        self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
+        with (ROOT / "assets/preview.gif").open("rb") as stream:
+            self.assertIn(stream.read(6), (b"GIF89a", b"GIF87a"))
 
     def test_entry_points(self):
         for name in ("CLAUDE.md", "GEMINI.md", "README.md", "README.fa.md"):

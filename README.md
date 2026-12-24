@@ -3,34 +3,114 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.fa.md">فارسی</a> ·
-  <a href="examples/obsidian/Home.md">Explore the vault</a> ·
-  <a href="OBSIDIAN.md">Obsidian setup</a> ·
+  <strong>English</strong> · <a href="README.fa.md">فارسی</a> &nbsp; / &nbsp;
+  <a href="#start">Quick start</a> ·
+  <a href="https://matinsenpai.github.io/senpai-academy/">Watch</a> ·
+  <a href="examples/obsidian/Home.md">Sample courses</a> ·
+  <a href="OBSIDIAN.md">Obsidian</a> ·
   <a href="SPEC.md">Protocol</a>
 </p>
 
-# SenPai Academy
+<h1 align="center">Bring your own agent. Build your own university.</h1>
 
-**Bring your own agent. Build your own university.**
+**SenPai Academy** turns the AI agent you already use into a tutor. Ask it to teach you a skill, try a short exercise and get a hint when you need one. Your lessons live in Markdown, so you can switch agents without starting over.
 
-Learn Japanese at breakfast, debug Rust after work and pick up a design exercise over the weekend. Your AI tutor remembers where you paused in each course through Markdown notes you control.
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/"><img src="assets/preview.gif" width="512" alt="Paper Wave preview. Learn Japanese, meet the seven teaching roles and review a lesson in Obsidian."></a>
+</p>
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/"><strong>▶ Watch Paper Wave · 29 seconds</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">Download 1080p</a> &nbsp; · &nbsp;
+  <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip">Try the Obsidian vault</a>
+</p>
 
-**Agent native · Obsidian compatible · No required plugins or packages**
+<a id="start"></a>
 
-## Start with one question
+## Start a lesson
 
-[Download the ZIP](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and extract it, or clone the project.
+1. [Download the project](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and unzip it, or use Git.
+2. Open that folder in **Claude Code**, **OpenCode**, **Hermes**, **OpenMausBot** or another agent that can read Markdown. [Find your setup](adapters/README.md).
+3. Copy a prompt below. Change the goal, language and time to fit your day.
+
+<details>
+<summary>Clone with Git and start OpenCode</summary>
 
 ```sh
-git clone https://github.com/MatinSenPai/senpai-academy.git
+git clone --single-branch https://github.com/MatinSenPai/senpai-academy.git
 cd senpai-academy
+opencode
 ```
 
-Open your agent in that folder. If you already have OpenCode, run `opencode`. Use `/models` to select an available model. Paste this prompt or change the goal.
+The last command needs OpenCode installed. Use `/models` to choose an available model. Look for a free option if cost matters. Academy itself needs no account or plugins.
 
-> Read AGENTS.md. I have 15 minutes. Teach me Japanese for a trip. Give me a station scenario and wait for my answer. Keep my lessons in Academy/Courses/japanese and update my Obsidian index.
+</details>
 
-A first exercise might be **券売機は駅＿あります。** Which particle fits, に or で? What does the verb tell you? [See the lesson](examples/obsidian/Courses/japanese/sessions/0001.md#reflection) after you try.
+**Japanese for a trip**
+
+```text
+Read AGENTS.md. I have 15 minutes. Teach me Japanese for a trip.
+Give me a station scenario and wait for my answer.
+Save my lessons in Academy/Courses/japanese and update the Obsidian index.
+```
+
+<details>
+<summary><strong>Pick a different subject</strong> · Rust, design, French or your own goal</summary>
+
+**Rust** · Predict what happens before running the code.
+
+```text
+Read AGENTS.md. Teach me Rust ownership in 10 minutes.
+Show me a tiny function and let me predict whether the caller can still print a string.
+Ask why before giving a hint. Keep this course in Academy/Courses/rust.
+```
+
+**Design** · Make the information on a poster easier to scan.
+
+```text
+Read AGENTS.md. Teach me visual hierarchy through a workshop poster.
+Give me a title, time and venue. Let me group them with spacing alone.
+Review my choices and save this course in Academy/Courses/design.
+```
+
+**French** · Change a plan in a text message.
+
+```text
+Read AGENTS.md. Suggest a meeting place in French and wait for my reply.
+Ask me to suggest a different place. Give one hint if I get stuck.
+Save this course separately in Academy/Courses/french.
+```
+
+**Any subject** · Replace the brackets. Keep the first lesson in chat.
+
+```text
+Read AGENTS.md. I want to learn [skill] so I can [specific outcome].
+Teach me in [language]. I have [minutes] today.
+Give me one small task and wait. Ask before saving anything.
+```
+
+</details>
+
+## Try a lesson right here
+
+You want to tell a friend where the ticket machine is. Which particle fits, **に** or **で**?
+
+### 券売機は駅＿あります。
+
+<details>
+<summary>Give me one hint</summary>
+
+Look at **あります**. Are you saying where something exists or where someone performs an action?
+
+</details>
+
+<details>
+<summary>Check my reasoning</summary>
+
+**券売機は駅にあります。** The ticket machine is at the station. In this pattern, **に** marks where something exists. In **駅で切符を買います**, you buy a ticket at the station. Here **で** marks where the action happens.
+
+Try it again with [a map at the library](examples/obsidian/Courses/japanese/sessions/0002.md#reflection). If you needed the hint, the first answer counts as assisted practice.
+
+</details>
 
 ## One vault, four subjects
 
@@ -43,7 +123,7 @@ Open the **Academy** folder with **Open folder as vault** in Obsidian. Start at 
 | [Rust](examples/obsidian/Courses/rust/Overview.md) | [Borrow a title](examples/obsidian/Courses/rust/sessions/0001.md#reflection) | [Resume the paused prediction](examples/obsidian/Courses/rust/NEXT.md) |
 | [Français · French](examples/obsidian/Courses/french/Overview.md) | [A change of plans](examples/obsidian/Courses/french/sessions/0001.md#reflection) | Change the meeting point |
 
-These five lessons are fictional. [Open a copy of the demo](OBSIDIAN.md#try-it-before-taking-a-lesson) before starting your own course. You can also stay in your editor or [use plain chat](adapters/README.md).
+[Download the sample vault](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip), extract it and open the included `Academy` folder in Obsidian. The [five fictional lessons](examples/obsidian/Home.md) are ready to explore. Keep this copy separate from your own notes. You can also [study in plain chat](adapters/README.md).
 
 ## One hint at a time
 
@@ -57,6 +137,17 @@ The Mentor waits for your attempt. Ask for a nudge and the first hint is a quest
 - **Change the teaching.** Each participating teacher records one thing to try differently. The next lesson tests whether it helped.
 
 One agent can cover [seven roles](teaching/ROLES.md). A host with delegation can involve a separate reviewer. Solo reviews stay labeled. See [three conversations](examples/README.md) or start from [five course ideas](teaching/SUBJECTS.md).
+
+## Switch agents mid-exercise
+
+Pause in the first agent. Open the **same project folder** in the next one and try this with your Rust course.
+
+```text
+Read AGENTS.md and my Rust checkpoint. What question was I answering?
+Tell me which hints I used and what is due for review. Wait for my attempt.
+```
+
+[Plan](examples/obsidian/Courses/rust/PROFILE.md) · [Completed lesson](examples/obsidian/Courses/rust/sessions/0001.md) · [Paused exercise](examples/obsidian/Courses/rust/NEXT.md) · [Review queue](examples/obsidian/Courses/rust/Overview.md#review)
 
 ## Keep your learning history
 
@@ -78,4 +169,16 @@ The [entry point](AGENTS.md) and [playbook](teaching/PLAYBOOK.md) work as Markdo
 
 SenPai Academy uses the [Apache License 2.0](LICENSE). Third-party trademarks belong to their owners. SenPai Academy is an independent project.
 
-<p align="center"><img src="assets/logo.png" width="90" alt="SenPai brush mark"></p>
+---
+
+<p align="center">
+  <img src="assets/logo.png" width="74" alt="Matin SenPai"><br>
+  <strong>Matin SenPai · 先輩</strong><br>
+  <a href="https://matinsenpai.com/">Website</a> ·
+  <a href="https://www.youtube.com/@Matin_SenPai">YouTube</a> ·
+  <a href="https://t.me/MatinSenPaii">Telegram</a> ·
+  <a href="https://www.instagram.com/matinsenpai">Instagram</a> ·
+  <a href="https://x.com/MatinSenPai">X</a> ·
+  <a href="https://linktr.ee/matinsenpai">Linktree</a><br>
+  <a href="mailto:senpaimatin@gmail.com">senpaimatin@gmail.com</a>
+</p>
