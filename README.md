@@ -13,13 +13,23 @@
 
 <h1 align="center">Bring your own agent. Build your own university.</h1>
 
-**SenPai Academy** turns the AI agent you already use into a tutor. Ask it to teach you a skill, try a short exercise and get a hint when you need one. Your lessons live in Markdown, so you can switch agents without starting over.
+**Learn anything with your own AI agent.** Ask for a short exercise, try it and take a hint if you need one. SenPai Academy keeps each course in its own Markdown folder so you can switch agents and pick up where you left off.
 
 <p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/"><img src="assets/preview.gif" width="512" alt="Paper Wave preview. Learn Japanese, meet the seven teaching roles and review a lesson in Obsidian."></a>
+  <strong><a href="examples/obsidian/Courses/rust/Overview.md">Rust</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/design/Overview.md">Design</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/japanese/Overview.md">Japanese</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/french/Overview.md">French</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/">
+    <picture>
+      <source type="image/webp" srcset="assets/paper-wave.webp">
+      <img src="assets/preview.gif" width="736" alt="The complete Paper Wave film with Japanese, design, Rust, seven teaching roles, a handoff between agents and a review in Obsidian.">
+    </picture>
+  </a>
 </p>
 <p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/"><strong>▶ Watch Paper Wave · 29 seconds</strong></a> &nbsp; · &nbsp;
+  <a href="https://matinsenpai.github.io/senpai-academy/"><strong>▶ Play with sound · 29.5 s</strong></a> &nbsp; · &nbsp;
+  <a href="assets/SenPai-Academy-Paper-Wave-v2.mp4">Original MP4 in this repository</a> &nbsp; · &nbsp;
   <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">Download 1080p</a> &nbsp; · &nbsp;
   <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip">Try the Obsidian vault</a>
 </p>
@@ -45,7 +55,7 @@ The last command needs OpenCode installed. Use `/models` to choose an available 
 
 </details>
 
-**Japanese for a trip**
+**One example · Japanese for a trip**
 
 ```text
 Read AGENTS.md. I have 15 minutes. Teach me Japanese for a trip.

@@ -13,13 +13,23 @@
 
 <h1 align="center">با ایجنت خودت، دانشگاهت رو بساز.</h1>
 
-**سنپای آکادمی** ایجنتی رو که همین حالا داری به مدرس شخصی‌ت تبدیل می‌کنه. بگو چی می‌خوای یاد بگیری، یه تمرین کوتاه انجام بده و هر وقت گیر کردی سرنخ بگیر. درس‌ها توی فایل‌های Markdown می‌مونن و با عوض کردن ایجنت می‌تونی از همون‌جا ادامه بدی.
+**با ایجنت خودت هر چیزی یاد بگیر.** یه تمرین کوتاه بخواه، امتحانش کن و اگه لازم شد یه سرنخ بگیر. سنپای آکادمی هر دوره رو توی پوشهٔ جداگانه‌ای از فایل‌های Markdown نگه می‌داره تا حتی با یه ایجنت دیگه از همون‌جا ادامه بدی.
 
 <p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/fa.html"><img src="assets/preview.gif" width="512" alt="پیش‌نمایش موج کاغذ، یادگیری ژاپنی، هفت نقش آموزشی و مرور درس در Obsidian."></a>
+  <strong><a href="examples/obsidian/Courses/rust/Overview.md">Rust</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/design/Overview.md">طراحی</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/japanese/Overview.md">ژاپنی</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/french/Overview.md">فرانسوی</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/fa.html">
+    <picture>
+      <source type="image/webp" srcset="assets/paper-wave.webp">
+      <img src="assets/preview.gif" width="736" alt="فیلم کامل سنپای آکادمی با ژاپنی، طراحی، Rust، هفت نقش آموزشی، جابه‌جایی بین ایجنت‌ها و مرور درس در Obsidian.">
+    </picture>
+  </a>
 </p>
 <p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/fa.html"><strong>▶ تماشای موج کاغذ · ۲۹ ثانیه</strong></a> &nbsp; · &nbsp;
+  <a href="https://matinsenpai.github.io/senpai-academy/fa.html"><strong>▶ پخش با صدا · ۲۹٫۵ ثانیه</strong></a> &nbsp; · &nbsp;
+  <a href="assets/SenPai-Academy-Paper-Wave-v2.mp4">فایل اصلی MP4 در ریپو</a> &nbsp; · &nbsp;
   <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">دانلود 1080p</a> &nbsp; · &nbsp;
   <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip">دانلود دفتر نمونه</a>
 </p>
@@ -47,7 +57,7 @@ opencode
 
 </details>
 
-**ژاپنی برای سفر**
+**یک نمونه از بین دوره‌ها · ژاپنی برای سفر**
 
 ```text
 فایل AGENTS.md رو بخون. امروز ۱۵ دقیقه وقت دارم. برای سفر بهم ژاپنی یاد بده.

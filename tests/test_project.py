@@ -47,7 +47,10 @@ class Package(unittest.TestCase):
             self.assertIn('id="start"', body)
             self.assertEqual(body.count("<details>"), body.count("</details>"))
             links = set(re.findall(r'href="([^"]+)"', body))
-            self.assertTrue(any(link.endswith(".mp4") for link in links))
+            self.assertIn('srcset="assets/paper-wave.webp"', body)
+            self.assertIn("assets/SenPai-Academy-Paper-Wave-v2.mp4", links)
+            self.assertTrue(any(link.startswith("https://") and link.endswith(".mp4")
+                                for link in links))
             self.assertTrue(any(link.startswith("mailto:") for link in links))
             return {url for url in links if url.startswith(("https://", "mailto:"))
                     and "github.io/" not in url}
@@ -55,6 +58,14 @@ class Package(unittest.TestCase):
         self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
         with (ROOT / "assets/preview.gif").open("rb") as stream:
             self.assertIn(stream.read(6), (b"GIF89a", b"GIF87a"))
+
+    def test_film_assets(self):
+        with (ROOT / "assets/paper-wave.webp").open("rb") as stream:
+            header = stream.read(128)
+            self.assertEqual(header[8:12], b"WEBP")
+            self.assertIn(b"ANIM", header)
+        with (ROOT / "assets/SenPai-Academy-Paper-Wave-v2.mp4").open("rb") as stream:
+            self.assertEqual(stream.read(8)[4:], b"ftyp")
 
     def test_entry_points(self):
         for name in ("CLAUDE.md", "GEMINI.md", "README.md", "README.fa.md"):
