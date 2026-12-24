@@ -26,6 +26,9 @@ class Package(unittest.TestCase):
         for name in files:
             doc = ROOT / name
             text = doc.read_text(encoding="utf-8")
+            # Tutorial code samples use paths relative to a future vault.
+            text = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
+            text = re.sub(r"`[^`\n]*`", "", text)
             for target in re.findall(r'\]\(([^) ]+)\)|(?:src|href)="([^"]+)"', text):
                 target = "".join(target).split("#", 1)[0]
                 if not target or target.startswith("https://"):

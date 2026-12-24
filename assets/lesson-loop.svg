@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320"
+     viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">A fractions lesson in four moves</title>
+  <desc id="description">Which is larger, one third or one quarter? The learner guesses one quarter. A hint shows equal pies divided into thirds and quarters. The learner corrects the answer to one third and saves the lesson for review.</desc>
+  <style>
+    text { text-anchor: middle; font-family: Arial, Helvetica, sans-serif; font-weight: 700 }
+    .step { font-family: Menlo, Consolas, monospace; font-size: 22px; letter-spacing: 1.5px }
+    .caption { font-size: 31px; letter-spacing: -0.5px }
+    .ink { stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .trace { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { animation: trace 9s linear infinite; stroke-dasharray: 150 150 }
+      .second { animation-delay: 2s }
+      .third { animation-delay: 4s }
+      .last { animation-delay: 6s }
+      @keyframes trace {
+        0%, 5% { stroke-dashoffset: 150; opacity: 0 }
+        6% { opacity: 1 }
+        18%, 30% { stroke-dashoffset: 0; opacity: 1 }
+        40%, 100% { stroke-dashoffset: 0; opacity: 0 }
+      }
+    }
+  </style>
+
+  <rect width="1200" height="320" rx="18" fill="#0b0a10"/>
+  <g fill="#c6a9ff" class="step" font-family="monospace" font-size="22" font-weight="700" text-anchor="middle">
+    <text class="step" x="150" y="46">01  QUESTION</text>
+    <text class="step" x="450" y="46">02  FIRST TRY</text>
+    <text class="step" x="750" y="46">03  ONE HINT</text>
+    <text class="step" x="1050" y="46" fill="#7af6cc">04  NOTE SAVED</text>
+  </g>
+
+  <!-- Brush lettering. Keep both choices legible before any motion. -->
+  <g fill="#faf8f3">
+    <path d="M56 104 82 78l7 3-5 53 13-2 2 7-45 5 1-7 16-3 5-37-15 13z
+             M46 157q28-8 71-6l-17 3 12 1-63 7z
+             M53 180q15-15 38-9l2 7-18 17c28-1 16 31-4 35q-16 4-24-9l6-6q10 10 23 0 14-14-16-13l3-7 16-16-27 5z"/>
+    <path d="M204 105 232 80l6 1-5 54 15-3-1 8-44 4 2-8 16-1 4-38-16 14z
+             M194 157q32-8 69-5l-20 2 14 2-61 7z
+             M217 169l9 3-19 33 23-3 4-27 10-2-3 28 11-2 2 8-14 3-3 20-10 3 2-22-35 3 1-8z"/>
+    <path d="M59 106 86 76 74 94zM48 159l63-5-50 6zM67 176l30-6-4 2z
+             M205 101l33-25-10 10zM197 161l69-8-26 5zM216 169l-25 43 20-30z"/>
+    <text x="151" y="166" text-anchor="middle" fill="#c6a9ff" font-size="31" font-style="italic">or</text>
+  </g>
+
+  <!-- First guess: a single quarter. -->
+  <g transform="translate(450 157)">
+    <path d="M0 0V-66A66 66 0 0 1 66 0Z" fill="#b28bff"/>
+    <g class="ink" fill="none" stroke="#f8f6f1">
+      <circle r="66" stroke-width="5"/>
+      <path d="M-66 0H66M0-66V66" stroke-width="4"/>
+      <path d="M-68-8Q-62-59-16-69M39 58Q65 40 70 11M-67 22Q-60 48-31 61" stroke-width="1.6"/>
+    </g>
+    <g class="ink" fill="none" stroke="#b28bff" stroke-width="4">
+      <path d="M43-65 49-76M58-54 76-69M70-41 80-44"/>
+    </g>
+  </g>
+
+  <!-- Same radius and orientation, different partitions. -->
+  <g transform="translate(750 157)" stroke="#f8f6f1" stroke-width="4">
+    <path d="M-59 0V-48A48 48 0 0 1-17.431 24Z" fill="#b28bff"/>
+    <path d="M59 0V-48A48 48 0 0 1 107 0Z" fill="#b28bff"/>
+    <g class="ink" fill="none">
+      <circle cx="-59" r="48"/>
+      <circle cx="59" r="48"/>
+      <path d="M-59 0-100.569 24M11 0H59V48"/>
+      <path d="M-105-24Q-90-53-57-51M-22 35Q-8 21-8 3M17-28Q30-51 63-51M96 35Q110 21 110 3" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- A bound page with the corrected fraction and a mint check. -->
+  <g transform="translate(1050 157) rotate(-6)">
+    <g class="ink" fill="none" stroke="#faf8f3">
+      <path d="M-47-62H51Q59-62 59-54V64Q59 72 51 72H-46Q-52 72-52 65" stroke-width="3"/>
+      <rect x="-58" y="-70" width="109" height="134" rx="7" stroke-width="5"/>
+      <path d="M-68-47H-47M-68-15H-47M-68 17H-47M-68 49H-47" stroke-width="6"/>
+    </g>
+    <path fill="#faf8f3" d="M-12-36 9-57 14-55 10-19 23-21 22-15-13-11-11-17 1-19 4-43-10-32z
+                            M-26-4Q-4-7 31-5L18-3 25-2-27 2Z
+                            M-16 12Q-5 6 16 8L17 14 3 24C30 24 11 61-12 49L-17 44-12 39Q-2 49 6 35 9 29-8 30L-7 25 6 15-17 18Z"/>
+    <circle cx="52" cy="48" r="27" fill="#7af6cc" stroke="#0b0a10" stroke-width="5"/>
+    <path d="M40 48 48 56 65 39" class="ink" fill="none" stroke="#0b0a10" stroke-width="5"/>
+  </g>
+
+  <!-- Static strokes retain the full story when motion is disabled. -->
+  <g class="ink" fill="none" stroke-width="3.5">
+    <path d="M278 154Q315 136 355 152L341 141 355 152 338 158
+             M544 158Q582 175 619 156L601 153 619 156 608 169"
+          stroke="#8065b0"/>
+    <path d="M881 153Q918 135 956 152L944 139 956 152 939 157" stroke="#4aa88e"/>
+    <path opacity="0" class="trace" d="M278 154Q315 136 355 152L341 141 355 152 338 158" stroke="#cfb4ff"/>
+    <path opacity="0" class="trace second" d="M544 158Q582 175 619 156L601 153 619 156 608 169" stroke="#cfb4ff"/>
+    <path opacity="0" class="trace third" d="M881 153Q918 135 956 152L944 139 956 152 939 157" stroke="#7af6cc"/>
+    <path opacity="0" class="trace last" d="M1102 155 1109 139M1120 166 1134 156M1129 183 1144 184" stroke="#7af6cc"/>
+  </g>
+  <g fill="#faf8f3" class="caption" font-family="sans-serif" font-size="31" font-weight="700" text-anchor="middle">
+    <text x="150" y="277">Which is larger?</text>
+    <text x="450" y="277">One quarter?</text>
+    <text x="750" y="277">Compare slices.</text>
+    <text x="1050" y="277" fill="#7af6cc">One third wins.</text>
+  </g>
+  <path fill="#7af6cc" d="M943 293Q1028 278 1158 288L1125 289 1145 292Q1067 285 959 295L972 291Z"/>
+</svg>

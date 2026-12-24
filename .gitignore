@@ -19,3 +19,8 @@ __pycache__/
 .venv/
 .coverage
 dist/
+
+# Local study notes, each Obsidian workspace and its trash
+/Academy/
+.obsidian/
+.trash/

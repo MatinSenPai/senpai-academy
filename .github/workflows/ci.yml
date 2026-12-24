@@ -17,3 +17,5 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Inspect fictional course
         run: python3 tools/academy.py tests/fixtures/course
+      - name: Check linked Obsidian example
+        run: python3 tools/vault.py --vault examples/obsidian check

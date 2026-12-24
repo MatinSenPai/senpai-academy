@@ -1,79 +1,81 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="SenPai Academy. Bring your own agent. Build your own university.">
+  <img src="assets/banner.png" width="100%" alt="SenPai Academy · Agent native · Obsidian compatible">
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="README.fa.md">فارسی</a> ·
-  <a href="examples/README.md">Sample lessons</a> ·
-  <a href="SPEC.md">Specification</a> ·
-  <a href="CONTRIBUTING.md">Contribute</a>
+  <a href="examples/obsidian/Home.md">Explore the vault</a> ·
+  <a href="OBSIDIAN.md">Obsidian setup</a> ·
+  <a href="SPEC.md">Protocol</a>
 </p>
 
 # SenPai Academy
 
-Turn a goal into a course you can run in your own AI agent. Practice a skill, get one hint at a time and pick up where you stopped, even if you switch agents.
+**Bring your own agent. Build your own university.**
 
-**The tutor is a set of Markdown instructions.** Your agent reads them and teaches in your language. A private folder can hold your learning plan and evidence. The core needs no package install, hosted backend or separate Academy account. Your agent's own costs and data policies still apply.
+Learn Japanese at breakfast, debug Rust after work and pick up a design exercise over the weekend. Your AI tutor remembers where you paused in each course through Markdown notes you control.
 
-## Try a lesson in two minutes
+**Agent native · Obsidian compatible · No required plugins or packages**
 
-Clone the project or [download the ZIP](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and extract it.
+## Start with one question
+
+[Download the ZIP](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and extract it, or clone the project.
 
 ```sh
 git clone https://github.com/MatinSenPai/senpai-academy.git
 cd senpai-academy
 ```
 
-Open that folder in a workspace agent. Paste this message or replace the goal with your own.
+Open your agent in that folder. If you already have OpenCode, run `opencode`. Use `/models` to select an available model. Paste this prompt or change the goal.
 
-> Read AGENTS.md. I have 15 minutes. I want to ask for prices at a market in Spanish. I can count to a hundred but freeze when I have to speak. Give me one small exercise and wait for my attempt. Ask before saving notes.
+> Read AGENTS.md. I have 15 minutes. Teach me Japanese for a trip. Give me a station scenario and wait for my answer. Keep my lessons in Academy/Courses/japanese and update my Obsidian index.
 
-The first useful response should give you something to try. If the agent cannot read the files, use the [plain chat instructions](adapters/README.md). If you want to test the flow without starting a personal course, try the [fictional checkpoint](tests/fixtures/course/NEXT.md) in read-only mode.
+A first exercise might be **券売機は駅＿あります。** Which particle fits, に or で? What does the verb tell you? [See the lesson](examples/obsidian/Courses/japanese/sessions/0001.md#reflection) after you try.
 
-## What makes a correct answer worth revisiting?
+## One vault, four subjects
 
-> **Learner** · ¿Cuánto cuestan las manzanas? I used the plural because the last word ends in *s*.
->
-> **Mentor** · That question works. Now ask about a single bag of apples, *una bolsa de manzanas*. What controls the verb?
+Open the **Academy** folder with **Open folder as vault** in Obsidian. Start at **Home**. Each course has its own lesson history, open questions, hint levels and review schedule. The agent and Obsidian use the same files.
 
-The learner got the first question right for a reason that might fail on the second. The tutor probes the decision, records how much help was needed and returns to it in a different setting.
+| Explore the [sample vault](examples/obsidian/Home.md) | Open a lesson | Try a next step |
+| --- | --- | --- |
+| [日本語 · Japanese](examples/obsidian/Courses/japanese/Overview.md) | [Two particles, one library](examples/obsidian/Courses/japanese/sessions/0002.md#reflection) | Describe an action in a new place |
+| [Design](examples/obsidian/Courses/design/Overview.md) | [Group text with space](examples/obsidian/Courses/design/sessions/0001.md#reflection) | Fit a longer title |
+| [Rust](examples/obsidian/Courses/rust/Overview.md) | [Borrow a title](examples/obsidian/Courses/rust/sessions/0001.md#reflection) | [Resume the paused prediction](examples/obsidian/Courses/rust/NEXT.md) |
+| [Français · French](examples/obsidian/Courses/french/Overview.md) | [A change of plans](examples/obsidian/Courses/french/sessions/0001.md#reflection) | Change the meeting point |
 
-| Try a worked conversation | Look for |
-| --- | --- |
-| [Spanish at a market](examples/language.md) | How the teacher changes the next lesson after a misleading success |
-| [A poster for a new venue](examples/design.md) | How a solo examiner separates a defensible decision from an unverified claim |
-| [Counting late deliveries in Python](examples/programming.md) | How a new agent resumes a debugging exercise without forgetting a hint |
+These five lessons are fictional. [Open a copy of the demo](OBSIDIAN.md#try-it-before-taking-a-lesson) before starting your own course. You can also stay in your editor or [use plain chat](adapters/README.md).
 
-## How a course works
+## One hint at a time
 
-1. **Pick a destination.** Describe something you want to do independently. The Mentor checks a prerequisite and sketches a route with visible milestones. Start with [five course ideas](teaching/SUBJECTS.md) or invent a subject.
-2. **Make an attempt.** Ask for a nudge when stuck. The [hint ladder](teaching/PLAYBOOK.md#3-give-the-least-help-that-moves-the-learner-forward) starts with a question. A complete answer requires an explicit request.
-3. **Check independence.** A copied answer and an unaided explanation receive different records. An open mistake returns in the next session. Independent successes lengthen the gap between reviews.
-4. **Test a new situation.** Every fourth session, try a combined challenge without hints. The teacher also reviews which explanation helped and what to change.
-5. **Keep the evidence.** With permission, the Mentor saves a short checkpoint. Say “Pause here” to stop or “Read AGENTS.md and resume my pending task” to continue.
+<img src="assets/lesson-loop.svg" width="100%" alt="A learner compares a third and a quarter. Equal-size diagrams help them revise their guess. The tutor saves the lesson for review.">
 
-One agent can perform all [seven teaching roles](teaching/ROLES.md). A host with delegation can ask a separate reviewer to evaluate a submission. A solo review stays labeled as such. You can also add a [teaching skill](skills/README.md).
+The Mentor waits for your attempt. Ask for a nudge and the first hint is a question. Request a full answer and the next independent check uses a fresh task. A correct answer after coaching counts as assisted practice.
 
-## Keep your course portable
+- **Pause and resume.** “Save my attempt. Next time, pick up at the last question.” The next agent can read which clues you already used.
+- **Switch subjects.** “Add French as a separate course.” The Japanese lesson stays exactly where you left it.
+- **Review what matters.** Open errors return next session. Independent successes space out later reviews. Every fourth session brings a combined challenge.
+- **Change the teaching.** Each participating teacher records one thing to try differently. The next lesson tests whether it helped.
 
-Your local `.academy/` folder holds a plan, a checkpoint and one Markdown record per completed session. Move that folder privately to resume elsewhere. A fresh Git clone will not include it. For chat-only learning, request a text handoff instead.
+One agent can cover [seven roles](teaching/ROLES.md). A host with delegation can involve a separate reviewer. Solo reviews stay labeled. See [three conversations](examples/README.md) or start from [five course ideas](teaching/SUBJECTS.md).
 
-**Check your host's privacy settings.** Local files can still be read by your agent and sent to its provider. Git ignore rules are a convenience, not access control. Read [privacy and storage](PRIVACY.md) before sharing a workspace.
+## Keep your learning history
 
-## Explore the project
+With permission, the Mentor saves plain text under `Academy/`. To move between hosts, pause and privately copy that folder. A fresh clone omits it. Already using `.academy/`? [Keep it or import a copy](OBSIDIAN.md#already-using-version-01).
 
-| Task | Start here |
-| --- | --- |
-| Configure a host or switch agents | [Host recipes](adapters/README.md) |
-| Understand the decisions and file format | [SPEC.md](SPEC.md) and [the playbook](teaching/PLAYBOOK.md) |
-| Look at upcoming reviews | [Optional local inspector](tools/README.md) |
-| Test a host's actual tutoring behavior | [Manual acceptance suite](tests/acceptance.md) |
-| Report a problem or improve a lesson | [Contributing](CONTRIBUTING.md) and [security](SECURITY.md) |
+> [!IMPORTANT]
+> Keep personal notes outside the public examples. Git ignore rules do not provide access control. Your agent may send content to its provider. [Read about privacy](PRIVACY.md).
 
-**Current scope · 0.1.** A Markdown protocol, sample lessons and optional checks. Behavior depends on your host and model. The automated checks validate records and repository structure. Independent evaluations across all named hosts are still pending.
+<details>
+<summary><strong>Under the hood · protocol 0.2</strong></summary>
+
+The [entry point](AGENTS.md) and [playbook](teaching/PLAYBOOK.md) work as Markdown. An optional [Python inspector](tools/README.md) checks record structure and review dates. The vault helper builds indexes and protects manual edits. No Academy account or background service is needed. Your agent's own costs, features and data policies still apply.
+
+[Host recipes](adapters/README.md) · [Teaching skills](skills/README.md) · [Acceptance tests](tests/acceptance.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+</details>
 
 ## License
 
-SenPai Academy is licensed under the [Apache License 2.0](LICENSE) (SPDX `Apache-2.0`). This covers the code, agent instructions, teaching materials, examples, documentation and artwork in this repository.
+SenPai Academy uses the [Apache License 2.0](LICENSE). Third-party trademarks belong to their owners. SenPai Academy is an independent project.
 
-<p align="center"><img src="assets/logo.png" width="104" alt="An open book bound in chains with a red bookmark"></p>
+<p align="center"><img src="assets/logo.png" width="90" alt="SenPai brush mark"></p>

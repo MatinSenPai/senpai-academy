@@ -1,4 +1,4 @@
-# SenPai Academy protocol · 0.1
+# SenPai Academy protocol · 0.2
 
 **Status** · First public specification. The teaching contract is plain Markdown. A host supplies the agent, its model and any permission to use files or collaborators. An implementation can follow this document with a text editor. The optional [inspector](tools/README.md) checks record structure and computes review dates.
 
@@ -48,16 +48,30 @@ A pause can last any length of time. A turn, a role handoff and a calendar day d
 
 ## Records
 
-One course per workspace in 0.1. Use a separate folder for another course or learner. All data is plain UTF-8. A course can travel between hosts by privately copying its entire hidden folder. Public examples never become real records.
+A private workspace can hold multiple courses for one learner. Each course has a stable directory ID and independent schedule. Course IDs use lowercase ASCII letters, numbers and single internal hyphens, at most 64 characters. Avoid Windows device names. Display titles can use any language. Use UTF-8. Never combine two learners' records. Keep example data separate.
 
 ```text
-.academy/
-  PROFILE.md
-  NEXT.md
-  sessions/
-    0001.md
-    0002.md
+Academy/
+  Home.md
+  Courses/
+    japanese/
+      Overview.md
+      PROFILE.md
+      NEXT.md
+      sessions/
+        0001.md
+        0002.md
+    rust/
+      Overview.md
+      PROFILE.md
+      NEXT.md
 ```
+
+**Course selection.** Resolve the learner's named course first. Ask when ambiguous. Never carry help, mastery, exam counters or open errors from one course into another. Only the Mentor writes the shared index. Close one course before changing its writer.
+
+**Indexes.** Home links to course overviews and checkpoints. Each overview links to its profile, checkpoint, lessons, reviews and Home. Both are derived views. Neither overrides evidence in the individual records. Use the [vault guide](OBSIDIAN.md) to choose between hand-maintained and generated indexes. A failure to refresh a view does not justify closing the same session twice.
+
+**Compatibility.** A version 0.1 `.academy/` directory remains a valid standalone record with the same PROFILE, NEXT and session format. The optional importer makes a separate copy of the core records and preserves the original. Choose a single active copy. Portable Markdown is the baseline. No Obsidian settings, plugins, shell or database are required.
 
 **Profile.** [PROFILE.md](templates/PROFILE.md) holds learning preferences, the current goal, permissible notes, a milestone list and a role plan. Keep a short history of changes. Record observations separately from self-reports.
 
@@ -72,6 +86,8 @@ One course per workspace in 0.1. Use a separate folder for another course or lea
 | Reflection | Include each active teacher's observation and next experiment here or in Teaching | Reference earlier notes by number when revising a hypothesis |
 
 `Assessment` is one of `practice`, `solo` or `peer`. The latter two mean a completed, evaluated, unaided challenge. Use peer only for a separate reviewer who actually evaluated the attempt. Include provenance in Result. Use practice for a skipped or interrupted exam closed as a regular lesson. An interrupted exam can also remain paused. Restrict skill blocks in an assessment to its unaided attempts.
+
+For new lessons add a short explanation, one example from this session and a retrieval question below `## Reflection`. Link back to `../Overview.md` in vault mode. The structured header stays first. Use relative Markdown links with the file extension. Properties belong on index notes only.
 
 Keep skill names stable across languages. Use one block per skill per session for the latest meaningful attempt, with a summary of earlier help in Reflection. A revised answer to the same question remains the same attempt. An independent rating in that session requires a genuinely fresh problem.
 

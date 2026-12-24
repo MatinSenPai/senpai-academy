@@ -19,10 +19,14 @@ Replace the bracketed parts or just describe your goal. Keep the same workspace 
 
 **Solo first.** A single tutor can run a full course. If the host supports delegation and the learner agrees, have the Mentor send one bounded task to another agent using [the role cards](../teaching/ROLES.md). Use a different context for a blind review. The second agent returns evidence, not changes to shared files. Report the actual mode.
 
+## OpenCode and Obsidian
+
+In the project root launch `opencode`. Use `/models` to choose an available model. Look for an explicitly free option if cost matters. Availability can change. Try “Read AGENTS.md. Start Japanese and keep my notes in Academy/Courses/japanese. Give me one station scenario.” In Obsidian open the resulting `Academy` folder as a vault. See [the complete walkthrough](../OBSIDIAN.md) and [OpenCode's model guide](https://opencode.ai/docs/zen/).
+
 ## Resume in a different host
 
 1. Close or pause with the current writer. Ask for the last completed session number and highest help on the pending task.
-2. Keep the whole project folder or move the hidden `.academy/` directory privately into another copy of this project. Git clones omit ignored notes. Do not merge courses by overwriting a destination.
+2. Keep the whole project folder or move the `Academy/` directory (or legacy `.academy/`) privately into another copy of this project. Git clones omit ignored notes. Do not merge courses by overwriting a destination.
 3. In the new agent say “Read AGENTS.md and my checkpoint. Tell me the pending question, prior hint level and next review. Wait for my attempt.”
 4. Verify those three facts. If one is wrong, compare with the last private session before writing anything. Retire the earlier writer.
 

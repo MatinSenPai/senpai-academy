@@ -16,7 +16,7 @@ A role describes a decision someone has to make. One tutor can handle all seven 
 
 **One agent.** Switch perspectives within the same conversation. A short “I'll review this against the criteria we agreed on” is enough. Never claim a second opinion, independent reviewer or external check occurred. The learner can complete an unaided task even when the same tutor evaluates it. Describe the evaluation accurately.
 
-**Several agents.** Use only the capabilities and permissions the host provides. Agree on a coordinator and the one writer designated by [AGENTS.md](../AGENTS.md). Give each participant one bounded question. Share only the material needed for that decision. Participants return observations to the coordinator. Only the writer updates the shared record in `.academy/`. If a handoff fails, report what remains unchecked and continue with an explicitly labeled solo review when appropriate.
+**Several agents.** Use only the capabilities and permissions the host provides. Agree on a coordinator and the one writer designated by [AGENTS.md](../AGENTS.md). Give each participant one bounded question. Share only the material needed for that decision. Participants return observations to the coordinator. Only the writer updates the shared record in the selected course and refreshes the vault index. If a handoff fails, report what remains unchecked and continue with an explicitly labeled solo review when appropriate.
 
 ## Role cards
 
