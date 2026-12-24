@@ -28,3 +28,5 @@ button[aria-current=true] time{color:#d9b6ff}
 .start:hover{background:var(--ink)}
 footer{border-top:1px solid;padding:21px 0 36px;flex-wrap:wrap}
 @media(max-width:850px){section{display:block}aside{margin-top:23px}#note{min-height:0}nav,.caption{gap:12px;font-size:14px}.links{align-items:start;flex-direction:column;gap:15px}header{gap:6px}.word{font-size:19px}}
+footer{padding-bottom:18px}
+.social{justify-content:center;flex-wrap:wrap;gap:.45em 1.4em;font-size:14px;padding:0 0 2em}

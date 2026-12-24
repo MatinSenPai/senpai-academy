@@ -2,7 +2,7 @@ const video = document.querySelector('video');
 const buttons = Array.from(document.querySelectorAll('button[data-sec]'));
 let current;
 function update() {
-  const section = buttons.filter(b => Number(b.dataset.sec) <= video.currentTime).pop() || buttons[0];
+  const section = buttons.filter(b => Number(b.dataset.sec) <= video.currentTime + 0.001).pop() || buttons[0];
   if (current === section) return;
   if (current) current.removeAttribute('aria-current');
   current = section;
