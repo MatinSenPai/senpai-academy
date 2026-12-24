@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{--ink:#14111b;--violet:#6b21d8;--paper:#fff4e3}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+html:lang(fa) body{font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+main{width:min(92%,1330px);margin:auto}
+header,footer,.caption,.links,nav{display:flex;align-items:center;justify-content:space-between;gap:1.25rem}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--violet)}
+header{padding:clamp(18px,4vh,46px) 0;border-bottom:3px solid;margin-bottom:clamp(24px,5vh,56px)}
+.word{font:italic 1000 clamp(20px,3vw,42px)/1 Arial,sans-serif;letter-spacing:-.075em;text-decoration:none}
+.word b{color:var(--violet);font-weight:inherit}
+nav,.caption,footer{font-size:.92em}
+section{display:grid;grid-template-columns: minmax(0,2.65fr) minmax(290px,1fr);gap:clamp(24px,4vw,70px)}
+video{display:block;width:100%;height:auto;background:var(--ink);aspect-ratio:16/9;box-shadow:6px 6px var(--violet)}
+.caption{margin-top:22px}
+.caption strong,h1,time{font-family:ui-monospace,monospace}
+h1{font-size:1em;margin:0 0 15px}
+html:lang(fa) h1{font-family:inherit}
+#note{margin:14px 0 0;max-width:65ch;min-height:3.3em}
+button{color:inherit;background:transparent;display:flex;align-items:center;gap:17px;cursor:pointer;width:100%;min-height:52px;padding:13px 10px;border:none;border-top:1px solid #342a493b;text-align:start;font:inherit;font-weight:650}
+time{font-size:.84em;color:var(--violet)}
+button:hover{background:#e8d5fa}
+button[aria-current=true]{background:var(--ink);color:var(--paper)}
+button[aria-current=true] time{color:#d9b6ff}
+:focus-visible{outline:3px solid #ab58f5;outline-offset:3px}
+.links{justify-content:flex-start;flex-wrap:wrap;margin:25px 0 36px;font-weight:650}
+.start,.start:hover{padding:11px 22px;background:var(--violet);color:white;text-decoration:none}
+.start:hover{background:var(--ink)}
+footer{border-top:1px solid;padding:21px 0 36px;flex-wrap:wrap}
+@media(max-width:850px){section{display:block}aside{margin-top:23px}#note{min-height:0}nav,.caption{gap:12px;font-size:14px}.links{align-items:start;flex-direction:column;gap:15px}header{gap:6px}.word{font-size:19px}}
