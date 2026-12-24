@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="SenPai Academy · Agent native · Obsidian compatible">
+  <img src="assets/banner.png" width="100%" alt="SenPai Academy · Obsidian compatible">
 </p>
 
 <p align="center">
