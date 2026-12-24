@@ -1,0 +1,19 @@
+name: Check academy
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check protocol, links and privacy defaults
+        run: python3 -m unittest discover -s tests -v
+      - name: Inspect fictional course
+        run: python3 tools/academy.py tests/fixtures/course

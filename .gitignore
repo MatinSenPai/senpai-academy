@@ -1,0 +1,21 @@
+# Local learning data and private agent preferences
+.academy/
+.academy-*/
+.learner/
+*.local.md
+*.local.json
+.env
+.env.*
+*.log
+.claude/
+.codex/
+.gemini/
+.cursor/
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.coverage
+dist/

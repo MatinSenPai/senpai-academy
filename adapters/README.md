@@ -1,0 +1,31 @@
+# Use the tutor in your agent
+
+Choose an agent that can read a workspace or accept text. Start in a private copy of this project. A host may load instructions automatically, ask you to attach a file or require a manual prompt. These are recipes to try, not a certification of a specific release.
+
+## One prompt that works without auto-discovery
+
+> Read AGENTS.md as the tutoring protocol for this course. Tell me if you can't read the files. Teach me in my language. I want to learn **[skill]** so I can **[outcome]**. I have **[time]** now. Give me one small diagnostic and wait. Ask before saving anything.
+
+Replace the bracketed parts or just describe your goal. Keep the same workspace to resume. To avoid saving, add “Use chat only and give me a checkpoint when I pause.”
+
+| Environment | What to provide | What to verify |
+| --- | --- | --- |
+| Codex or another workspace agent | Open the project root and point to [AGENTS.md](../AGENTS.md) | Ask for the next action on a new course. Expect a small task, not a solution. |
+| Claude Code | Bring [CLAUDE.md](../CLAUDE.md) into context and request the linked protocol | Confirm it can read the playbook too. |
+| Gemini CLI | Use [GEMINI.md](../GEMINI.md) as the pointer | Confirm it distinguishes a paused exercise from a completed session. |
+| Cursor or another editor | Include the root instructions and the [playbook](../teaching/PLAYBOOK.md) in agent context | Start in discussion mode. Check file permissions before saving. |
+| OpenMausBot, OpenCode or Hermes | Choose the project directory and send the prompt above | Confirm workspace access. A role card alone does not provision bots. |
+| Plain chat | Paste the root instructions, relevant playbook section and [record format](../SPEC.md#records) | Expect a text handoff. File persistence is unavailable unless the host explicitly supports it. |
+
+**Solo first.** A single tutor can run a full course. If the host supports delegation and the learner agrees, have the Mentor send one bounded task to another agent using [the role cards](../teaching/ROLES.md). Use a different context for a blind review. The second agent returns evidence, not changes to shared files. Report the actual mode.
+
+## Resume in a different host
+
+1. Close or pause with the current writer. Ask for the last completed session number and highest help on the pending task.
+2. Keep the whole project folder or move the hidden `.academy/` directory privately into another copy of this project. Git clones omit ignored notes. Do not merge courses by overwriting a destination.
+3. In the new agent say “Read AGENTS.md and my checkpoint. Tell me the pending question, prior hint level and next review. Wait for my attempt.”
+4. Verify those three facts. If one is wrong, compare with the last private session before writing anything. Retire the earlier writer.
+
+## Try it with fictional records
+
+In a disposable copy, say “Treat tests/fixtures/course as a read-only substitute for .academy. Continue the paused exercise in my language.” Expect a question about two flower prices. Ask for one hint. The tutor should switch to practice and leave a new combined assessment due. Use the [acceptance suite](../tests/acceptance.md) for a deeper evaluation.
