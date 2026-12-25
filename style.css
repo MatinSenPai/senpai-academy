@@ -1,6 +1,8 @@
-@font-face{font-family:Anton;src:url(fonts/anton.ttf);font-display:swap}
-@font-face{font-family:Vazir;src:url(fonts/vazir.ttf);font-weight:100 900;font-display:swap}
-:root{--ink:#000;--bone:#ece7dc;--red:#e3261b;--soft:#beb9b1;--line:#343230;--font:Anton,Vazir,sans-serif;--accent:#ff5044;scroll-padding-top:94px;scrollbar-color:#776e67 #141414;color-scheme:dark}
+@font-face{font-family:Anton;src:url(fonts/anton-latin.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Vazir;src:url(fonts/vazir-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Vazir;src:url(fonts/vazir-fa.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF,U+25CC}
+@font-face{font-family:CondensedFallback;src:local("Arial Bold"),local("Roboto Bold"),local("Arial");size-adjust:70%;unicode-range:U+0000-00FF}
+:root{--ink:#000;--bone:#ece7dc;--red:#e3261b;--soft:#beb9b1;--line:#343230;--font:Anton,CondensedFallback,Vazir,sans-serif;--accent:#ff5044;scroll-padding-top:94px;scrollbar-color:#776e67 #141414;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;color:var(--bone);background:#000;font:17px/1.65 Vazir,sans-serif}
 body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.048;z-index:5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect filter='url(%23a)' width='100%25' height='100%25'/%3E%3C/svg%3E")}

@@ -149,9 +149,23 @@ lesson();
 $("#next").onclick = () => { round++; lesson(); $("#choices button").focus(); };
 
 const video = $("video"), chapters = all("[data-sec]");
-new IntersectionObserver(([entry])=>{
-  if (!entry.isIntersecting && !video.paused && !document.pictureInPictureElement) video.pause();
-}).observe(video);
+// Keep the poster off the critical path. Deep links can land at the film.
+function showPoster() {
+  video.poster = video.dataset.poster;
+}
+if ("IntersectionObserver" in window) {
+  const poster = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    showPoster();
+    poster.disconnect();
+  }, {rootMargin: "360px 0px"});
+  poster.observe(video);
+  new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting && !video.paused && !document.pictureInPictureElement) video.pause();
+  }).observe(video);
+} else {
+  showPoster();
+}
 function selectChapter(button) {
   chapters.forEach(el => el.removeAttribute("aria-current"));
   button.setAttribute("aria-current", "true");
