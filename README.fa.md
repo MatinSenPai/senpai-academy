@@ -18,7 +18,7 @@
 </p>
 
 <p align="center" dir="rtl">
-  <a href="#start"><strong>شروع یادگیری</strong></a> · <a href="#uses">انتخاب موضوع</a> · <a href="#lesson">تمرین همین‌جا</a> · <a href="#watch">تماشای ویدئو</a> · <a href="#notebook">ادامهٔ درس</a> · <a href="#faq">سؤال‌های متداول</a>
+  <a href="#start"><strong>شروع یادگیری</strong></a> · <a href="#uses">انتخاب موضوع</a> · <a href="#lesson">تمرین همین‌جا</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film">▶ ویدئوی فارسی (۵۸ ثانیه)</a> · <a href="#notebook">ادامهٔ درس</a> · <a href="#faq">سؤال‌های متداول</a>
 </p>
 
 <a href="#start">
@@ -86,7 +86,7 @@ cd senpai-academy
 | **تدوین ویدئو** | «نسخهٔ اولیهٔ ویدئوم ۴۵ ثانیه‌ست. باید به ۳۰ ثانیه برسه. قبل از پیشنهادت ازم بخواه دلیل هر کاتی که می‌زنم رو بگم.» |
 | **مهارت‌های ارتباطی** | «هم‌تیمی من باش که کار رو دیر تحویل داده. بذار بدون مقصر پیدا کردن بفهمم چی شده و روی قدم بعدی توافق کنیم.» |
 
-**موضوعت اینجا نیست؟** بگو «می‌خوام … یاد بگیرم تا بتونم … . امروز … دقیقه وقت دارم.» حتی اگه بین دو مسیر شک داری، از مدرس بخواه باهات مقایسه‌شون کنه. [ایده‌های بیشتر](teaching/SUBJECTS.md) · [پیام‌های آماده](https://matinsenpai.github.io/senpai-academy/fa.html#prompts)
+**موضوعت اینجا نیست؟** بگو «می‌خوام … یاد بگیرم تا بتونم … . امروز … دقیقه وقت دارم.» حتی اگه بین دو مسیر شک داری، از مدرس بخواه باهات مقایسه‌شون کنه. [ایده‌های بیشتر](teaching/SUBJECTS.md) · [پیام‌های آماده](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#prompts)
 
 <a id="lesson"></a>
 
@@ -119,31 +119,7 @@ cd senpai-academy
 
 </details>
 
-این صفحه چیزی ذخیره نمی‌کنه. [نسخهٔ تعاملی تمرین](https://matinsenpai.github.io/senpai-academy/fa.html#demo) رو ببین یا از ایجنتت بخواه با همین روش موضوع خودت رو تمرین کنین.
-
-<a id="watch"></a>
-
-## آکادمی چطور درس می‌ده؟
-
-<!-- academy-poster -->
-<p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/fa.html#film">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-red-fa.png">
-      <source type="image/webp" srcset="assets/paper-wave-fa.webp">
-      <img src="assets/preview.gif" width="100%" alt="پیش‌نمایش فیلم سنپای آکادمی، از اولین تمرین تا ادامهٔ درس با ایجنت بعدی">
-    </picture>
-  </a>
-</p>
-<!-- /academy-poster -->
-
-<!-- academy-film -->
-<p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/fa.html#film"><strong>▶ تماشای فیلم فارسی با صدا · ۵۸ ثانیه</strong></a> ·
-  <a href="assets/academy-v4-fa.mp4">دانلود 1080p</a> ·
-  <a href="assets/banner-red-fa.png">پوستر</a>
-</p>
-<!-- /academy-film -->
+این صفحه چیزی ذخیره نمی‌کنه. [نسخهٔ تعاملی تمرین](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#demo) رو ببین یا از ایجنتت بخواه با همین روش موضوع خودت رو تمرین کنین.
 
 <a id="course"></a>
 
@@ -279,7 +255,7 @@ flowchart TD
 
 ## راهنمای پروژه
 
-[راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html#start) · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
+[راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4-fa.mp4">دانلود ویدئوی فارسی (1080p)</a> · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
 
 برای درس خوندن Markdown کافیه. [ابزارهای اختیاری پایتون](tools/README.md) برای [مدیریت وضعیت دوره](tools/STATE.md) و [گزارش پیشرفت](tools/TRANSFER.md) هم در دسترسن. [۲۵۴ سناریوی تدریس](tests/cases/README.md) · [تست‌های پذیرش](tests/acceptance.md) · [بررسی خودکار پروژه](.github/workflows/ci.yml)
 
@@ -288,15 +264,6 @@ flowchart TD
 توسعه و نگهداری این پروژه فقط به عهدهٔ [متین سنپای](https://github.com/MatinSenPai) است. برای گزارش باگ، بازخورد دربارهٔ تدریس یا پیشنهاد قابلیت جدید، لطفاً [یک Issue ثبت کن](https://github.com/MatinSenPai/senpai-academy/issues/new/choose). پول ریکوئست‌های دیگران بدون ادغام بسته می‌شن. جزئیات بیشتر در [راهنمای مشارکت](CONTRIBUTING.md) اومده.
 
 **مستندات فنی** · [پروتکل](SPEC.md) · [مجوزها](docs/PERMISSIONS.md) · [ارزیابی](skills/assess/SKILL.md) · [اصلاح داوری](skills/correction/SKILL.md) · [ادامهٔ جلسه](skills/session-handoff/SKILL.md)
-
-<details>
-<summary>فیلم قبلی و دانلودها</summary>
-
-<p align="center">
-  <a href="assets/SenPai-Academy-Paper-Wave-v3.mp4">Paper Wave III</a> · <a href="assets/SenPai-Academy-Paper-Wave-v2.mp4">Paper Wave II</a> · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">دانلود نسخهٔ دوم</a>
-</p>
-
-</details>
 
 ## مجوز
 

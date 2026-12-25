@@ -105,7 +105,6 @@ class Package(unittest.TestCase):
     def test_demo_links_match_across_languages(self):
         def destinations(name):
             body = self.public_file(name).read_text(encoding="utf-8")
-            self.assertIn('src="assets/preview.gif"', body)
             for anchor in ("start", "uses", "lesson", "watch", "course", "notebook", "faq"):
                 self.assertEqual(body.count(f'id="{anchor}"'), 1, name)
             for anchor in re.findall(r'href="#([^"]+)"', body):
@@ -118,15 +117,17 @@ class Package(unittest.TestCase):
             self.assertIn(f'media="(prefers-reduced-motion: reduce)" srcset="{diagram}.still.svg"', body)
             still = self.public_file(f"{diagram}.still.svg").read_text(encoding="utf-8")
             self.assertNotRegex(still, r"@keyframes|<animate|animation\s*:")
-            self.assertIn(f'srcset="assets/paper-wave{language}.webp"', body)
-            self.assertIn(f'srcset="assets/banner-red{language}.png"', body)
-            self.assertIn(f"assets/academy-v4{language}.mp4", links)
-            self.assertIn("assets/SenPai-Academy-Paper-Wave-v2.mp4", links)
-            self.assertTrue(any(link.startswith("https://") and link.endswith(".mp4")
-                                for link in links))
+            page = "fa.html" if language else ""
+            site = f"https://matinsenpai.github.io/senpai-academy/{page}"
+            self.assertIn(f'id="watch" href="{site}?v=0.4.0#film"', body)
+            self.assertNotIn("assets/preview.gif", body)
+            self.assertNotIn("Paper-Wave-v", body)
+            film = ("https://github.com/MatinSenPai/senpai-academy/releases/"
+                    f"download/v0.4.0/academy-v4{language}.mp4")
+            self.assertEqual({url for url in links if url.endswith(".mp4")}, {film})
             self.assertTrue(any(link.startswith("mailto:") for link in links))
             return {url for url in links if url.startswith(("https://", "mailto:"))
-                    and "github.io/" not in url}
+                    and "github.io/" not in url and url != film}
 
         self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
         with self.public_file("assets/preview.gif").open("rb") as stream:
