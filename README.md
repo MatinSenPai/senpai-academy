@@ -32,7 +32,7 @@
 
 ## Your first lesson
 
-1. **Get the project.** [Download the ZIP](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and unzip it, or clone the repository.
+1. **[Download the starter ZIP](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip) (171 KB)** and unzip it. The Markdown files are enough to study. For the optional tools and examples, use the Git command below.
 2. **Open your agent.** Open the folder containing [AGENTS.md](AGENTS.md) as its workspace. If you use a terminal, start your agent inside that folder. [Setup by agent](adapters/README.md)
 3. **Send this message** in the agent's chat. Replace the first sentence with your own goal.
 
@@ -50,9 +50,11 @@ You should get a question or a small exercise and a chance to answer. **No Acade
 <summary><strong>Using a terminal?</strong> Clone the project once</summary>
 
 ```sh
-git clone --single-branch https://github.com/MatinSenPai/senpai-academy.git
+git clone --depth 1 --single-branch https://github.com/MatinSenPai/senpai-academy.git
 cd senpai-academy
 ```
+
+This downloads the latest snapshot. A full clone also downloads old videos from Git history.
 
 Start the agent you already have here. For example, run `opencode` if you have OpenCode installed. Confirm it can read [AGENTS.md](AGENTS.md) and [the playbook](teaching/PLAYBOOK.md) before relying on course features.
 
