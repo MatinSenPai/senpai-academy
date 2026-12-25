@@ -15,7 +15,7 @@ The example contains fictional data. Keep it separate from your own vault. If yo
 
 From the repository root, open your agent. For OpenCode, launch `opencode` there and use `/models` to choose a model available to you. Free options and conditions may change. Check the [model list](https://opencode.ai/docs/zen/) for the current terms.
 
-> Read AGENTS.md and OBSIDIAN.md. I'm learning Japanese for a trip. Start with one question at a station. Save this course under Academy/Courses/japanese and keep the vault indexes current. Ask for my attempt before explaining the answer.
+> Read AGENTS.md and OBSIDIAN.md. I'm learning Japanese for a trip. Start with one question at a station. Save this course under ~/Academy/Courses/japanese and keep the vault indexes current. Ask for my attempt before explaining the answer.
 
 In Obsidian, open the newly created **Academy** folder as your vault and open **Home**. Keep the agent at the repository root so it can still read the teaching instructions. Start other subjects with “Add French as a separate course, keep my Japanese records intact.” Switch with “Resume Rust, including the hints I already used.” Over time the vault might look like this.
 
@@ -41,7 +41,7 @@ The Mentor writes notes when you consent to saving. Obsidian displays the same M
 
 Choose one method per vault. Make sure only one writer updates the indexes at a time.
 
-**Markdown only.** The Mentor maintains a short Home table with a course link, completed count, reviews due and link to the current checkpoint. In each Overview, link back to Home and list the profile, checkpoint, lessons newest first, due skills, open errors and next challenge. Reuse the [example structure](examples/obsidian/Home.md) without the generated footer or fictional data. Use ordinary relative links, e.g. `[Japanese](Courses/japanese/Overview.md)` from Home and `[Lesson 1](sessions/0001.md)` from Overview. Include a link back after each lesson's Reflection heading. Keep stable filenames and link to specific lessons across courses only at the learner's request. Update only the selected course and its Home row.
+**Markdown only.** The Mentor maintains a short Home table with a course link, completed count, reviews due and link to the current checkpoint. In each Overview, link back to Home and list the profile, checkpoint, lessons newest first, due skills, open errors and next challenge. Reuse the [example structure](examples/obsidian/Home.md) without the generated footer or fictional data. Use ordinary relative links, e.g. `[Japanese](Courses/japanese/Overview.md)` from Home and `[Lesson 1](sessions/0001.md)` from Overview. Include a link back after each lesson's Reflection heading. Keep stable filenames and link to specific lessons across courses only at the learner's request. Update only the selected course and its Home row. Show completed plan steps separately from independent skill evidence. Choose a neutral course ID because it stays visible in links. While an assessment is active or due, use the ID instead of the display title, keep lesson links generic and hide prior grades, errors and other clues. Before the first lesson, verify the round trip through the checkpoint instead. When a lesson exists also follow its link back.
 
 **Optional generated indexes.** With Python 3.9+ you can ask the Mentor to use the commands below for your vault, subject to your host's permissions. No package installation is necessary. Start in an empty study folder or a vault that already uses generated indexes.
 
@@ -52,14 +52,28 @@ python3 tools/vault.py new rust "Rust"
 python3 tools/vault.py new french "Français"
 ```
 
-These commands create empty course records. Fill in each profile with your Mentor. Keep the first heading as the course title. After the Mentor writes a lesson or checkpoint, update and verify the two kinds of index.
+From the checkout these commands create empty 0.4 records under `~/Academy`. From another working directory the fallback is its local `Academy` folder. If an Academy folder already exists in the checkout, the tool asks for an explicit destination. Choose the same explicit `--vault PATH` for every operation when using a custom folder or an existing in-repository vault. No records are moved automatically. Fill in each profile with your Mentor. Keep the first heading as the course title. Write one action and success condition per checklist row under `## Milestones` in PROFILE. For example:
+
+```md
+## Milestones
+
+- [x] Locate an object and explain the particle (session 2).
+- [ ] Describe an action without a sentence frame.
+- [ ] Confirm a new meeting point in two messages.
+```
+
+Mark a step complete only after checking its criterion. Edit the **profile** to revise the plan. On refresh the 0.4 overview shows the checklist, count, an expandable Mermaid roadmap for two or more steps, and the latest lesson behind each skill. The checklist stays readable without diagram support. The graph follows list order, so put prerequisites first. During a due or active assessment the overview offers a neutral starting point. The underlying personal notes remain accessible. Keep any answer key out of the active prompt.
+
+The `Course status` in PROFILE controls follow-up. At completion keep the history and set `completed`. Change it to `maintenance` only with consent. The course then suggests one review when opened. To stop, restore `completed`. Status changes need no extra lesson. Keep paused practice on file without prompting a graduate to resume it. For a vacation or a skipped review use [Review holds](SPEC.md#scheduling) in NEXT. Counts reflect eligible reviews. Run an authorized refresh after a dated hold expires to update saved index pages. Follow [the protocol](SPEC.md#scheduling) for outstanding work.
+
+After the Mentor writes a lesson or checkpoint, update and verify the two kinds of index.
 
 ```sh
 python3 tools/vault.py refresh
 python3 tools/vault.py check
 ```
 
-The helper reads local teaching records across the vault. It uses no network. It will refuse to replace edited pages or hand-maintained indexes. Store personal annotations in separate notes, outside the reserved sessions folders. To recover, preserve your custom page under a new name, then refresh. If a record is incomplete, fix the unfinished save before refreshing. Never duplicate a session just to rebuild an index.
+The helper reads local teaching records across the vault. Get permission for this scope first. With permission for only one course, use that course’s inspector or manually maintain just the permitted view. It uses no network. It will refuse to replace edited pages or hand-maintained indexes. Store personal annotations in separate notes, outside the reserved sessions folders. To recover, preserve your custom page under a new name, then refresh. If a record is incomplete, fix the unfinished save before refreshing. Never duplicate a session just to rebuild an index.
 
 To use another dedicated folder, pass `--vault PATH` before the command. Only the default `Academy/` folder at the project root is covered by this project's vault ignore rule. Avoid putting private notes elsewhere in a public checkout.
 
@@ -72,6 +86,8 @@ python3 tools/vault.py import-legacy spanish "Español"
 python3 tools/vault.py check
 ```
 
-The importer copies the profile, checkpoint and numbered lessons. It prepends the chosen display title to the copied profile. The original stays untouched. Move any additional personal attachments privately and check their links. Verify the last attempt and highest hint in the new course. Resume in only one copy. Without Python, copy those same records manually to a new course directory and ask the Mentor to maintain its indexes in Markdown.
+The importer validates a staged copy and builds its overview before publishing the course folder. If publication succeeded but Home failed, run refresh after addressing the index issue. Do not retry the import under a different name. The old course and new vault must be separate. Writes under an `examples` directory are refused. Moving the last course out allows an existing generated Home to refresh to an empty list.
+
+The importer copies the profile, checkpoint and numbered lessons. It prepends the chosen display title to the copied profile. The original stays untouched. Move any additional personal attachments privately and check their links. Verify the last attempt and highest hint in the new course. Resume in only one copy. Older lessons can lack return links. Use the [doctor](tools/README.md#progress-and-readiness) for warnings and the [upgrade procedure](SPEC.md#8-compatibility-and-evolution) only if you choose to adopt the new format. Without Python, copy those same records manually to a new course directory and ask the Mentor to maintain its indexes in Markdown.
 
 [Storage and privacy](PRIVACY.md) · [Record format](SPEC.md#records) · [Obsidian vault help](https://help.obsidian.md/Getting+started/Create+a+vault) · [Markdown links](https://help.obsidian.md/links)

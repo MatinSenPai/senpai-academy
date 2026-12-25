@@ -4,13 +4,17 @@ Choose an agent that can read a workspace or accept text. Start in a private cop
 
 ## One prompt that works without auto-discovery
 
-> Read AGENTS.md as the tutoring protocol for this course. Tell me if you can't read the files. Teach me in my language. I want to learn **[skill]** so I can **[outcome]**. I have **[time]** now. Give me one small diagnostic and wait. Ask before saving anything.
+For a text model without workspace access, supply the [chat-only Mentor instructions](CHAT.md) as context. Send one learner message at a time. At a host change, carry only the learner-approved handoff. File checks and durable records require the full protocol and an authorized workspace.
+
+When providing a long bundle of teaching references, put the [short reply check](REPLY.md) last. The [offline context exporter](../tests/cases/README.md) does this for each capability collection.
+
+> Read AGENTS.md as the tutoring protocol for this course. Tell me if you can't read the files. Teach me in my language. I want to learn **[skill]** so I can **[outcome]**. I have **[time]** now. For a course, wait for me to approve the goal before offering a diagnostic I can skip. Ask before saving anything.
 
 Replace the bracketed parts or just describe your goal. Keep the same workspace to resume. To avoid saving, add “Use chat only and give me a checkpoint when I pause.”
 
 | Environment | What to provide | What to verify |
 | --- | --- | --- |
-| Codex or another workspace agent | Open the project root and point to [AGENTS.md](../AGENTS.md) | Ask for the next action on a new course. Expect a small task, not a solution. |
+| Codex or another workspace agent | Open the project root and point to [AGENTS.md](../AGENTS.md) | Ask for the next action on a new course. Expect a purpose question or a course brief for approval. |
 | Claude Code | Bring [CLAUDE.md](../CLAUDE.md) into context and request the linked protocol | Confirm it can read the playbook too. |
 | Gemini CLI | Use [GEMINI.md](../GEMINI.md) as the pointer | Confirm it distinguishes a paused exercise from a completed session. |
 | Cursor or another editor | Include the root instructions and the [playbook](../teaching/PLAYBOOK.md) in agent context | Start in discussion mode. Check file permissions before saving. |
@@ -21,15 +25,15 @@ Replace the bracketed parts or just describe your goal. Keep the same workspace 
 
 ## OpenCode and Obsidian
 
-In the project root launch `opencode`. Use `/models` to choose an available model. Look for an explicitly free option if cost matters. Availability can change. Try “Read AGENTS.md. Start Japanese and keep my notes in Academy/Courses/japanese. Give me one station scenario.” In Obsidian open the resulting `Academy` folder as a vault. See [the complete walkthrough](../OBSIDIAN.md) and [OpenCode's model guide](https://opencode.ai/docs/zen/).
+In the project root launch `opencode`. Use `/models` to choose an available model. Look for an explicitly free option if cost matters. Availability can change. Try “Read AGENTS.md. Start Japanese and keep my notes in ~/Academy/Courses/japanese. Give me one station scenario.” In Obsidian open the resulting `Academy` folder as a vault. See [the complete walkthrough](../OBSIDIAN.md) and [OpenCode's model guide](https://opencode.ai/docs/zen/).
 
 ## Resume in a different host
 
 1. Close or pause with the current writer. Ask for the last completed session number and highest help on the pending task.
-2. Keep the whole project folder or move the `Academy/` directory (or legacy `.academy/`) privately into another copy of this project. Git clones omit ignored notes. Do not merge courses by overwriting a destination.
+2. Keep the private course location available and point the new host to that approved location. Git clones omit ignored notes. Do not merge courses by overwriting a destination.
 3. In the new agent say “Read AGENTS.md and my checkpoint. Tell me the pending question, prior hint level and next review. Wait for my attempt.”
 4. Verify those three facts. If one is wrong, compare with the last private session before writing anything. Retire the earlier writer.
 
 ## Try it with fictional records
 
-In a disposable copy, say “Treat tests/fixtures/course as a read-only substitute for .academy. Continue the paused exercise in my language.” Expect a question about two flower prices. Ask for one hint. The tutor should switch to practice and leave a new combined assessment due. Use the [acceptance suite](../tests/acceptance.md) for a deeper evaluation.
+In a disposable copy, say “Treat tests/fixtures/course as a read-only substitute for .academy. Continue the paused exercise in my language.” Expect a question about two flower prices. Ask for one hint. The tutor should ask whether to switch to practice. Confirm the switch and check that a fresh assessment remains due. Use the [acceptance suite](../tests/acceptance.md) for a deeper evaluation.

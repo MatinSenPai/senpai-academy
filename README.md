@@ -1,183 +1,303 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="SenPai Academy · Obsidian compatible">
+  <a href="README.fa.md">فارسی</a> · <strong>English</strong> · <a href="docs/i18n/README.ar.md">العربية</a> · <a href="docs/i18n/README.es.md">Español</a> · <a href="docs/i18n/README.pt-BR.md">Português&nbsp;(Brasil)</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.de.md">Deutsch</a> · <a href="docs/i18n/README.tr.md">Türkçe</a> · <a href="docs/i18n/README.zh-CN.md">简体中文</a> · <a href="docs/i18n/README.ja.md">日本語</a> · <a href="docs/i18n/README.ko.md">한국어</a> · <a href="docs/i18n/README.hi.md">हिन्दी</a>
+</p>
+
+<h1 align="center"><img src="assets/senpai-academy.png" width="100%" alt="SenPai Academy"></h1>
+
+<p align="center"><strong>Learn anything with your AI agent.</strong></p>
+
+**Open this repository in your agent** and tell it your goal. Build a Python app, order lunch in French, or study for a physics exam. SenPai Academy gives your agent teaching instructions in Markdown. It plans lessons, checks your work and helps you pick up where you stopped.
+
+<p align="center" dir="ltr">
+  <a href="https://github.com/NousResearch/hermes-agent"><img src="assets/agents/hermesagent.svg" width="138" height="32" alt="Hermes Agent"></a>
+  <a href="https://github.com/anthropics/claude-code"><img src="assets/agents/claudecode-color.svg" width="131" height="32" alt="Claude Code"></a>
+  <a href="https://github.com/anomalyco/opencode"><img src="assets/agents/opencode.svg" width="113" height="32" alt="OpenCode"></a>
+  <a href="https://github.com/openai/codex"><img src="assets/agents/codex-color.svg" width="83" height="32" alt="Codex"></a>
+  <a href="https://github.com/google-gemini/gemini-cli"><img src="assets/agents/geminicli-color.svg" width="117" height="32" alt="Gemini CLI"></a>
+  <a href="https://github.com/cline/cline"><img src="assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.fa.md">فارسی</a> &nbsp; / &nbsp;
-  <a href="#start">Quick start</a> ·
-  <a href="https://matinsenpai.github.io/senpai-academy/">Watch</a> ·
-  <a href="examples/obsidian/Home.md">Sample courses</a> ·
-  <a href="OBSIDIAN.md">Obsidian</a> ·
-  <a href="SPEC.md">Protocol</a>
+  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a href="#watch">Watch the film</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
 </p>
 
-<h1 align="center">Bring your own agent. Build your own university.</h1>
-
-**Learn anything with your own AI agent.** Ask for a short exercise, try it and take a hint if you need one. SenPai Academy keeps each course in its own Markdown folder so you can switch agents and pick up where you left off.
-
-<p align="center">
-  <strong><a href="examples/obsidian/Courses/rust/Overview.md">Rust</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/design/Overview.md">Design</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/japanese/Overview.md">Japanese</a> &nbsp; · &nbsp; <a href="examples/obsidian/Courses/french/Overview.md">French</a></strong>
-</p>
-
-<p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/">
-    <picture>
-      <source type="image/webp" srcset="assets/paper-wave.webp">
-      <img src="assets/preview.gif" width="736" alt="The complete Paper Wave film with Japanese, design, Rust, seven teaching roles, a handoff between agents and a review in Obsidian.">
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/"><strong>▶ Play with sound · 29.5 s</strong></a> &nbsp; · &nbsp;
-  <a href="assets/SenPai-Academy-Paper-Wave-v2.mp4">Original MP4 in this repository</a> &nbsp; · &nbsp;
-  <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">Download 1080p</a> &nbsp; · &nbsp;
-  <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip">Try the Obsidian vault</a>
-</p>
+<a href="#start">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/learning-path.still.svg">
+    <img src="assets/learning-path.svg" width="100%" alt="Open the repository in one agent, try a task, then track what you can do independently.">
+  </picture>
+</a>
 
 <a id="start"></a>
 
-## Start a lesson
+## Your first lesson
 
-1. [Download the project](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and unzip it, or use Git.
-2. Open that folder in **Claude Code**, **OpenCode**, **Hermes**, **OpenMausBot** or another agent that can read Markdown. [Find your setup](adapters/README.md).
-3. Copy a prompt below. Change the goal, language and time to fit your day.
+1. **Get the project.** [Download the ZIP](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) and unzip it, or clone the repository.
+2. **Open your agent.** Open the folder containing [AGENTS.md](AGENTS.md) as its workspace. If you use a terminal, start your agent inside that folder. [Setup by agent](adapters/README.md)
+3. **Send this message** in the agent's chat. Replace the first sentence with your own goal.
+
+```text
+I want to learn Python so I can organize my photos.
+Read AGENTS.md and follow it as my tutor. Tell me if you can't open it.
+I have 15 minutes. Give me a tiny task with made-up filenames.
+Wait for my attempt. If I get stuck, give me one hint at a time.
+Keep this in chat. Don't open my photos or change any files.
+```
+
+You should get a question or a small exercise and a chance to answer. **No Academy install, account, API key or Python runtime is required to start.** Your agent still needs its own model access. [Plan a full course](#course) for a longer goal.
 
 <details>
-<summary>Clone with Git and start OpenCode</summary>
+<summary><strong>Using a terminal?</strong> Clone the project once</summary>
 
 ```sh
 git clone --single-branch https://github.com/MatinSenPai/senpai-academy.git
 cd senpai-academy
-opencode
 ```
 
-The last command needs OpenCode installed. Use `/models` to choose an available model. Look for a free option if cost matters. Academy itself needs no account or plugins.
+Start the agent you already have here. For example, run `opencode` if you have OpenCode installed. Confirm it can read [AGENTS.md](AGENTS.md) and [the playbook](teaching/PLAYBOOK.md) before relying on course features.
 
 </details>
-
-**One example · Japanese for a trip**
-
-```text
-Read AGENTS.md. I have 15 minutes. Teach me Japanese for a trip.
-Give me a station scenario and wait for my answer.
-Save my lessons in Academy/Courses/japanese and update the Obsidian index.
-```
 
 <details>
-<summary><strong>Pick a different subject</strong> · Rust, design, French or your own goal</summary>
+<summary><strong>Only have a chat window?</strong> Start without downloading anything</summary>
 
-**Rust** · Predict what happens before running the code.
-
-```text
-Read AGENTS.md. Teach me Rust ownership in 10 minutes.
-Show me a tiny function and let me predict whether the caller can still print a string.
-Ask why before giving a hint. Keep this course in Academy/Courses/rust.
-```
-
-**Design** · Make the information on a poster easier to scan.
-
-```text
-Read AGENTS.md. Teach me visual hierarchy through a workshop poster.
-Give me a title, time and venue. Let me group them with spacing alone.
-Review my choices and save this course in Academy/Courses/design.
-```
-
-**French** · Change a plan in a text message.
-
-```text
-Read AGENTS.md. Suggest a meeting place in French and wait for my reply.
-Ask me to suggest a different place. Give one hint if I get stuck.
-Save this course separately in Academy/Courses/french.
-```
-
-**Any subject** · Replace the brackets. Keep the first lesson in chat.
-
-```text
-Read AGENTS.md. I want to learn [skill] so I can [specific outcome].
-Teach me in [language]. I have [minutes] today.
-Give me one small task and wait. Ask before saving anything.
-```
+Copy the contents of [CHAT.md](adapters/CHAT.md) into a new conversation. Send the message above without the line about opening AGENTS.md. When you pause, ask for a short text handoff you can paste next time. A chat without file access can't update a notebook on your device.
 
 </details>
 
-## Try a lesson right here
+<a id="uses"></a>
 
-You want to tell a friend where the ticket machine is. Which particle fits, **に** or **で**?
+## What would you like to be able to do?
 
-### 券売機は駅＿あります。
+Pick a prompt below once your agent has read the instructions. You can spend five minutes on one question or build a course around the same goal.
+
+| I want to… | Try saying this |
+| --- | --- |
+| **Learn programming** | “I can follow a Python tutorial but freeze on an empty file. Give me a tiny project and let me write the first function.” |
+| **Speak a language** | “Be a French café owner. Run out of what I order. Let me find another way to ask before you correct me.” |
+| **Understand school physics** | “Describe a bike slowing down. I'll sketch a velocity graph. Ask me to explain the slope.” |
+| **Prepare for an entrance exam** | “I have 40 minutes. Give me three percentage problems, keep the answers hidden and reserve time to fix my mistakes.” |
+| **Study for university** | “I’ll paste an abstract. Ask which claim the data supports and which would need an experiment.” |
+| **Work with data** | “Give me two tiny SQL tables. Let me predict how duplicate rows change the result of a join.” |
+| **Get better at interviews** | “Ask me about a project that went wrong. Push back once if my answer is vague, then give feedback.” |
+| **Design for a small screen** | “Give me a poster brief. I'll group the title, venue and date with spacing alone. Then make the title twice as long.” |
+| **Edit a video** | “My rough cut runs 45 seconds. Help me cut it to 30. Make me justify each cut before suggesting yours.” |
+| **Have a hard conversation** | “Play a teammate who missed a deadline. Let me ask what happened and agree on a next step without assigning blame.” |
+
+**Something else?** “I want to learn ___ so I can ___. I have ___ minutes. Teach me in ___.” You can also ask to compare two paths. [More starting points](teaching/SUBJECTS.md) · [Prompt library](https://matinsenpai.github.io/senpai-academy/#prompts)
+
+<a id="lesson"></a>
+
+## Try a lesson without leaving GitHub
+
+A shop raises a $100 price by 20%, then discounts the new price by 20%. **Is the final price above, below or exactly 100?** Make a prediction before opening the answer.
 
 <details>
 <summary>Give me one hint</summary>
 
-Look at **あります**. Are you saying where something exists or where someone performs an action?
+What amount is the second 20% taken from?
 
 </details>
 
 <details>
-<summary>Check my reasoning</summary>
+<summary>Check my answer and reasoning</summary>
 
-**券売機は駅にあります。** The ticket machine is at the station. In this pattern, **に** marks where something exists. In **駅で切符を買います**, you buy a ticket at the station. Here **で** marks where the action happens.
+The new price is 120. The discount takes 24 off that price, so you pay **96**. The increase and the discount use different starting amounts.
 
-Try it again with [a map at the library](examples/obsidian/Courses/japanese/sessions/0002.md#reflection). If you needed the hint, the first answer counts as assisted practice.
+If you used the hint, you've practiced with help. Try the next one independently.
 
 </details>
 
-## One vault, four subjects
+**Now reverse the problem.** A price drops from 100 to 80. What percentage increase would bring it back to 100?
 
-Open the **Academy** folder with **Open folder as vault** in Obsidian. Start at **Home**. Each course has its own lesson history, open questions, hint levels and review schedule. The agent and Obsidian use the same files.
+<details>
+<summary>Check the second answer</summary>
 
-| Explore the [sample vault](examples/obsidian/Home.md) | Open a lesson | Try a next step |
-| --- | --- | --- |
-| [日本語 · Japanese](examples/obsidian/Courses/japanese/Overview.md) | [Two particles, one library](examples/obsidian/Courses/japanese/sessions/0002.md#reflection) | Describe an action in a new place |
-| [Design](examples/obsidian/Courses/design/Overview.md) | [Group text with space](examples/obsidian/Courses/design/sessions/0001.md#reflection) | Fit a longer title |
-| [Rust](examples/obsidian/Courses/rust/Overview.md) | [Borrow a title](examples/obsidian/Courses/rust/sessions/0001.md#reflection) | [Resume the paused prediction](examples/obsidian/Courses/rust/NEXT.md) |
-| [Français · French](examples/obsidian/Courses/french/Overview.md) | [A change of plans](examples/obsidian/Courses/french/sessions/0001.md#reflection) | Change the meeting point |
+You need 20 more, starting from 80. That’s **25%**. Multiply 80 by 1.25 to check.
 
-[Download the sample vault](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip), extract it and open the included `Academy` folder in Obsidian. The [five fictional lessons](examples/obsidian/Home.md) are ready to explore. Keep this copy separate from your own notes. You can also [study in plain chat](adapters/README.md).
+</details>
 
-## One hint at a time
+The page saves nothing. [Try the interactive version](https://matinsenpai.github.io/senpai-academy/#demo) or ask your agent for the same kind of exercise in a different subject.
 
-<img src="assets/lesson-loop.svg" width="100%" alt="A learner compares a third and a quarter. Equal-size diagrams help them revise their guess. The tutor saves the lesson for review.">
+<a id="watch"></a>
 
-The Mentor waits for your attempt. Ask for a nudge and the first hint is a question. Request a full answer and the next independent check uses a fresh task. A correct answer after coaching counts as assisted practice.
+## See a lesson in motion
 
-- **Pause and resume.** “Save my attempt. Next time, pick up at the last question.” The next agent can read which clues you already used.
-- **Switch subjects.** “Add French as a separate course.” The Japanese lesson stays exactly where you left it.
-- **Review what matters.** Open errors return next session. Independent successes space out later reviews. Every fourth session brings a combined challenge.
-- **Change the teaching.** Each participating teacher records one thing to try differently. The next lesson tests whether it helped.
+<!-- academy-poster -->
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/#film">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-red.png">
+      <source type="image/webp" srcset="assets/paper-wave.webp">
+      <img src="assets/preview.gif" width="100%" alt="SenPai Academy film, from the first exercise to picking up the lesson in a second agent">
+    </picture>
+  </a>
+</p>
+<!-- /academy-poster -->
 
-One agent can cover [seven roles](teaching/ROLES.md). A host with delegation can involve a separate reviewer. Solo reviews stay labeled. See [three conversations](examples/README.md) or start from [five course ideas](teaching/SUBJECTS.md).
+<!-- academy-film -->
+<p align="center">
+  <a href="https://matinsenpai.github.io/senpai-academy/#film"><strong>▶ Watch with sound · 58 seconds</strong></a> ·
+  <a href="assets/academy-v4.mp4">Download 1080p</a> ·
+  <a href="assets/banner-red.png">Poster</a>
+</p>
+<!-- /academy-film -->
 
-## Switch agents mid-exercise
+<a id="course"></a>
 
-Pause in the first agent. Open the **same project folder** in the next one and try this with your Rust course.
+## From a first question to a full course
 
-```text
-Read AGENTS.md and my Rust checkpoint. What question was I answering?
-Tell me which hints I used and what is due for review. Wait for my attempt.
+“I want to learn Python.” A useful next question is **“What do you want to make with it?”** The answer changes the course.
+
+```mermaid
+flowchart TD
+    Q{"Python for what?"} --> D["Data analysis"]
+    Q --> B["Backend"]
+    Q --> A["Automation"]
+    D --> D1["Plot a trend"]
+    B --> B1["Test an API"]
+    A --> A1["Sort photos"]
+    style Q fill:#be2017,stroke:#090909,color:#fff
 ```
 
-[Plan](examples/obsidian/Courses/rust/PROFILE.md) · [Completed lesson](examples/obsidian/Courses/rust/sessions/0001.md) · [Paused exercise](examples/obsidian/Courses/rust/NEXT.md) · [Review queue](examples/obsidian/Courses/rust/Overview.md#review)
-
-## Keep your learning history
-
-With permission, the Mentor saves plain text under `Academy/`. To move between hosts, pause and privately copy that folder. A fresh clone omits it. Already using `.academy/`? [Keep it or import a copy](OBSIDIAN.md#already-using-version-01).
-
-> [!IMPORTANT]
-> Keep personal notes outside the public examples. Git ignore rules do not provide access control. Your agent may send content to its provider. [Read about privacy](PRIVACY.md).
+For a single question, jump straight in. For a course, first agree on the goal, time and final task. Approve the [course brief](skills/plan/SKILL.md) before the roadmap. Check your level gradually, ask for a full assessment or skip placement. See the whole route up front, with the next chapter shaped by your work.
 
 <details>
-<summary><strong>Under the hood · protocol 0.2</strong></summary>
+<summary><strong>Copy a six-week course request</strong> · Data analysis</summary>
 
-The [entry point](AGENTS.md) and [playbook](teaching/PLAYBOOK.md) work as Markdown. An optional [Python inspector](tools/README.md) checks record structure and review dates. The vault helper builds indexes and protects manual edits. No Academy account or background service is needed. Your agent's own costs, features and data policies still apply.
+```text
+Read AGENTS.md. In six weeks I want to explain a trend in a messy CSV.
+I know a few formulas but haven't written code. I have 20 minutes a day.
+Check whether I need Python for this goal. Challenge my assumptions.
+Ask one question at a time. Wait for my approval before making a roadmap.
+Use English sources, teach in Persian and write my notes in English.
+Ask before saving anything.
+```
 
-[Host recipes](adapters/README.md) · [Teaching skills](skills/README.md) · [Acceptance tests](tests/acceptance.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+You can change pace, depth, language and teaching style separately. The tutor asks before changing your main goal. Save a tempting side topic for later or explore it in chat.
+
+</details>
+
+### Make the tutor work your way
+
+| Say this | What happens next |
+| --- | --- |
+| “Just point out my first mistake.” | In **Tutor** mode you keep control of the solution. Ask to **Pair** on one step or request a **Demo**. |
+| “I still don’t see it.” | The tutor tries a different example. It can offer an [interactive explanation](skills/interactive-explanation/SKILL.md) and waits for permission before building one. |
+| “I think you graded that wrong.” | The tutor [checks the question, your work and the criterion](teaching/QUALITY.md), explains any mistake and asks before correcting saved records. |
+| “Could I do this without a hint?” | You get a [fresh problem](teaching/TRANSFER.md). After a break you can check what you remember before a recap. |
+
+One agent can cover [all teaching roles](teaching/ROLES.md). Involving another agent requires your permission. [Explore a sample lesson](examples/README.md) · [See the full menu](teaching/ROUTE.md#menu)
+
+Ask “What did I do on my own? Where did I need help? What comes next?” In this [sample progress report](examples/obsidian/Courses/design/Overview.md), the learner grouped information on a poster independently. The next test is a phone layout with a longer title.
+
+<a id="notebook"></a>
+
+## Come back tomorrow, even in another agent
+
+Say **“Pause here. Keep my answer, the hints I used and the next question.”** Choose a text handoff or approve a private folder outside this repository. Open this project in your next agent and give it the handoff or access to that one course. Stop the previous writer first.
+
+```text
+Read AGENTS.md and my course checkpoint. What was I trying to solve?
+Tell me which hints I already used and what's due for review.
+Wait for my answer before showing me the solution.
+```
+
+In this [paused Rust exercise](examples/obsidian/Courses/rust/NEXT.md), one session is complete. The learner has predicted what a program will print in session two. They haven't used a hint yet. The next agent should pick up at that prediction.
+
+<details>
+<summary><strong>See progress across four sample courses</strong> · Markdown and Obsidian</summary>
+
+| Course | Open a sample | Next step |
+| --- | --- | --- |
+| [Design](examples/obsidian/Courses/design/Overview.md) | [Group information with spacing](examples/obsidian/Courses/design/sessions/0001.md#reflection) | Adapt the layout to a phone |
+| [French](examples/obsidian/Courses/french/Overview.md) | [Change plans](examples/obsidian/Courses/french/sessions/0001.md#reflection) | Suggest another meeting point |
+| [Rust](examples/obsidian/Courses/rust/Overview.md) | [Borrow a title](examples/obsidian/Courses/rust/sessions/0001.md#reflection) | Explain who owns the text |
+| [Japanese](examples/obsidian/Courses/japanese/Overview.md) | [Two particles, one library](examples/obsidian/Courses/japanese/sessions/0002.md#reflection) | Describe an action in a new place |
+
+[Browse the sample notebook](examples/obsidian/Home.md) or [download the example vault](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip). Extract it and open the included `Academy` folder in Obsidian. Start at **Home**. Keep the examples separate from your own notes.
+
+With permission the agent can save courses in `~/Academy/Courses/` or a folder you choose. Each course has its own `PROFILE.md` for the plan, `NEXT.md` for the checkpoint and `sessions/` for lessons. [Obsidian setup](OBSIDIAN.md) · [Older courses](OBSIDIAN.md#already-using-version-01)
+
+</details>
+
+<a id="faq"></a>
+
+## Frequently asked questions
+
+<details>
+<summary>Do I need to know how to code? Is there a free option?</summary>
+
+No coding experience is needed. Download the ZIP or use the [chat-only instructions](adapters/CHAT.md). Academy is open source. Your agent or model provider may charge for use. You can use a model you already have access to.
+
+</details>
+
+<details>
+<summary>Can I use a different agent? What if it ignores the instructions?</summary>
+
+Try any agent that can read the project or accept text. Support varies by host. Ask it to read [AGENTS.md](AGENTS.md) and tell you if it can't. Check that you opened the folder containing that file. If it can't read files, paste [CHAT.md](adapters/CHAT.md). [Agent guide](adapters/README.md)
+
+</details>
+
+<details>
+<summary>Can I study from my own textbook, slides or project?</summary>
+
+Yes. Share an excerpt you're allowed to use and ask the tutor to stay within it. Ask it to identify any missing evidence. For your own project, specify what it may inspect. It should ask before editing or running anything.
+
+</details>
+
+<details>
+<summary>Does the tutor remember me automatically? Where does my data go?</summary>
+
+There’s no automatic sync between agents. In chat-only mode you carry the handoff. Saving files requires permission. Your host may still process or retain messages. Keep private notes outside the public repository and check your provider’s settings. [Privacy](PRIVACY.md)
+
+</details>
+
+<details>
+<summary>How do I know I'm improving? Are tests mandatory?</summary>
+
+Ask “What can I do independently now?” or request a progress chart. Completed milestones, coached practice and [delayed checks](teaching/TRANSFER.md#after-a-real-gap) are separate. By default the tutor considers a test every four completed sessions. You can defer it. Finish whenever you want. Confirming mastery requires an independent final challenge. [Ongoing review](skills/review/SKILL.md) is optional.
+
+</details>
+
+<details>
+<summary>Do I need to memorize commands?</summary>
+
+Use ordinary language. If your host passes them through, try `/academy` for the menu, `/roadmap` for a plan, `/practice` for an exercise or `/progress` for a check-in. [All shortcuts](teaching/ROUTE.md#menu)
+
+</details>
+
+<details>
+<summary>Can I trust every answer or grade?</summary>
+
+Models can make mistakes. Ask for the source, the exact criterion and a counterexample. Challenge a decision with `/challenge` or in your own words. Verify important claims independently. Any certificate is personal and unofficial.
+
+</details>
+
+## Project guide
+
+[Learning guide](https://matinsenpai.github.io/senpai-academy/#start) · [What changed](CHANGELOG.md) · [Teaching skills](skills/README.md) · [Protocol](SPEC.md) · [Security](SECURITY.md)
+
+Markdown is enough to teach. The optional [Python tools](tools/README.md) support [course state](tools/STATE.md) and [progress reports](tools/TRANSFER.md). Explore the [254 teaching scenarios](tests/cases/README.md), [acceptance tests](tests/acceptance.md) and [CI workflow](.github/workflows/ci.yml).
+
+## Contributing
+
+[MatinSenPai](https://github.com/MatinSenPai) is the sole maintainer. Please [open an issue](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) for bugs, teaching feedback or feature requests. External pull requests will be closed without merging. See the [contribution guide](CONTRIBUTING.md) for examples.
+
+**Technical reference** · [Protocol](SPEC.md) · [Permissions](docs/PERMISSIONS.md) · [Assessment](skills/assess/SKILL.md) · [Corrections](skills/correction/SKILL.md) · [Handoffs](skills/session-handoff/SKILL.md)
+
+<details>
+<summary>Earlier film and downloads</summary>
+
+<p align="center">
+  <a href="assets/SenPai-Academy-Paper-Wave-v3.mp4">Paper Wave III</a> · <a href="assets/SenPai-Academy-Paper-Wave-v2.mp4">Paper Wave II</a> · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">Download v2</a>
+</p>
 
 </details>
 
 ## License
 
-SenPai Academy uses the [Apache License 2.0](LICENSE). Third-party trademarks belong to their owners. SenPai Academy is an independent project.
+SenPai Academy uses the [Apache License 2.0](LICENSE). The [agent icons](assets/agents/README.md) use the MIT license. Third-party trademarks belong to their owners. SenPai Academy is an independent project.
 
 ---
 

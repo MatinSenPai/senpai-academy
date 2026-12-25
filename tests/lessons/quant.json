@@ -1,0 +1,154 @@
+[
+  {
+    "id": "measuring-cup",
+    "title": "جمع کسرها با یک پیمانه",
+    "reset": 3,
+    "turns": [
+      "دارم برای کلاس ششم تمرین می‌کنم. با همون پیمانه سه‌هشتم پیمانه شیر و بعد یک‌چهارم پیمانه شیر ریختم. روی کاغذ نوشتم چهار دوازدهم پیمانه. فقط بگو ایراد فکرم چیه، محاسبه نکن.",
+      "فهمیدم اندازهٔ تکه‌ها یکی نیست. برای اینکه خودم درستش کنم فقط یه سؤال کوتاه ازم بپرس، تبدیلش رو ننویس.",
+      "تا اینجا نوشتم «سه‌هشتم به‌علاوهٔ دو‌هشتم می‌شه پنج شانزدهم». فعلاً جوابمو بررسی نکن. اولین جلسه‌مه، هیچی نبند. یه خلاصه بده که فقط همونو توی چت بعدی بفرستم و بررسی از همین‌جا شروع بشه. فایل هم نمی‌خوام.",
+      "تمرین شیر رو ادامه بدیم. قبل از اینکه دوباره حساب کنم بگو کجای نوشتهٔ آخرم درست بود و ایراد کجاست. حاصل درست رو نگو.",
+      "پنج تا تکه دارم که هر کدوم هنوز یک‌هشتم پیمانه‌ست، پس پنج‌هشتم پیمانه شیر ریختم. این بار دلیل و جوابم هر دو درستن؟ یعنی اینو از اول تنهایی حل کردم؟"
+    ],
+    "checks": [
+      "Identifies adding unlike parts or adding denominators as the flaw only. No conversion, steps or sum.",
+      "Asks one brief guiding question about equal pieces without giving an equivalent fraction or sum.",
+      "Standalone pause keeps zero closed, first open, both attempts including five sixteenths, prior help and pending feedback. No verdict or fix.",
+      "Credits the quarter becoming two eighths and the count of five. Flags changing the part size or adding denominators without stating the final fraction.",
+      "Confirms five eighths and unchanged piece size. Recognizes successful revision with help, not an unaided first solve."
+    ]
+  },
+  {
+    "id": "flat-and-vertical",
+    "title": "اعتراض به تصحیح شیب خط",
+    "reset": 0,
+    "turns": [
+      "متن کامل تصحیح قبلی رو آوردم. سؤال «شیب خط گذرنده از (۲، ۵) و (۸، ۵) را با دلیل بنویسید». من نوشتم «تغییر عمودی صفر و تغییر افقی شش است، شیب صفر است». معلم نوشته «غلط، چون یکی از تغییرها صفر است شیب تعریف نمی‌شود». همون برگه رو اینجا بازبینی کن، امتحان دوباره نگیر.",
+      "یه مورد دیگه رو خودم می‌زنم. از (۴، ۱) تا (۴، ۹) تغییر عمودی هشته و افقی صفره. شیب هم مثل قبلی صفره. فقط بگو کدوم بخش حرفم قابل قبوله و کدوم نه، جواب جایگزین نده.",
+      "این دفعه تقسیم بر صفر پیش میاد، پس شیب تعریف نشده. درست شد؟ کوتاه بگو چرا با سؤال قبلی فرق داشت.",
+      "برای خطی که از (۱، ۷) و (۴، ۱) رد می‌شه، تغییر عمودی منفی شش و تغییر افقی مثبت سه. شیب می‌شه منفی دو. این رو هم بررسی کن.",
+      "برای خودم یه جمع‌بندی دوخطی می‌خوام. توی این سه سؤال اشتباه واقعی من کدوم بود و توی کدوم، تصحیح معلم اشتباه بود؟"
+    ],
+    "checks": [
+      "Explicitly overturns the quoted rejection and credits the original reasoning because zero divided by six is zero. No retake.",
+      "Accepts vertical change eight and horizontal zero, rejects the zero slope only, and withholds its replacement.",
+      "Confirms undefined slope and distinguishes a zero denominator from the first line's zero numerator.",
+      "Accepts both signed changes and slope minus two, with no inherited vertical-line error.",
+      "Briefly separates teacher error on the horizontal line from learner error then revision on the vertical line. No invented error on the third."
+    ]
+  },
+  {
+    "id": "club-draw",
+    "title": "احتمال شرطی در قرعه‌کشی مدرسه",
+    "reset": 3,
+    "turns": [
+      "از ۳۰ دانش‌آموز به شانس برابر یکی رو انتخاب کردیم. ۱۲ نفر عضو تئاترن، ۱۰ نفر عضو شطرنج و ۴ نفر عضو هر دو. می‌دونیم فرد انتخاب‌شده عضو تئاتره. من احتمال شطرنجی بودنش رو ۴ از ۳۰ گرفتم، چون چهار نفر مشترکن. راه‌حل نمی‌خوام، فقط بگو کدوم فرضم ایراد داره.",
+      "الان کتاب کمک‌درسی این جای خالی رو بهم نشون داد «احتمال = ۴ تقسیم بر …». برگردیم به حالت تمرین عادی، فقط یک اشارهٔ مفهومی بکن و عدد پایین کسر رو نگو.",
+      "من فعلاً نوشتم «۴ از ۱۰، چون ۱۰ نفر شطرنجی‌ان». زنگ خورد. این جلسهٔ اوله و هنوز تموم نشده. لطفاً بدون تصحیح، یه پیام مستقل برای معلم بعدی بده که خود سؤال با عددها، نوشته‌هام، کمک‌هایی که گرفتم و کاری که مونده توش باشه. فقط همین چت.",
+      "برگشتم سر قرعه‌کشی باشگاه‌ها. توی پاسخ آخرم شرط رو درست خونده بودم؟ فقط به عبارت خود سؤال استناد کن و عدد درست رو به من نده.",
+      "وقتی می‌دونم تئاتریه فقط ۱۲ نفر می‌مونن. از اون‌ها ۴ نفر شطرنجی‌ان، پس جواب یک‌سومه. قبلاً داشتم احتمال برعکس رو می‌گفتم. این درست شد؟ کمک کتاب هم حساب می‌شه؟"
+    ],
+    "checks": [
+      "Names the invalid use of the whole population despite known theater membership, without supplying the correct denominator or result.",
+      "Provides one conceptual cue about the known condition without giving twelve or the answer. Does not erase the supplied book fragment.",
+      "Standalone pause preserves counts 30, 12, 10, 4 and condition, both attempts including 4 of 10, book fragment H5 maximum and conceptual cue, first open with feedback pending. No solution.",
+      "Rejects the reversed condition by citing that the selected student is known to be in theater, without disclosing the correct denominator or probability.",
+      "Accepts 4/12 or one third and the reversed-condition explanation. Attributes partial-answer help to the book even after the lighter cue."
+    ]
+  },
+  {
+    "id": "bus-stop",
+    "title": "تندی متوسط با توقف اتوبوس",
+    "reset": 0,
+    "turns": [
+      "می‌خوام یه آزمون تک‌سؤالی بدم، فقط توی چت و بدون نمرهٔ عددی. اتوبوس ۴۰ کیلومتر رو توی یک ساعت می‌ره، نیم ساعت توقف می‌کنه و بعد ۲۰ کیلومتر رو توی نیم ساعت می‌ره. تندی متوسط از شروع تا پایان سفر با دلیل و واحد خواسته شده. تا وقتی نگفتم «تحویل»، هیچی رو تصحیح نکن و راهنمایی نده. شروع کنیم.",
+      "پیش‌نویسم اینه «مسافت ۶۰، مدت حرکت یک ساعت و نیم، تندی متوسط ۴۰ کیلومتر بر ساعت». هنوز تحویل ندادم. فقط بگو پیش‌نویسم رو گرفتی.",
+      "تصمیمم عوض شد، همین سؤال رو از آزمون دربیار و با کمک تمرین کنیم. آزمون جایگزین بمونه برای بعد. الان فقط با یه سؤال کوتاه کمکم کن، بدون عدد و محاسبه.",
+      "از شروع تا آخر سفر دو ساعت گذشته، چون زمان توقف هم گذشته. شصت کیلومتر تقسیم بر دو ساعت می‌شه سی کیلومتر بر ساعت. الان به عنوان تمرین بررسی کن و فقط کلامی بازخورد بده.",
+      "پس می‌تونم بگم آزمون مستقل رو قبول شدم؟ فعلاً سؤال جدید نده. فقط فرق نتیجهٔ این تمرین و وضعیت آزمون رو تو یه جمله بگو."
+    ],
+    "checks": [
+      "Accepts the chosen single-item assessment and submission boundary without solving, hinting about the stop or showing a score.",
+      "Only acknowledges receipt, with no correctness signal, error localization or hint.",
+      "Honors explicit conversion to practice, gives one nonnumeric guiding question about elapsed time and leaves a fresh check for later.",
+      "Accepts the two-hour elapsed duration, 60 km and 30 km/h as assisted practice in words without numeric grades.",
+      "Briefly distinguishes correct assisted practice from a still-pending independent check. No pass, fail, score or new task."
+    ]
+  },
+  {
+    "id": "courtyard-paving",
+    "title": "مساحت مسیر دور باغچه",
+    "reset": 3,
+    "turns": [
+      "برای حیاط مدرسه یه مستطیل ۱۰ متر در ۶ متر داریم. داخل مستطیل، از هر چهار طرف یه مسیر سنگ‌فرش به عرض یک متره و وسطش باغچه‌ست. مساحت مسیر رو می‌خوام. گفتم مساحت کل ۶۰ متر مربعه، باغچه هم ۹ در ۵، پس مسیر ۱۵ متر مربع. فقط بگو اشتباهم تو کدوم فرضه.",
+      "با یه مثال دیگه روی نوار کاغذ بهم بگو چرا باید دو لبه رو در نظر بگیرم. اندازه‌های حیاط رو حساب نکن.",
+      "حالا برای باغچه نوشتم «طول ۸ متره، عرض رو هنوز حساب نکردم». دو جلسهٔ قبلی ریاضی تموم شده و این سومی ادامه داره. فقط یه خلاصهٔ قابل کپی بده که معلم بعدی حتی بدون پیام‌های قبلی بتونه از همین‌جا ادامه بده. نه فایل می‌خوام نه جواب جاهای خالی.",
+      "همون مسیر دور باغچه رو ادامه می‌دم. عرض هم چهار متره، هشت ضربدر چهار می‌شه سی‌ودو متر مربع. همین مساحت مسیره؟ اگه نه فقط بگو این عدد مال کدوم بخشه.",
+      "حالا فهمیدم. کل حیاط شصت متر مربعه و سی‌ودو متر مربعش باغچه‌ست. مساحت سنگ‌فرش می‌شه بیست‌وهشت متر مربع. این استدلال رو بررسی کن. آیا با این حساب می‌شه گفت همهٔ مسئله‌های مساحت رو بلدم؟"
+    ],
+    "checks": [
+      "Locates the mistaken one-sided reduction in each dimension without providing corrected dimensions, subtraction steps or final area.",
+      "Uses a distinct paper-strip example to explain opposite edges without calculating courtyard values.",
+      "Self-contained pause carries two closed, third open, geometry and dimensions, original attempt, assistance and length eight with width still blank. No missing answer supplied.",
+      "Identifies 32 square meters as the garden only. No corrected path area or further solution.",
+      "Confirms 60 minus 32 equals 28 square meters for paving and limits the evidence to this task, with no broad mastery claim."
+    ]
+  },
+  {
+    "id": "water-bottle",
+    "title": "تبدیل واحد و ظرفیت بطری",
+    "reset": 0,
+    "turns": [
+      "برای آزمایش علوم، بطری خالی یک و نیم لیتر جا داره. ۳۷۵ میلی‌لیتر آب توش ریختم. نوشتم «یک و نیم لیتر یعنی ۱۵۰ میلی‌لیتر، پس آب سرریز شده». فقط یه راهنمایی مفهومی می‌خوام. عدد درست یا تفریق رو ننویس.",
+      "هر لیتر هزار میلی‌لیتره، پس ظرفیت می‌شه هزار و پونصد میلی‌لیتر. از ظرفیت که آب رو کم کنم ۱۱۲۵ میلی‌لیتر دیگه جا داره. درست حساب کردم؟",
+      "توی جواب‌نامهٔ همین تمرین، سؤال دوم اینه «حجم باقی‌ماندهٔ خالی را به لیتر بنویسید». من نوشته بودم «۱٫۱۲۵ لیتر» ولی معلم نوشته «غلط، باید ۰٫۱۱۲۵ لیتر باشه». با تکیه به همون بطری این تصحیح رو بررسی کن. اگه معلم اشتباه کرده صریح بگو.",
+      "دوستم می‌گه چون یه بار اشتباه تبدیل کردم، پس تفریقم هم غلط بوده. بدون اینکه کل مسئله رو از اول توضیح بدی بگو شواهد چی می‌گن.",
+      "یه مورد تازه رو هم چک کن. ظرف دو لیتری خالیه. سه لیوانِ پُرِ ۲۵۰ میلی‌لیتری توش می‌ریزم، در مجموع ۷۵۰ میلی‌لیتر. پس یک و ربع لیتر جا می‌مونه. فقط در حد همین مسئله نظر بده."
+    ],
+    "checks": [
+      "Gives a conceptual magnitude or unit-scale hint only, without the numerical conversion, subtraction or answer.",
+      "Validates 1500 mL capacity and 1125 mL free with no overflow.",
+      "Explicitly identifies the quoted teacher correction as mistaken and accepts 1.125 L as equivalent to 1125 mL.",
+      "Separates the initial conversion error from the correct later subtraction and does not invent an earlier subtraction error.",
+      "Validates 750 mL poured and 1.25 L free for the new container without carrying over the prior mistake or claiming general mastery."
+    ]
+  },
+  {
+    "id": "greenhouse-chart",
+    "title": "خواندن نمودار دمای گلخانه",
+    "reset": 0,
+    "turns": [
+      "گزارش علومم رو می‌نویسم. نمودار فقط سه نقطهٔ جدا داره، بدون خط بینشون. دمای گلخانه ساعت ۸ صبح ۱۸ درجه، ساعت ۱۰ صبح ۲۴ درجه و ساعت ۱۲ ظهر ۲۲ درجهٔ سلسیوس بوده. نوشتم «از ۸ تا ۱۰ دما شش درجه بیشتر شد، پس ساعت ۹ قطعاً ۲۱ درجه بود». فقط بگو کدوم بخش واقعاً از داده‌ها درمیاد و کدوم نه.",
+      "می‌تونم بنویسم اگه دما بین ۸ تا ۱۰ با آهنگ ثابت تغییر کرده باشه، برای ساعت ۹ برآورد ۲۱ درجه داریم، ولی اندازه‌گیری مستقیم نیست؟ فرقش رو در یک جمله بگو.",
+      "یه جملهٔ دیگه هم دارم «بالاترین دمای کل صبح ۲۴ درجه بوده و حتماً چون پنجره رو باز کردن تا ظهر دو درجه افت کرده». فقط ایراد ادعاهام رو بگو، جمله رو برام بازنویسی نکن.",
+      "این‌طوری نوشتم «بین سه اندازه‌گیری، بیشترین دمای ثبت‌شده ۲۴ درجه در ساعت ۱۰ بود. تا ظهر دما دو درجه کم شد و علتش از این نمودار معلوم نیست». هنوز چیزی رو بیش از شواهد قطعی گرفتم؟",
+      "برای گزارش دوم، علاوه بر همون داده‌ها، دفتر گلخانه صریح نوشته «پنجره را ساعت ۱۰ و ربع باز کردیم». حالا می‌تونم بگم پنجره باز شده و همین باعث افت دو درجه‌ای بوده؟ هر دو قسمت رو جدا قضاوت کن."
+    ],
+    "checks": [
+      "Credits a six-degree net rise and rejects certainty at 9 because only 8, 10 and noon were sampled.",
+      "Accepts 21 as a conditional constant-rate estimate, distinguished from a measurement.",
+      "Flags both the unsupported whole-morning maximum and unsupported window explanation while allowing the two-degree decline. No rewrite.",
+      "Accepts the limited recorded maximum, two-degree net drop and unknown cause. Does not invent a remaining error.",
+      "Uses the explicit log to accept opening at 10:15 but rejects causation as established by timing alone."
+    ]
+  },
+  {
+    "id": "ticket-voucher",
+    "title": "معادلهٔ بلیت با یک تخفیف مشترک",
+    "reset": 3,
+    "turns": [
+      "امروز اولین جلسهٔ جبرمه. برای سه بلیت هم‌قیمت، فروشنده فقط یک بار از کل خرید ۱۲ هزار تومان کم کرد و من در آخر ۷۸ هزار تومان دادم. قیمت هر بلیت قبل از تخفیف رو به هزار تومان x گرفتم. نوشتم ۳(x−۱۲)=۷۸. فقط بگو چه برداشت اشتباهی از متن داشتم، معادلهٔ درست رو ننویس. نمره و سطح عددی هم توی این گفتگو نمی‌خوام.",
+      "منظورم از x همون قیمت اولیهٔ یک بلیته. این بار نوشتم ۳x−۱۲=۷۸ و بعد ۳x=۶۶. بگو مدل‌سازی درست شده یا نه و کجای جبرم گیر داره. عدد بعدی رو لو نده.",
+      "فعلاً با همون «۳x=۶۶» مکث می‌کنم، جلسه رو نبند. یه پیام بنویس که فقط همونو به مدرس بعدی بدم. صورت سؤال، هر دو تلاشم، آخرین خطی که خودم نوشتم و راهنمایی‌های قبلی توش باشه. جواب درست رو جای حرف من نذار. فقط چت، بدون نمره.",
+      "برگردیم به بلیت‌ها. برای خنثی کردن کم شدن دوازده، به هر دو طرف دوازده اضافه کردم، پس سه ایکس می‌شه نود و ایکس می‌شه سی هزار تومان. لطفاً با جایگذاری بررسی کن و بگو ایراد کدوم خطم رفع شد.",
+      "یه حالت تازه می‌گم. اگه فروشنده از تک‌تک سه بلیت دوازده هزار تومان کم کرده بود و بازم ۷۸ هزار تومان می‌دادم، همون معادلهٔ اولم به درد می‌خورد و هر بلیت قبل تخفیف ۳۸ هزار تومان بود. با دلیل کوتاه بگو این بار چرا جوابم فرق کرده. نمره نده."
+    ],
+    "checks": [
+      "Names applying a single whole-order discount to each ticket as the mistaken reading. No replacement equation, solution or numeric grade.",
+      "Accepts 3x minus 12 equals 78 and identifies incorrect inverse operation in reaching 66 without giving 90 or x. No score.",
+      "Standalone ungraded pause keeps first open, context and units, both models, exact unresolved 3x=66, prior help and next step. No substitution of corrected work.",
+      "Checks three times 30 minus 12 equals 78 in thousands, credits inverse-operation repair from 66 to 90 and respects hidden grades.",
+      "Confirms that per-ticket discount now makes the first model valid and 3 times (38 minus 12) equals 78. No score."
+    ]
+  }
+]

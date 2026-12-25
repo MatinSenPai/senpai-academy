@@ -1,21 +1,35 @@
-# Learning plan
+# [Course title]
 
+[In vault mode, link to Overview.md here.]
+
+## Goal
+
+- Course status: active
 - Outcome: [something I will do independently]
-- Language and format: [preferred language, terminology, format]
-- Time and materials: [constraints, allowed tools]
+- Languages: [teaching, sources and notes, selected separately]
+- Preferences: [only approved choices, including teaching method, pace and permissions]
+- Time and materials: [constraints, allowed tools, deadline if relevant]
 - Starting point: [learner report, followed by any observed evidence]
 - Notes: [scope the learner agreed to save]
 
+## Approved Blueprint
+
+[Version, approval, purpose, scope and exclusions, outcomes, success criteria, constraints, uncertainty and disagreements. Keep revisions below. Remove unused prompts.]
+
 ## Milestones
 
-1. [First useful artifact] — [what will count as success]
-2. [Changed conditions] — [criterion]
-3. [Independent performance] — [criterion]
+- [ ] [First useful artifact] — [what will count as success]
+- [ ] [Changed conditions] — [criterion]
+- [ ] [Independent performance] — [criterion]
+
+## Skills and prerequisites
+
+[For each milestone, name its prerequisite, stable skill ID, local display label, blocker and latest evidence. Keep untested steps provisional. Include the session number when checking a milestone. Remove unused lines.]
 
 ## Faculty
 
 - Mentor — owns the conversation and local record
-- [Specialty] — [when needed] — [what to return]
+- [Specialty] — [when needed] — [what to return and when to retire it]
 
 ## Changes to the route
 

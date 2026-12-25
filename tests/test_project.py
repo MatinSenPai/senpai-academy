@@ -1,31 +1,67 @@
 """Check the public package without accessing a learner's directory."""
+import os
 from pathlib import Path
 import re
 import subprocess
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+PRIVATE_DIRS = {".academy", ".learner", ".obsidian", ".trash", ".claude", ".codex",
+                ".gemini", ".cursor", ".vscode", ".idea"}
 
 
-def git(*args):
-    return subprocess.check_output(["git", *args], cwd=ROOT, text=True)
+def tracked(*patterns, deleted=False):
+    # Git quotes non-ASCII names in line-oriented output. Newlines are valid too.
+    options = ["--deleted"] if deleted else []
+    raw = subprocess.check_output(["git", "ls-files", "-z", *options, "--", *patterns], cwd=ROOT)
+    return [Path(os.fsdecode(path)) for path in raw.split(b"\0") if path]
+
+
+def working_documents(pattern):
+    # A moved source may still be in the index before staging. Link destinations
+    # must always resolve on disk. Privacy checks still cover the entire index.
+    return sorted(set(tracked(pattern)) - set(tracked(pattern, deleted=True)))
+
+
+def private(path):
+    # This guard must work even when someone changes .gitignore or uses git add -f.
+    parts = path.as_posix().casefold().split("/")
+    if parts[0] == "academy":
+        return True
+    return any(part in PRIVATE_DIRS or part.startswith((".academy-", ".env"))
+               or part.endswith((".local.md", ".local.json", ".log")) for part in parts)
 
 
 class Package(unittest.TestCase):
+    def public_file(self, name, context=None):
+        path = Path(os.path.normpath(name))
+        self.assertFalse(path.is_absolute() or ".." in path.parts or private(path),
+                         context or name)
+        # A tracked link or a replaced parent directory could lead into the vault.
+        current = ROOT
+        for part in path.parts:
+            current /= part
+            self.assertFalse(current.is_symlink(), f"Unexpected symlink: {path}")
+        self.assertTrue(current.is_file(), context or name)
+        return current
+
     def test_private_state_is_ignored(self):
-        probes = [".academy/NEXT.md", ".academy/sessions/0001.md",
-                  ".academy/PROFILE.md", ".env", "plan.local.md"]
-        self.assertEqual(git("check-ignore", "--no-index", *probes).splitlines(), probes)
-        for path in git("ls-files").splitlines():
-            self.assertNotIn(".academy", Path(path).parts)
-            self.assertFalse(Path(path).name.startswith(".env"))
+        found = [p.as_posix() for p in tracked() if private(p)]
+        if found:
+            self.fail(f"Private paths tracked by Git: {found!r}")
+        probes = ["Academy/Home.md", "Academy/Courses/test/sessions/0001.md",
+                  ".academy/NEXT.md", ".academy/sessions/0001.md", ".academy/PROFILE.md",
+                  ".academy-backup/NEXT.md", ".learner/note.md", ".env", "plan.local.md",
+                  ".obsidian/workspace.json", ".trash/removed.md"]
+        ignored = subprocess.check_output(["git", "check-ignore", "--no-index", *probes],
+                                          cwd=ROOT, text=True)
+        self.assertEqual(ignored.splitlines(), probes)
 
     def test_local_links(self):
-        files = git("ls-files", "-co", "--exclude-standard", "--", "*.md").splitlines()
-        self.assertIn("AGENTS.md", files)
+        files = [p for p in working_documents("*.md") if not private(p)]
+        self.assertIn(Path("AGENTS.md"), files)
         for name in files:
-            doc = ROOT / name
-            text = doc.read_text(encoding="utf-8")
+            text = self.public_file(name).read_text(encoding="utf-8")
             # Tutorial code samples use paths relative to a future vault.
             text = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
             text = re.sub(r"`[^`\n]*`", "", text)
@@ -36,18 +72,55 @@ class Package(unittest.TestCase):
                 if target.startswith("mailto:"):
                     self.assertRegex(target, r"^mailto:[^@\s?]+@[^@\s?]+\.[^@\s?]+$", name)
                     continue
-                dest = (doc.parent / target).resolve()
-                self.assertIn(ROOT, dest.parents, name)
-                self.assertTrue(dest.is_file(), f"{name} -> {target}")
+                self.public_file(name.parent / target, f"{name} -> {target}")
+
+    def test_teaching_skill_index(self):
+        index = self.public_file("skills/README.md").read_text(encoding="utf-8")
+        cards = re.findall(r"\]\(([a-z0-9-]+)/SKILL\.md\)", index)
+        self.assertTrue(cards, "No teaching procedures linked from the skill index")
+        self.assertCountEqual(cards, set(cards), "Duplicate skill links")
+        for path in working_documents("skills/*/SKILL.md"):
+            if not private(path):
+                self.assertIn(path.parent.relative_to("skills").as_posix(), cards)
+        # Also validate a contributor's new card explicitly linked by the index.
+        for slug in cards:
+            with self.subTest(skill=slug):
+                card = self.public_file(f"skills/{slug}/SKILL.md").read_text(encoding="utf-8")
+                self.assertRegex(card, rf"\A---\nname: {slug}\ndescription: \S[^\n]*\n---\n")
+                for heading in ("Steps", "Regression probes"):
+                    self.assertIn(f"\n## {heading}\n", card)
+                for label in ("Trigger", "Inputs", "Stop"):
+                    self.assertRegex(card, rf"(?m)^\*\*{label}\.\*\* \S")
+                for level in ("Novice", "Advanced"):
+                    self.assertRegex(card, rf"(?m)^- \*\*{level}\.\*\* \S")
+
+    def test_academy_routes(self):
+        index = self.public_file("skills/README.md").read_text(encoding="utf-8")
+        for slug in ("plan", "teach", "practice", "assess", "review", "finish",
+                     "course-transfer", "session-handoff", "interactive-explanation", "correction"):
+            self.assertIn(f"]({slug}/SKILL.md)", index)
+        stages = re.findall(r"\b(0[0-9]|10) [A-Z]", index)
+        self.assertCountEqual(stages, [f"{i:02}" for i in range(11)])
 
     def test_demo_links_match_across_languages(self):
         def destinations(name):
-            body = (ROOT / name).read_text(encoding="utf-8")
+            body = self.public_file(name).read_text(encoding="utf-8")
             self.assertIn('src="assets/preview.gif"', body)
-            self.assertIn('id="start"', body)
+            for anchor in ("start", "uses", "lesson", "watch", "course", "notebook", "faq"):
+                self.assertEqual(body.count(f'id="{anchor}"'), 1, name)
+            for anchor in re.findall(r'href="#([^"]+)"', body):
+                self.assertIn(f'id="{anchor}"', body, name)
             self.assertEqual(body.count("<details>"), body.count("</details>"))
             links = set(re.findall(r'href="([^"]+)"', body))
-            self.assertIn('srcset="assets/paper-wave.webp"', body)
+            language = "-fa" if name == "README.fa.md" else ""
+            diagram = "assets/learning-path" + (".fa" if language else "")
+            self.assertIn(f'src="{diagram}.svg"', body)
+            self.assertIn(f'media="(prefers-reduced-motion: reduce)" srcset="{diagram}.still.svg"', body)
+            still = self.public_file(f"{diagram}.still.svg").read_text(encoding="utf-8")
+            self.assertNotRegex(still, r"@keyframes|<animate|animation\s*:")
+            self.assertIn(f'srcset="assets/paper-wave{language}.webp"', body)
+            self.assertIn(f'srcset="assets/banner-red{language}.png"', body)
+            self.assertIn(f"assets/academy-v4{language}.mp4", links)
             self.assertIn("assets/SenPai-Academy-Paper-Wave-v2.mp4", links)
             self.assertTrue(any(link.startswith("https://") and link.endswith(".mp4")
                                 for link in links))
@@ -56,20 +129,22 @@ class Package(unittest.TestCase):
                     and "github.io/" not in url}
 
         self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
-        with (ROOT / "assets/preview.gif").open("rb") as stream:
+        with self.public_file("assets/preview.gif").open("rb") as stream:
             self.assertIn(stream.read(6), (b"GIF89a", b"GIF87a"))
 
     def test_film_assets(self):
-        with (ROOT / "assets/paper-wave.webp").open("rb") as stream:
-            header = stream.read(128)
-            self.assertEqual(header[8:12], b"WEBP")
-            self.assertIn(b"ANIM", header)
-        with (ROOT / "assets/SenPai-Academy-Paper-Wave-v2.mp4").open("rb") as stream:
-            self.assertEqual(stream.read(8)[4:], b"ftyp")
+        for language in ("", "-fa"):
+            with self.public_file(f"assets/paper-wave{language}.webp").open("rb") as stream:
+                header = stream.read(128)
+                self.assertEqual(header[8:12], b"WEBP")
+                self.assertIn(b"ANIM", header)
+        for film in ("SenPai-Academy-Paper-Wave-v2", "academy-v4", "academy-v4-fa"):
+            with self.public_file(f"assets/{film}.mp4").open("rb") as stream:
+                self.assertEqual(stream.read(8)[4:], b"ftyp")
 
     def test_entry_points(self):
         for name in ("CLAUDE.md", "GEMINI.md", "README.md", "README.fa.md"):
-            self.assertIn("AGENTS.md", (ROOT / name).read_text(encoding="utf-8"))
-        for image in ("logo", "banner"):
-            with (ROOT / "assets" / f"{image}.png").open("rb") as stream:
+            self.assertIn("AGENTS.md", self.public_file(name).read_text(encoding="utf-8"))
+        for image in ("logo", "banner", "senpai-academy", "banner-red", "banner-red-fa"):
+            with self.public_file(f"assets/{image}.png").open("rb") as stream:
                 self.assertEqual(stream.read(8), b"\x89PNG\r\n\x1a\n")

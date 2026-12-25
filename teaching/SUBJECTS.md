@@ -1,8 +1,10 @@
-# Five ways to start a course
+<a id="five-ways-to-start-a-course"></a>
 
-Choose the nearest example, then replace its goal, language, tools and constraints with the learner's own. Each route starts with a useful action. The steps are milestones the learner can demonstrate, with no fixed calendar.
+# Nine ways to start a course
 
-[Agent entry point](../AGENTS.md) · [Teaching playbook](PLAYBOOK.md) · [Teaching roles](ROLES.md)
+Choose the nearest example and adapt it to the learner's language, goal, time, materials and prior evidence. Give just the **first prompt** with a criterion, then wait. Ask for the reason on a later turn if needed. The milestones are provisional. A single exercise can stand alone.
+
+[Agent entry point](../AGENTS.md) · [Teaching playbook](PLAYBOOK.md) · [Course route](ROUTE.md) · [Teaching roles](ROLES.md)
 
 ## Programming · build a text adventure
 
@@ -44,7 +46,7 @@ Choose the nearest example, then replace its goal, language, tools and constrain
 
 **Destination.** Resize a rectangular pattern while preserving its proportions and justify the dimensions without relying on a memorized procedure.
 
-**First prompt.** “A pattern is 6 squares wide and 4 squares tall. A copy must be 9 squares wide. Sketch or describe the copy you expect. How could you check that the shape stayed the same?”
+**First prompt.** “A pattern is 6 squares wide and 4 squares tall. A copy must be 9 squares wide and keep its shape. Sketch or describe the copy you expect.”
 
 | Milestone | Evidence to look for |
 | --- | --- |
@@ -62,7 +64,7 @@ Choose the nearest example, then replace its goal, language, tools and constrain
 
 **Destination.** Write a short update that lets a reader decide what to do next without inventing facts.
 
-**First prompt.** “The room holds twelve people. Sixteen have registered. A larger room is available until Thursday if someone requests it. Write two sentences to the organizer. What should the organizer be able to decide?”
+**First prompt.** “The room holds twelve people. Sixteen have registered. A larger room is available until Thursday if someone requests it. Write two sentences that let the organizer decide what to do next.”
 
 | Milestone | Evidence to look for |
 | --- | --- |
@@ -70,7 +72,7 @@ Choose the nearest example, then replace its goal, language, tools and constrain
 | Draft a focused request | A reader can recover the constraint, action and time limit. |
 | Revise with evidence | The learner explains why a change improves clarity without adding an unsupported fact. |
 
-**If stuck**, ask which sentence contains the decision and what detail a reader would have to look up. Let the learner revise it.
+**If stuck**, ask which sentence contains the decision. Let the learner revise it.
 
 **Transfer challenge.** Reuse the same facts in a note to attendees while the room is still undecided. Check that the learner changes the purpose and preserves uncertainty about the location.
 
@@ -80,7 +82,7 @@ Choose the nearest example, then replace its goal, language, tools and constrain
 
 **Destination.** Design a small poster whose audience can quickly find the event, date and location. A paper sketch or a structured text layout is enough to start.
 
-**First prompt.** “A poster needs an event name, date, place and a short description. Which item should a passerby notice first? Arrange the four items and justify one choice.”
+**First prompt.** “A poster needs an event name, date, place and a short description. Arrange the four items so a passerby can quickly tell what is happening.”
 
 | Milestone | Evidence to look for |
 | --- | --- |
@@ -93,6 +95,78 @@ Choose the nearest example, then replace its goal, language, tools and constrain
 **Transfer challenge.** Adapt the poster to a narrow phone screen while keeping the venue and date easy to locate. Ask what changed, what stayed fixed and how a viewer could check the result.
 
 **Useful roles.** A design Specialist can isolate one variable. A Reviewer can test the visible artifact if available or critique the plan with that limitation stated.
+
+## School science · make a fair comparison
+
+**Destination.** Use a classroom table to decide what a simple investigation can establish. Match the vocabulary to the learner's school material. These are fictional results and require no equipment.
+
+**First prompt.** “A toy car starts from rest on each run. Run A uses a low ramp and a smooth floor. B uses a high ramp and a smooth floor. C uses the same high ramp and carpet. Which two runs would you compare to test the effect of floor surface alone?”
+
+| Milestone | Evidence to look for |
+| --- | --- |
+| Select a fair pair | The learner identifies the changed factor and what stayed fixed. |
+| Interpret observations | Give stopping distances A 40 cm, B 70 cm and C 45 cm after the first response. The learner compares the relevant runs with units and limits the claim to these observations. |
+| Plan a repeat | They describe a controlled comparison with repeated runs and say what variation would make them less certain. |
+
+**If stuck**, ask the learner to describe just one difference between their chosen runs. If reading the table is the obstacle, present the same information as short spoken lines.
+
+**Transfer challenge.** A class compares paper airplanes and changes both paper weight and wing length. Ask for one extra flight design that isolates wing length. Check the starting conditions as well as the paper.
+
+**Useful roles.** A Specialist can check control of variables. A Reviewer can flag a claim stronger than the observations support.
+
+## Exam preparation · choose the right percentage base
+
+**Destination.** Solve unfamiliar percentage questions under the learner's agreed exam conditions. Use the actual syllabus, allowed tools and timing if available. Label invented questions as practice. Leave official coverage and score predictions unverified without supporting evidence.
+
+**First prompt.** “Practice question. A club grows from 80 to 100 members. Which option gives the percentage increase, 20%, 25%, 80% or 125%?” Wait for a choice before asking how the learner decided.
+
+| Milestone | Evidence to look for |
+| --- | --- |
+| Explain a choice | The learner connects the change and reference amount to the wording. A selected option alone leaves the method unknown. |
+| Separate error types | On a fresh decrease problem, inspect the setup before the arithmetic. Distinguish a wrong base, a calculation slip and a misread question. |
+| Complete a mixed set | Agree on aids and a time budget. Use three unseen items covering an increase, a decrease and an original value. Check each answer and its basis. Keep accuracy and timing separate. |
+
+**If stuck**, remove the timer during practice and ask which quantity the comparison starts from. Count that cue as help. Use a fresh item for the next independent check. Report self-timed results as learner reports.
+
+**Transfer challenge.** A group shrank by 20% to 96 people. Ask for the original size without answer options. Check whether the proposed original reproduces the final count. Present this separately from any due combined assessment.
+
+**Useful roles.** A Librarian can verify the scope against supplied exam material. An Examiner can run a fresh set without coaching.
+
+## University mathematics · test a quantified claim
+
+**Destination.** Decide whether a statement about integers needs a proof or a counterexample and write a justification that covers the claim's full scope.
+
+**First prompt.** “Consider the claim ‘For every integer x there is an integer y greater than x.’ For x equal to 12, what value of y would satisfy the condition?” Accept any valid witness.
+
+| Milestone | Evidence to look for |
+| --- | --- |
+| Move from one case to a general rule | The learner supplies a choice of y for arbitrary x and verifies both the domain and the inequality. |
+| Reverse the order | For “There exists an integer y greater than every integer x,” they identify which value must stay fixed and test the claim. |
+| Write a short argument | On an unseen claim, they justify each choice in the stated order, including what defeats any proposed fixed value if the claim is false. |
+
+**If stuck**, act out a single round where one person chooses x and the other responds. Ask who chooses first in the new statement. If notation was the obstacle, restore it once the learner can explain the order in words.
+
+**Transfer challenge.** Restrict both numbers to the integers 1 through 10 and revisit the first claim. Check whether the learner accounts for the domain boundary. A list of successful examples alone cannot establish a universal claim over all integers.
+
+**Useful roles.** A Specialist can isolate the dependence between choices. A Reviewer can point to the first unsupported inference while leaving the proof to the learner.
+
+## Soft skills · negotiate a missed deadline
+
+**Destination.** In a role-play, acknowledge a colleague's constraint and agree on a concrete next step without promising something outside the learner's control.
+
+**First prompt.** “I'm your teammate. ‘I can't finish the slides by Friday because the figures arrive Monday.’ Reply in one sentence that checks your understanding before proposing a fix.”
+
+| Milestone | Evidence to look for |
+| --- | --- |
+| Check understanding | The reply captures the actual constraint and gives the speaker a chance to correct it. |
+| Explore a trade-off | Introduce a Friday meeting that cannot move. The learner asks about the minimum usable material or offers a feasible option without assuming agreement. |
+| Confirm a commitment | Once the partner accepts, the learner summarizes who will do what by when. Both accounts match. |
+
+**If stuck**, ask which detail the colleague actually supplied. Keep the next reply in the learner's hands. Distinguish an inferred motive from the words used. Accept direct or indirect wording if it achieves the agreed purpose.
+
+**Transfer challenge.** Switch to a senior stakeholder who needs a written update and rejects the first option. Check whether the learner preserves the constraint, names the unresolved decision and seeks agreement. Text alone leaves vocal delivery and real workplace impact untested.
+
+**Useful roles.** A Specialist can play the counterpart one turn at a time. A Reviewer can quote the exact phrase that created or resolved ambiguity.
 
 ## Design a course in another subject
 

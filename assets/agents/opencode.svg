@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="32" viewBox="0 0 113 32">
+  <title>OpenCode</title>
+  <style>svg{color:#141414}text{font:600 15px Arial,Helvetica,sans-serif}@media(prefers-color-scheme:dark){svg{color:#fff6e5}}</style>
+  <g transform="translate(2 4)" fill="currentColor" fill-rule="evenodd"><path d="M16 6H8v12h8V6zm4 16H4V2h16v20z"></path></g>
+  <text x="32" y="21.5" fill="currentColor">OpenCode</text>
+</svg>
