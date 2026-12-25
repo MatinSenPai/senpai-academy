@@ -8,8 +8,8 @@
 <link rel="preload" href="fonts/vazir-fa.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vazir-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css?v=5">
-<script src="chapters.js?v=5" defer></script></head>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css?v=6">
+<script src="chapters.js?v=6" defer></script></head>
 <body id="top">
 <a class="skip" href="#start">رفتن به راهنما</a>
 <header><nav class="wrap">
@@ -35,15 +35,22 @@
 <div class="builder">
 <div class="switch" role="group" aria-label="کجا می‌خواید درس بخونید؟">
 <button id="plain" aria-pressed="true">چت معمولی</button><button id="folder" aria-pressed="false">ایجنت و پوشه</button></div>
-<div id="simple"><p>یه چت جدید، مثلاً توی ChatGPT، باز کنید. پایین همین بخش موضوع رو انتخاب کنید و دکمهٔ کپی رو بزنید. کل متن رو اونجا بفرستید. بعد از اولین سؤال، نوبت شماست که جواب بدید.</p></div>
+<div id="simple"><p>پیام پایین رو توی یه چت جدید بفرستید. اگه هنوز موضوعی انتخاب نکردید، همون پیام آماده رو کپی کنید تا با هم پیداش کنید.</p></div>
 <div id="files" hidden><ol>
 <li><a download href="academy-starter.zip">دانلود بستهٔ شروع (۱۷۱ کیلوبایت)</a> · از حالت فشرده خارجش کنید. این بسته شامل راهنماهای متنی آموزشه. برای شروع به پایتون نیاز ندارید.</li>
 <li>پوشه‌ای که AGENTS.md داخلشه رو توی Codex یا ایجنت خودتون باز کنید.</li>
 <li>پیام پایین رو کپی کنید و توی همون پروژه به ایجنت بدید. <a href="#setup">چک کردن دسترسی</a></li></ol></div>
-<div class="fields"><label>چی کار کنیم؟<select id="subject">
-<option value="0">ریاضی مدرسه</option><option value="1">پایتون</option><option value="2">انگلیسی</option><option value="3">موضوع خودم</option></select></label>
-<label>چقدر وقت دارید؟<select id="minutes"><option value="10">۱۰ دقیقه</option><option value="20">۲۰ دقیقه</option><option value="30">۳۰ دقیقه</option><option value="45">۴۵ دقیقه</option><option value="60">۶۰ دقیقه</option></select></label></div>
-<label id="custom" hidden>آخرش می‌خواید چه کاری ازتون بربیاد؟<textarea maxlength="500" rows="2" placeholder="می‌خوام چهره رو از نیم‌رخ بکشم"></textarea></label>
+<div class="fields">
+<label id="custom">چی دوست دارید یاد بگیرید؟ <span>(اختیاری)</span>
+<textarea dir="auto" maxlength="500" rows="2" placeholder="موضوع یا سؤالتون رو به هر زبانی بنویسید"></textarea></label>
+<div class="examples" role="group" aria-label="نمونه هدف‌ها">
+<small>مثلاً</small>
+<button type="button" data-example="0" aria-pressed="false">درصد و تخفیف</button>
+<button type="button" data-example="1" aria-pressed="false">حلقه در پایتون</button>
+<button type="button" data-example="2" aria-pressed="false">مکالمه در فرودگاه</button>
+</div>
+<label class="duration">زمان تمرین <select id="minutes"><option value="">بدون محدودیت زمانی</option><option value="5">۵ دقیقه</option><option value="10">۱۰ دقیقه</option><option value="20">۲۰ دقیقه</option><option value="30">۳۰ دقیقه</option><option value="45">۴۵ دقیقه</option><option value="60">۶۰ دقیقه</option></select></label>
+</div>
 <div class="prompt"><p id="draft" aria-live="polite"></p><small id="extra">موقع کپی، این متن هم به پیامتون اضافه می‌شه <a href="chat.txt" target="_blank">دستورهای آکادمی</a></small>
 <button id="sendcopy" class="copybutton"><svg aria-hidden="true" class="copy" viewBox="0 0 24 24"><path d="M9 8h11v13H9zM5 16H3V3h11v2"/></svg><span></span></button><textarea id="manualCopy" readonly hidden rows="6" aria-label="کپی دستی"></textarea></div>
 <small>موضوع رو همین‌جا توی مرورگر می‌نویسید. وقتی متن رو می‌فرستید، چت خودتون جواب می‌ده.</small>

@@ -37,32 +37,48 @@ all(".prompt .copybutton:not(#sendcopy)").forEach(button => {
   };
 });
 
-const subject = $("#subject"), minutes = $("#minutes"), customGoal = $("#custom textarea");
+const minutes = $("#minutes"), customGoal = $("#custom textarea");
 const copyStarter = $("#sendcopy"), manual = $("#manualCopy"), draft = $("#draft");
 let agent = false, resetLabel;
-const goal = [
- tr("I have a math test tomorrow. Give me a price that rises by a percentage and then falls by the same percentage. Let me predict the final price.", "فردا امتحان ریاضی دارم. یه قیمت بده که اول یه درصدی زیاد بشه و بعد همون درصد کم بشه. بذار خودم قیمت آخر رو حساب کنم."),
- tr("I know Python variables. Show me a short loop that keeps score in a quiz. Let me predict the output.", "توی پایتون متغیر رو بلدم. یه حلقهٔ کوتاه نشون بده که امتیاز یه بازی رو می‌شمره. بذار خودم حدس بزنم خروجی چیه."),
- tr("I missed my flight. Play the person at the airline desk. Start in English and let me ask for a new flight.", "از پروازم جا موندم. نقش مسئول باجه رو بازی کن. انگلیسی شروع کن و بذار خودم درخواست پرواز جدید بدم. توضیحاتت فارسی باشه.")
+const goals = [
+  tr("Let me work out the final price after two discounts.", "می‌خوام قیمت نهایی بعد از دو تا تخفیف رو حساب کنم."),
+  tr("Help me predict what a Python loop prints.", "می‌خوام یاد بگیرم خروجی یه حلقه توی پایتون رو حدس بزنم."),
+  tr("Help me practice asking for a new flight in English.", "می‌خوام درخواست تغییر پرواز رو به انگلیسی تمرین کنم.")
 ];
+const examples = all("[data-example]");
 function prepare() {
   $("#folder").setAttribute("aria-pressed",agent);
   $("#plain").setAttribute("aria-pressed",!agent);
   $("#files").hidden = !agent;
   $("#simple").hidden = $("#extra").hidden = agent;
-  $("#custom").hidden = subject.value !== "3";
-  const aim = goal[Number(subject.value)] || customGoal.value.trim();
-  const time = format(Number(minutes.value));
-  const lead = agent ? tr("Read AGENTS.md first. Tell me if you can't access it. ","اول AGENTS.md رو بخون. اگه دسترسی نداری بگو. ") : "";
-  draft.textContent = aim ? lead + aim + tr(" I have "+time+" minutes. Start with one task and wait for my attempt. If I ask, give just one hint. Don't save anything.", " "+time+" دقیقه وقت دارم. با یه تمرین شروع کن و منتظر جوابم بمون. اگه کمک خواستم فقط یه سرنخ بده. چیزی ذخیره نکن.") : tr("Type a goal above.","بالا بنویسید چه کاری می‌خواید یاد بگیرید.");
-  copyStarter.disabled = !aim;
+  const aim = customGoal.value.trim();
+  const parts = [];
+  if (agent) parts.push(tr("Read AGENTS.md first. Tell me if you can't access it.", "اول AGENTS.md رو بخون. اگه دسترسی نداری بگو."));
+  if (aim) parts.push(aim);
+  if (minutes.value) {
+    const time = format(Number(minutes.value));
+    parts.push(tr("I have "+time+" minutes.", time+" دقیقه وقت دارم."));
+  }
+  parts.push(aim
+    ? tr("Start with one small task and wait for my attempt. If I ask, give just one hint.", "با یه تمرین کوچیک شروع کن و منتظر جوابم بمون. اگه کمک خواستم فقط یه سرنخ بده.")
+    : tr("Ask me what I’d like to learn. If I’m unsure, help me choose. Ask one question at a time.", "اول ازم بپرس چی دوست دارم یاد بگیرم. اگه مطمئن نبودم کمکم کن انتخاب کنم. هر بار فقط یه سؤال بپرس."));
+  parts.push(tr("Don't save anything.", "چیزی ذخیره نکن."));
+  draft.textContent = parts.join("\n");
+  examples.forEach(button => button.setAttribute("aria-pressed", aim === goals[button.dataset.example]));
+  $(".examples").hidden = !!aim && !goals.includes(aim);
   manual.hidden = true;
   clearTimeout(resetLabel);
   $("#sendcopy span").textContent = agent ? tr("Copy message","کپی پیام ایجنت") : tr("Copy instructions + message","کپی دستورها و پیام من");
 }
 $("#folder").onclick=()=>{agent=true;prepare()};
 $("#plain").onclick=()=>{agent=false;prepare()};
-[subject,minutes,customGoal].forEach(field=>field.oninput=prepare);
+examples.forEach(button => button.onclick = () => {
+  const example = goals[button.dataset.example];
+  customGoal.value = customGoal.value.trim() === example ? "" : example;
+  prepare();
+});
+customGoal.oninput = prepare;
+minutes.onchange = prepare;
 prepare();
 copyStarter.onclick=async()=>{
   const text=(agent?"":$("#chat").content.textContent.trim()+"\n\n---\n\n")+draft.textContent;
