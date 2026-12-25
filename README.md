@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a href="#watch">Watch the film</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
+  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film">▶ Watch the 58s film</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
 </p>
 
 <a href="#start">
@@ -84,7 +84,7 @@ Pick a prompt below once your agent has read the instructions. You can spend fiv
 | **Edit a video** | “My rough cut runs 45 seconds. Help me cut it to 30. Make me justify each cut before suggesting yours.” |
 | **Have a hard conversation** | “Play a teammate who missed a deadline. Let me ask what happened and agree on a next step without assigning blame.” |
 
-**Something else?** “I want to learn ___ so I can ___. I have ___ minutes. Teach me in ___.” You can also ask to compare two paths. [More starting points](teaching/SUBJECTS.md) · [Prompt library](https://matinsenpai.github.io/senpai-academy/#prompts)
+**Something else?** “I want to learn ___ so I can ___. I have ___ minutes. Teach me in ___.” You can also ask to compare two paths. [More starting points](teaching/SUBJECTS.md) · [Prompt library](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#prompts)
 
 <a id="lesson"></a>
 
@@ -117,31 +117,7 @@ You need 20 more, starting from 80. That’s **25%**. Multiply 80 by 1.25 to che
 
 </details>
 
-The page saves nothing. [Try the interactive version](https://matinsenpai.github.io/senpai-academy/#demo) or ask your agent for the same kind of exercise in a different subject.
-
-<a id="watch"></a>
-
-## See a lesson in motion
-
-<!-- academy-poster -->
-<p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/#film">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-red.png">
-      <source type="image/webp" srcset="assets/paper-wave.webp">
-      <img src="assets/preview.gif" width="100%" alt="SenPai Academy film, from the first exercise to picking up the lesson in a second agent">
-    </picture>
-  </a>
-</p>
-<!-- /academy-poster -->
-
-<!-- academy-film -->
-<p align="center">
-  <a href="https://matinsenpai.github.io/senpai-academy/#film"><strong>▶ Watch with sound · 58 seconds</strong></a> ·
-  <a href="assets/academy-v4.mp4">Download 1080p</a> ·
-  <a href="assets/banner-red.png">Poster</a>
-</p>
-<!-- /academy-film -->
+The page saves nothing. [Try the interactive version](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#demo) or ask your agent for the same kind of exercise in a different subject.
 
 <a id="course"></a>
 
@@ -276,7 +252,7 @@ Models can make mistakes. Ask for the source, the exact criterion and a countere
 
 ## Project guide
 
-[Learning guide](https://matinsenpai.github.io/senpai-academy/#start) · [What changed](CHANGELOG.md) · [Teaching skills](skills/README.md) · [Protocol](SPEC.md) · [Security](SECURITY.md)
+[Learning guide](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4.mp4">Download film (1080p)</a> · [What changed](CHANGELOG.md) · [Teaching skills](skills/README.md) · [Protocol](SPEC.md) · [Security](SECURITY.md)
 
 Markdown is enough to teach. The optional [Python tools](tools/README.md) support [course state](tools/STATE.md) and [progress reports](tools/TRANSFER.md). Explore the [254 teaching scenarios](tests/cases/README.md), [acceptance tests](tests/acceptance.md) and [CI workflow](.github/workflows/ci.yml).
 
@@ -285,15 +261,6 @@ Markdown is enough to teach. The optional [Python tools](tools/README.md) suppor
 [MatinSenPai](https://github.com/MatinSenPai) is the sole maintainer. Please [open an issue](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) for bugs, teaching feedback or feature requests. External pull requests will be closed without merging. See the [contribution guide](CONTRIBUTING.md) for examples.
 
 **Technical reference** · [Protocol](SPEC.md) · [Permissions](docs/PERMISSIONS.md) · [Assessment](skills/assess/SKILL.md) · [Corrections](skills/correction/SKILL.md) · [Handoffs](skills/session-handoff/SKILL.md)
-
-<details>
-<summary>Earlier film and downloads</summary>
-
-<p align="center">
-  <a href="assets/SenPai-Academy-Paper-Wave-v3.mp4">Paper Wave III</a> · <a href="assets/SenPai-Academy-Paper-Wave-v2.mp4">Paper Wave II</a> · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Paper-Wave-v2.mp4">Download v2</a>
-</p>
-
-</details>
 
 ## License
 
