@@ -9,13 +9,34 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.9', '3.x']
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Check protocol, links and privacy defaults
-        run: python3 -m unittest discover -s tests -v
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Reject private paths before checking public files
+        run: python -B -m unittest discover -s tests -p test_project.py -k test_private_state_is_ignored
+      - name: Check protocol, teaching cards, public links and tools
+        run: python -B -m unittest discover -s tests -v
+      - name: Check the offline teaching case inventory
+        run: python -B tools/benchmark.py check
       - name: Inspect fictional course
-        run: python3 tools/academy.py tests/fixtures/course
+        run: |
+          python -B tools/academy.py tests/fixtures/course
+          python -B tools/academy.py --doctor tests/fixtures/course
+          python -B tools/academy.py --progress tests/fixtures/vault/Courses/feedback
+          python -B tools/academy.py --next tests/fixtures/vault/Courses/feedback
+          python -B tools/academy.py --history tests/fixtures/vault/Courses/feedback
+          python -B tools/academy.py --heatmap tests/fixtures/vault/Courses/feedback
+          python -B tools/academy.py --mermaid tests/fixtures/vault/Courses/feedback
+          python -B tools/academy.py --doctor tests/fixtures/vault/Courses/feedback
       - name: Check linked Obsidian example
-        run: python3 tools/vault.py --vault examples/obsidian check
+        run: |
+          python -B tools/vault.py --vault examples/obsidian check
+          python -B tools/vault.py --vault tests/fixtures/vault check

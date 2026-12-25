@@ -114,6 +114,60 @@ class Inspector(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Repeated skill"):
             parse(lesson(1) + "## Skill: AGREEMENT\n", 1, {})
 
+    def test_reflection_cannot_hide_observations(self):
+        body = lesson(4, exam="solo") + "\n## Reflection\n"
+        assisted = "## Skill: Price questions\n- Level: 2\n- Hint: 1\n- Evidence: Cued"
+        with self.assertRaisesRegex(ValueError, "0004.md: line .*Reflection"):
+            self.close_four(body + assisted)
+        for fence in ("```", "~~~"):
+            self.assertTrue(parse(body + fence + "md\n" + assisted + "\n" + fence, 4, {}))
+
+    def test_mix_evaluation_with_later_practice(self):
+        post = "\n## After assessment\n## Skill: Agreement\n- Level: 2\n- Hint: 1\n- Evidence: Cue"
+        _, _, exam, skills = self.close_four(lesson(4, exam="solo", level=1) + post)
+        self.assertEqual(exam, 8)
+        self.assertEqual(skills["agreement"].due, 5)
+        self.assertEqual(skills["agreement"].hint, 1)
+        with self.assertRaises(ValueError):
+            parse(lesson(1) + post, 1, {})
+        with self.assertRaises(ValueError):
+            parse(lesson(1, exam="solo", level=2, hint=1) + post, 1, {})
+
+    def test_only_one_spacing_increment_per_session(self):
+        skills = {}
+        parse(lesson(1), 1, skills)
+        post = "\n## After assessment\n## Skill: Agreement\n- Level: 3\n- Hint: 0\n- Evidence: New task"
+        parse(lesson(3, exam="solo") + post, 3, skills)
+        self.assertEqual(skills["agreement"].due, 7)
+
+    def test_unknown_alone_does_not_finish_exam(self):
+        with self.assertRaisesRegex(ValueError, "evaluated"):
+            parse(lesson(4, level=0, exam="peer"), 4, {})
+
+    def test_unavailable_followup_keeps_the_last_observed_result(self):
+        skills = {}
+        missing = ("## Skill: Agreement\n- Level: 0\n- Hint: 0\n"
+                   "- Evidence: Recording unavailable\n")
+        parse(lesson(1, exam="solo") + "\n## After assessment\n" + missing, 1, skills)
+        first = skills["agreement"]
+        self.assertEqual((first.level, first.observed, first.due), (3, 1, 3))
+        parse(lesson(2) + missing.replace("Agreement", "Listening"), 2, skills)
+        self.assertEqual(skills["listening"].level, 0)
+        self.assertEqual(skills["agreement"].due, 6)
+        parse(lesson(3, skill="Price") + missing, 3, skills)
+        self.assertEqual((skills["agreement"].level, skills["agreement"].observed,
+                          skills["agreement"].due), (3, 2, 6))
+        with self.assertRaisesRegex(ValueError, "evaluated"):
+            parse(lesson(4, exam="solo", level=0), 4, skills)
+
+    def test_explicit_stable_identity_after_language_change(self):
+        skills = {}
+        parse(lesson(1, skill="Price questions"), 1, skills)
+        parse(lesson(3, skill="پرسیدن قیمت", extra="- Id: Price questions"), 3, skills)
+        self.assertEqual(list(skills), ["price questions"])
+        self.assertEqual(skills["price questions"].name, "پرسیدن قیمت")
+        self.assertEqual(skills["price questions"].due, 7)
+
     def test_linked_history(self):
         link = self.history / "0004.md"
         try:

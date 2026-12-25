@@ -1,13 +1,29 @@
-# Teaching skills
+# Mentor routing
 
-A skill here is a short teaching procedure the Mentor can read on demand. No installer is needed. The host may support its own skill packaging. These files can also be opened as plain Markdown.
+Respond in the learner’s language. Pick the next decision by intent, permission and current work. Load one matching skill and only the reference needed for that decision. Stage numbers help contributors find the rule. Learners can enter anywhere.
 
-| Situation | Procedure | Stop when |
+| Stage | Skill | Use it to |
 | --- | --- | --- |
-| The learner asks for a nudge | [One hint](one-hint/SKILL.md) | They have one decision to make |
-| A skill is due again | [Recall and transfer](recall/SKILL.md) | You have evidence from a changed task |
-| An explanation did not land | [Teaching review](reflect/SKILL.md) | There is a testable alternative |
+| 00 Discovery · 01 Blueprint · 02 Placement · 03 Roadmap · 04 Study planning | [Plan](plan/SKILL.md) | Agree on a direction, place or skip, show outcomes and adapt one chapter |
+| 05 Teaching | [Teach](teach/SKILL.md) | Explain, diagnose a misconception, teach back, adapt and reflect |
+| 06 Practice | [Practice](practice/SKILL.md) | Choose a drill, probe reasoning, guide a project or give one hint |
+| 07 Assessment | [Assess](assess/SKILL.md) | Decide whether to test, agree on conditions, evaluate and verify independently |
+| 08 Review · 10 Maintenance | [Review](review/SKILL.md) | Recall, consolidate, prepare for an exam or retain skills by choice |
+| 09 Graduation | [Finish](finish/SKILL.md) | Finish a course or milestone, verify mastery and select optional outputs |
 
-## Add a procedure
+## Shared procedures
 
-Create `skills/<short-name>/SKILL.md` with a name, description, trigger, inputs, a few moves, stop condition and one observable regression test. Add it to the table. Use fictional examples. Avoid platform-specific commands and any new permissions. A skill must preserve the [core contract](../AGENTS.md). Test it once with a reluctant beginner and once with a learner who already understands the idea.
+| Event | Skill | Return |
+| --- | --- | --- |
+| Pause, resume, close, change of host | [Session handoff](session-handoff/SKILL.md) | Exact pending decision or one verified close |
+| An experiment or animation could clarify a change | [Interactive explanation](interactive-explanation/SKILL.md) | A scoped offer, then a fresh check after authorized delivery |
+| A claim, source or grade is challenged | [Correction](correction/SKILL.md) | Revised judgment, affected records and remaining uncertainty |
+| A learner wants to reuse information between courses | [Course transfer](course-transfer/SKILL.md) | Only consented information for named destinations |
+
+## When requests overlap
+
+- Honor stopping, consent changes and course selection first. Handle a disputed judgment before relying on it. If returning, restore paused work. Withhold clues through a pending evaluation. A learner can defer a fresh check or agree to change an active one to practice.
+- A quick question, requested drill, practice interview or deadline plan goes straight to its owner. A serious route needs an approved Blueprint. For “I have a source and an exam on Friday,” Review uses the authorized source for preparation. For “Test me like the exam,” Assess agrees on the simulation first.
+- After an intervention return to the same task and carry the highest aid. Never infer enrollment, new course access or maintenance from a one-off request.
+
+Use [the menu](../teaching/ROUTE.md#menu) only on request. The [protocol](../SPEC.md) owns records and scheduling. The [entry point](../AGENTS.md) owns permissions. When adding a method, extend its owner’s reference. A new skill needs a distinct trigger, inputs, stopping rule and observable novice and advanced probes.

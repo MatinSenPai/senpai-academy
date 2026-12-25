@@ -1,3 +1,7 @@
+> **Maintainer use only.** MatinSenPai is the sole maintainer of SenPai Academy. External pull requests will be closed without merging. Please [open an issue](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) to share your report or suggestion.
+
+## Related issue
+
 ## What changed for a learner?
 
 ## Evidence

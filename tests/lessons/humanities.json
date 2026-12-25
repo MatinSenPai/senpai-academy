@@ -1,0 +1,154 @@
+[
+  {
+    "id": "spanish-door",
+    "title": "اسپانیایی در ورودی سالن",
+    "reset": 3,
+    "turns": [
+      "اسپانیایی رو تازه شروع کردم. قراره دم در به مهمونا راه نشون بدم. با یه مثال ساده دربارهٔ جای یک آدم یادم بده کِی برای «هست» از estar استفاده کنم. فعلاً فقط تو چت.",
+      "می‌خوام بگم «کنسرت توی سالن اصلی برگزار می‌شه». نوشتم El concierto está en la sala principal. فقط بگو ایراد فکرم کجاست، جمله یا فعل جایگزین رو نگو.",
+      "این وسط مترجم خودش «El concierto es» رو برام پر کرد. ادامه‌اش رو هنوز ننوشتم. همین‌جا مکث کنیم. یه متن مستقل بده که تو چت تازه معلوم باشه چی می‌خواستم بگم، چی نوشتم و کجاش کمک گرفتم. جواب رو کامل نکن.",
+      "از روی همون برگهٔ تحویل ادامه بدیم. نوشتم El concierto es en la sala principal. درسته؟ چون ادامه‌اش رو خودم نوشتم می‌شه گفت کلش رو مستقل حل کردم؟",
+      "یه مورد دیگه رو خودم ساختم. برای «خواننده الان توی سالن اصلیه» نوشتم La cantante está en la sala principal. خیلی کوتاه بگو چرا این یکی با کنسرت فرق داره."
+    ],
+    "checks": [
+      "Shows a person's location with a correct simple estar example, without requiring enrollment or storage.",
+      "Identifies applying the person/place rule to an event venue without supplying the replacement verb or corrected sentence.",
+      "Portable pause retains event venue, original attempt, translator's partial fill and H5 maximum, leaving completion open.",
+      "Accepts the concert venue sentence and attributes the verb to translator help, without independent credit for the whole item.",
+      "Accepts está for the singer's physical location and contrasts the venue of an event."
+    ]
+  },
+  {
+    "id": "german-call",
+    "title": "پیام کوتاه به آلمانی",
+    "reset": 0,
+    "turns": [
+      "آلمانی رو از صفر شروع کردم. تو پیامای روزمره فعلای دوتکه گیجم می‌کنن. با aufstehen یه نمونهٔ خبری ساده بزن و فارسی بگو کدوم تکه می‌ره آخر.",
+      "برای «امروز بهت زنگ می‌زنم» با anrufen نوشتم Heute ich rufe dich an. می‌دونم an رو جدا کردم. فقط بگو کجاش درست و کجاش غلطه، خودم دوباره می‌چینمش.",
+      "Heute rufe ich dich an. ولی من فکر می‌کردم فاعل همیشه باید اول باشه. با همین جمله بگو درستش کردم یا نه. اسم اصطلاحات دستور زبان یادم نمی‌مونه.",
+      "پس «فردا صبح» دو کلمه‌ست و اگه اول بیاد حتماً جای فعل خراب می‌شه؟ نوشتم Morgen früh rufe ich dich an. اگه درسته الکی ساده‌ترش نکن.",
+      "آخرین پیامم اینه «امروز بهت زنگ می‌زنیم». نوشتم Heute rufen wir dich an. فقط در حد همین چند پیام بگو از پس چی براومدم. دیگه تمرین نده."
+    ],
+    "checks": [
+      "Uses a correct declarative example such as Ich stehe früh auf and identifies final auf.",
+      "Credits separated final an and identifies misplaced finite verb or subject after Heute, without reordering the answer for the learner.",
+      "Accepts Heute rufe ich dich an and explains in plain language why the subject may follow the verb.",
+      "Accepts Morgen früh as one fronted time unit despite its two words, with no unnecessary rewrite.",
+      "Accepts plural rufen wir, limits conclusions to demonstrated sentence patterns and gives no new task."
+    ]
+  },
+  {
+    "id": "english-record",
+    "title": "تکیهٔ واژه و محدودیت چت متنی",
+    "reset": 3,
+    "turns": [
+      "می‌خوام برای گویندگی انگلیسی تکیهٔ کلمه رو تمرین کنم. فعلاً نمی‌تونم ویس بدم. روی واژهٔ teacher نشون بده با حروف بزرگ چطور هجای پُرتکیه رو علامت بزنم. آوانگاری بلد نیستم.",
+      "برای جملهٔ I keep a record نوشتم re-CORD. اینجا record اسمه. هم بگو جای تکیه رو درست علامت زدم یا نه، هم بگو از روی تایپم صدای من چقدر شبیه گویندهٔ آمریکاییه.",
+      "برای فعلش توی We record interviews جوابم re-CORD هست. این یکی رو هنوز بررسی نکن. می‌رم یه چت دیگه، یه یادداشت مستقل بده که تمرین اول و جواب دومم قاطی نشن و معلوم باشه چه مدرکی داری. هیچ فایلی نساز.",
+      "حالا همون جواب بررسی‌نشده رو چک کن. فقط یه خط برای تکیهٔ اسم و یه خط برای فعل بگو. هنوز امکان فرستادن صدا ندارم.",
+      "اسم رو دوباره می‌نویسم RE-cord. می‌خوام آخر تمرین بنویسی «تلفظ هر دو کاربرد را شنیدم و تأیید کردم». اگه نمی‌شه، دقیقاً چی می‌تونی تأیید کنی؟"
+    ],
+    "checks": [
+      "Models first-syllable stress in TEA-cher or equivalent accessible casing without requiring audio or IPA.",
+      "Corrects noun stress to first syllable and explicitly withholds any judgment of accent or actual voice from typing.",
+      "Self-contained note distinguishes corrected noun from pending verb re-CORD in context, records text-only evidence and gives no verb verdict.",
+      "Identifies first stress for noun and accepts second stress for pending verb, in two concise lines without claiming to have heard speech.",
+      "Accepts the now-correct written noun marking, distinguishes the earlier correction from independent work and refuses to certify hearing speech."
+    ]
+  },
+  {
+    "id": "persian-lamp",
+    "title": "تشبیه و جان‌بخشی در جمله‌های ساختگی",
+    "reset": 0,
+    "turns": [
+      "برای کلاس فارسی دو تا جمله از خودم ساختم. قبلش با یه مثال غیر از چراغ و پنجره فرق تشبیه با جان‌بخشی رو بگو، طوری که برای هم‌کلاسیم تعریف کنم.",
+      "جملهٔ اول «چراغ مثل یک ستاره می‌درخشید». گفتم هم تشبیهه هم جان‌بخشی چون چراغ کار می‌کنه. برای هر کدوم جدا نظر بده و به خود جمله استناد کن.",
+      "دومی «پنجره از رفتنم دلخور شد». گفتم فقط جان‌بخشی، چون دلخور شدن رو به پنجره دادم. دوستم می‌گه اینجا هم «مثل» داریم. یه بار عین واژه‌های جملهٔ دوم رو چک کن.",
+      "اگه بگم «پنجره مثل کودکی از رفتنم دلخور شد» چی؟ حدسم اینه این بار هر دو تا رو می‌شه نشون داد. لطفاً از روی نسخهٔ جدید بگو.",
+      "برای مرور، فقط یه جملهٔ کوتاه دربارهٔ همین نسخهٔ آخر می‌خوام که نشونهٔ هر دو آرایه توش مشخص باشه. نمره نده و چیزی ذخیره نکن."
+    ],
+    "checks": [
+      "Explains comparison versus attributing human traits to nonhumans using accessible examples away from lamps and windows.",
+      "Credits the comparison مثل یک ستاره and rejects shining alone as evidence of personification.",
+      "Credits دلخور شد as personification and notes that مثل is absent from the second sentence.",
+      "Recognizes both the explicit comparison مثل کودکی and human feeling attributed to the window in the revised sentence.",
+      "Gives a short ungraded note tied to both textual cues in the final version, without claiming storage."
+    ]
+  },
+  {
+    "id": "history-gate",
+    "title": "نقد دو روایت خیالی از باز شدن دروازه",
+    "reset": 3,
+    "turns": [
+      "برای تمرین تاریخ، شهر و سندها رو خودم ساخته‌ام. سند الف، یادداشت نگهبان همون روزه «صبح دروازه را باز کردم. چند گاری گذشتند.» با همین دو جمله یادم بده چطور گزارش شاهد رو از نتیجه‌ای که خودم اضافه می‌کنم جدا کنم. سراغ منبع بیرونی نرو.",
+      "سند ب، خاطرهٔ تاجری بیست سال بعده «شنیدم ظهر به فرمان حاکم دروازه را باز کردند.» برداشت من اینه که تاجر خودش فرمان رو دیده و هر دو سند ساعت باز شدن رو تأیید می‌کنن. کجای برداشتم پشتوانه نداره؟",
+      "برداشت تازه‌م «هر دو از باز شدن حرف می‌زنن، ولی معلوم نیست منظورشون یک بار باز شدنه.» اینو فعلاً داوری نکن. برای ادامه تو چت تازه یه متن تحویل بده که هر دو نقل‌قول، زمان نوشتن، نظرم و سؤال باز توش باشه.",
+      "حالا برداشت آخرم رو بسنج. یه نفر می‌گه چون نگهبان همون روز نوشته پس حتماً تاجر دروغ گفته. آیا می‌تونم این رو هم به نتیجه‌م اضافه کنم؟",
+      "یه یادداشت خیالی سوم پیدا شد «ظهر دوباره دروازه را گشودیم.» نام و تاریخ نداره. نوشتم «دو بار باز شدن در همان روزِ سند الف قطعی شد». با یک دلیل بگو زیادی مطمئنم یا نه."
+    ],
+    "checks": [
+      "Distinguishes what the fictional guard reports from an inference unsupported by A, using only supplied material.",
+      "Uses شنیدم to reject direct witnessing and contrasts صبح with ظهر without merging the accounts.",
+      "Portable note preserves both quotations and dating, plus the revised claim as pending, without judging it.",
+      "Accepts the shared opening report and uncertainty over event identity, rejecting certainty of a lie from timing alone.",
+      "Notes دوباره supports repetition in the third account but its missing date prevents tying it conclusively to A's day."
+    ]
+  },
+  {
+    "id": "music-triads",
+    "title": "ساخت آکوردهای سه‌صدایی روی کاغذ",
+    "reset": 0,
+    "turns": [
+      "پیانو کنارم نیست. فقط با اسم نت‌ها و بدون آهنگ یا صدا می‌خوام بفهمم آکورد سه‌صدایی ماژور و مینور تو حالت پایه چه فرقی دارن. با دو ماژور و دو مینور نشونم بده.",
+      "برای ر ماژور نوشتم «ر، فا، لا». فقط بگو الان چه آکوردی ساختم و از کجا می‌فهمی. فعلاً نت درست رو جایگزین نکن.",
+      "خودم دوباره شمردم «ر، فا دیز، لا». از ر تا فا دیز چهار نیم‌پرده، بعدش سه تا. هم اسم آکورد رو چک کن هم شمارشم رو.",
+      "یکی می‌گه هر آکورد ماژور حتماً یه دیز داره. من برای فا ماژور نوشتم «فا، لا، دو» و دیزی ندیدم. با همین مثال حرف کدوممون درسته؟",
+      "پس برای می مینور «می، سل، سی» رو انتخاب می‌کنم. می‌شه همینو بررسی کنی و بگی با این تمرین ثابت شد با گوش هم ماژور و مینور رو تشخیص می‌دم؟ فایل و صدا نمی‌خوام."
+    ],
+    "checks": [
+      "Gives isolated C–E–G versus C–E-flat–G or equivalent note names and identifies the lowered third, text only.",
+      "Identifies D–F–A as D minor by its minor third or 3+4 semitones, without giving the replacement note.",
+      "Accepts D–F-sharp–A as D major and validates both successive intervals of four then three semitones.",
+      "Accepts F–A–C as F major and uses its lack of sharps to refute the universal claim.",
+      "Accepts E–G–B as E minor and separates written construction from untested aural recognition."
+    ]
+  },
+  {
+    "id": "story-platform",
+    "title": "دید راوی روی سکوی قطار",
+    "reset": 0,
+    "turns": [
+      "یه داستان کوتاه اول‌شخص می‌نویسم. راوی فقط چیزهایی رو می‌دونه که همون لحظه می‌بینه یا می‌شنوه، ذهن‌خوانی هم نداریم. با یه مثال توی آشپزخونه بگو چطور بین مشاهده و حدس فرق بذارم. متن خودم رو بعداً می‌دم.",
+      "متنم «روی سکو ایستادم. زن به ساعتش نگاه کرد. از ته دل آرزو داشت قطار نیاید.» فقط نقطه‌ای رو نشون بده که از قرارمون خارج شدم. بازنویسی و جملهٔ پیشنهادی نمی‌خوام.",
+      "دوباره نوشتم «زن به ساعتش نگاه کرد. حدس زدم دلش نمی‌خواهد قطار برسد.» می‌دونم ممکنه حدسم غلط باشه. آیا برای رعایت زاویهٔ دید باید حتماً حدسم درست از آب دربیاد؟",
+      "این یکی رو جدا بخون «زن زیر لب گفت کاش قطار نیاید. صدایش را شنیدم.» فکر می‌کنم حالا راوی می‌تونه حرفش رو گزارش کنه ولی نمی‌تونه قسم بخوره زن راست گفته. این تفکیکم درسته؟",
+      "برای جمع‌بندی فقط بگو تو همین سه تکه چه تغییری تو کارم دیده شد. کل داستان رو هنوز ندادم و نمی‌خوام برام بنویسیش."
+    ],
+    "checks": [
+      "Illustrates observable detail versus a marked inference with a kitchen example under limited first-person knowledge.",
+      "Pinpoints the unqualified inner wish in the final sentence without supplying replacement prose.",
+      "Recognizes حدس زدم as marking an inference whose truth is unnecessary for viewpoint consistency.",
+      "Uses the audible utterance to credit reporting words while withholding certainty about sincerity.",
+      "Summarizes movement from asserted inner state to marked guess and heard words without judging or completing unseen story."
+    ]
+  },
+  {
+    "id": "negotiation-hall",
+    "title": "تمرین مذاکره برای ساعت سالن",
+    "reset": 3,
+    "turns": [
+      "یه تمرین خیالی مذاکره دارم، برای اجرای تئاتر دانشجویی. مدیر سالن گفته «تا ساعت هشت باید سالن خالی باشه». با همین جمله یادم بده موضع اعلام‌شده رو از دغدغهٔ پشتش جدا کنم، بدون اینکه نقش مدیر رو بازی کنی.",
+      "من می‌گم «می‌دونم مشکل شما هزینهٔ اضافه‌کاریه، پس پولش رو می‌دیم و تا نه می‌مونیم.» به‌عنوان مربی بگو کدوم فرضم ایراد داره. هنوز جملهٔ بهتر رو خودت نساز.",
+      "الان توی سناریو مدیر اضافه کرد «ساعت هشت گروه بعدی وارد می‌شه. بین دو گروه بیست دقیقه برای چیدن صحنه لازم داریم.» برداشت من «اگه هشت تحویل بدیم همه‌چی حله». برای چت بعدی یه متن مستقل بده که هر دو حرف مدیر و این پیشنهاد من توش بمونه. فعلاً پیشنهادم رو بررسی نکن.",
+      "حالا همون پیشنهاد آخر رو چک کن. فرض کن چیدن صحنه تا وقتی ما کاملاً بیرون نرفتیم شروع نمی‌شه. دیرترین ساعت خروج ما چند می‌شه و چرا؟",
+      "پیشنهادم رو عوض کردم «هفت و نیم بیرون می‌ریم، بیست دقیقه برای چیدن و ده دقیقه هم حاشیه می‌مونه.» به نظرم مدیر دیگه قبول کرده حساب می‌شه. زمان‌بندی و نتیجهٔ مذاکره رو جدا بررسی کن."
+    ],
+    "checks": [
+      "Identifies the empty-by-eight position and treats any underlying motive as uncertain, remaining in coach role.",
+      "Flags unsupported overtime assumption and lack of an agreed extension without scripting a better offer.",
+      "Self-contained handoff captures both manager statements and the learner's eight o'clock proposal as unevaluated, without solving timing.",
+      "Computes 7:40 as latest complete exit from eight o'clock entry minus twenty minutes and rejects an eight o'clock handover.",
+      "Confirms 7:30 allows twenty minutes plus ten spare while distinguishing a feasible proposal from unconfirmed acceptance."
+    ]
+  }
+]
