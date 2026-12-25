@@ -7,8 +7,8 @@
 <meta property="og:image" content="https://matinsenpai.github.io/senpai-academy/wave.webp">
 <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vazir-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css?v=5">
-<script src="chapters.js?v=5" defer></script></head>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css?v=6">
+<script src="chapters.js?v=6" defer></script></head>
 <body id="top">
 <a class="skip" href="#start">Skip to guide</a>
 <header><nav class="wrap">
@@ -34,15 +34,22 @@
 <div class="builder">
 <div class="switch" role="group" aria-label="Where will you study?">
 <button id="plain" aria-pressed="true">Chat only</button><button id="folder" aria-pressed="false">Agent + folder</button></div>
-<div id="simple"><p>Open a new conversation in your usual AI chat. Choose a goal below. Copy the full message and paste it into that conversation. The first reply should leave you a question to answer.</p></div>
+<div id="simple"><p>Copy the message into a new AI chat. You can start with it as is and choose a topic together.</p></div>
 <div id="files" hidden><ol>
 <li><a download href="academy-starter.zip">Download the starter ZIP (171 KB)</a> · Extract it. The starter includes Markdown teaching files. You can start without Python.</li>
 <li>Open the folder containing AGENTS.md in Codex, Claude Code or another agent.</li>
 <li>Copy the message below and send it in that workspace. <a href="#setup">Check access</a></li></ol></div>
-<div class="fields"><label>Subject<select id="subject">
-<option value="0">School math</option><option value="1">Python</option><option value="2">English</option><option value="3">My own goal</option></select></label>
-<label>Time<select id="minutes"><option value="10">10 min</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option></select></label></div>
-<label id="custom" hidden>What would you like to be able to do?<textarea maxlength="500" rows="2" placeholder="I want to draw faces in profile"></textarea></label>
+<div class="fields">
+<label id="custom">What would you like to learn? <span>(optional)</span>
+<textarea dir="auto" maxlength="500" rows="2" placeholder="Try a topic or a question in any language"></textarea></label>
+<div class="examples" role="group" aria-label="Example goals">
+<small>Try an example</small>
+<button type="button" data-example="0" aria-pressed="false">Percentages</button>
+<button type="button" data-example="1" aria-pressed="false">Python loops</button>
+<button type="button" data-example="2" aria-pressed="false">Airport English</button>
+</div>
+<label class="duration">Time limit <select id="minutes"><option value="">No time limit</option><option value="5">5 min</option><option value="10">10 min</option><option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option></select></label>
+</div>
 <div class="prompt"><p id="draft" aria-live="polite"></p><small id="extra">Copy includes the full <a href="chat.txt" target="_blank">chat instructions</a></small>
 <button id="sendcopy" class="copybutton"><svg aria-hidden="true" class="copy" viewBox="0 0 24 24"><path d="M9 8h11v13H9zM5 16H3V3h11v2"/></svg><span></span></button><textarea id="manualCopy" readonly hidden rows="6" aria-label="Copy manually"></textarea></div>
 <small>Your goal stays on this page until you paste it elsewhere. No model is connected here.</small>

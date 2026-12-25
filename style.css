@@ -160,7 +160,7 @@ html[dir=rtl] .git .go{transform:rotate(-45deg)}
 #choices button:disabled:not([aria-pressed=true]){color:#49443f;background:#bfbab2}
 @media(max-height:680px){aside{max-height:calc(100vh - 130px);overflow:auto}}
 [hidden]{display:none!important}
-.switch,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .switch{border-bottom:1px solid #47433d;gap:0}
 .switch button{padding:10px 0 16px;font-weight:800;border-bottom:3px solid transparent;color:#bdb9b2}
 .switch button[aria-pressed=true]{color:#fff7e6;border-color:var(--red)}
@@ -169,11 +169,20 @@ html[dir=rtl] .git .go{transform:rotate(-45deg)}
 .builder li{margin-block:8px}
 .builder li::marker{color:var(--accent);font-weight:bold}
 .builder a{text-decoration:underline;text-underline-offset:4px;color:#ffe0cd}
-.fields{margin:22px 0;grid-template-columns:1.2fr 1fr}
+.fields{margin:22px 0}
+#custom span{color:var(--soft);font-weight:400}
+#custom textarea{font-size:16px;line-height:1.5;padding:10px 12px}
+#custom textarea::placeholder{color:#aba69e}
+.examples,.duration{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.examples button{color:var(--bone);font-size:14px;border:1px solid #494644;border-radius:4px;padding:5px 10px;min-height:36px}
+.examples button:hover,.examples button[aria-pressed=true]{border-color:var(--accent);color:#ffe0cd;background:#291714}
+.duration{margin-top:16px;gap:12px}
+.duration select{margin:0;width:auto;max-width:100%;font-size:16px;min-height:42px}
+#draft{unicode-bidi:plaintext}
 .builder label{font-size:15px;color:#d9d3ca;font-weight:700}
 select,textarea{display:block;width:100%;margin-top:7px;min-height:48px;color:var(--bone);background:#100f0e;border:1px solid #68635c;border-radius:4px;font:inherit;padding:8px}
 textarea{resize:vertical;font-weight:450}
-#custom{display:block;margin-bottom:16px}
+#custom{display:block;margin-bottom:10px}
 .builder .prompt{border-inline-start:3px solid var(--red);margin-bottom:10px}
 #sendcopy{margin:20px 0 0;background:#c72116;color:white;font-size:16px;border:0;padding:10px 18px;font-weight:750}
 #sendcopy:hover{background:#a51b10}
@@ -187,7 +196,7 @@ textarea{resize:vertical;font-weight:450}
 #bars span:nth-child(2){background:#cd2014;color:#fff;animation-delay:.15s}
 #bars span:nth-child(3){animation-delay:.3s}
 @keyframes drawbar{from{transform:scaleX(.1);opacity:.2}to{transform:none;opacity:1}}
-@media(max-width:540px){.fields{gap:9px}.fields label,.fields select{font-size:14px}.switch{font-size:16px}.actions{font-size:14px}.builder .prompt{padding:15px}.meta{flex-wrap:wrap}.intro{padding-top:27px}}
+@media(max-width:540px){.switch{font-size:16px}.actions{font-size:14px}.builder .prompt{padding:15px}.meta{flex-wrap:wrap}.intro{padding-top:27px}}
 @media(prefers-reduced-motion:reduce){#bars span{animation:none}}
 #handoff{margin-top:20px}
 #handoff summary{font-size:17px;padding-bottom:0}
