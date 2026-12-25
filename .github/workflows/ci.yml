@@ -8,11 +8,16 @@ permissions:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.runner }}
     strategy:
       fail-fast: false
       matrix:
-        python: ['3.9', '3.x']
+        include:
+          # setup-python provides 3.9 binaries for Ubuntu 24.04.
+          - python: '3.9'
+            runner: ubuntu-24.04
+          - python: '3.x'
+            runner: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
