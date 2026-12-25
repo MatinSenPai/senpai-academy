@@ -32,7 +32,7 @@
 
 ## اولین درس رو چطور شروع کنم؟
 
-۱. **پروژه رو بگیر.** [فایل ZIP رو دانلود کن](https://github.com/MatinSenPai/senpai-academy/archive/refs/heads/main.zip) و از حالت فشرده دربیار. اگه با Git راحتی، می‌تونی پروژه رو کلون کنی.
+۱. **[بستهٔ شروع رو دانلود کن](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip) (۱۷۱ کیلوبایت)** و از حالت فشرده دربیار. همین فایل‌های Markdown برای درس خوندن کافیه. برای ابزارهای اختیاری و مثال‌ها، دستور Git پایین رو ببین.
 
 ۲. **یکی از ایجنت‌هات رو انتخاب کن.** پوشه‌ای که فایل [AGENTS.md](AGENTS.md) توشه رو توی ایجنت باز کن. اگه از ترمینال استفاده می‌کنی، ایجنت رو از داخل همون پوشه اجرا کن. [راهنمای هر ایجنت](adapters/README.md)
 
@@ -52,9 +52,11 @@
 <summary><strong>با ترمینال کار می‌کنی؟</strong> پروژه رو با Git بگیر</summary>
 
 ```sh
-git clone --single-branch https://github.com/MatinSenPai/senpai-academy.git
+git clone --depth 1 --single-branch https://github.com/MatinSenPai/senpai-academy.git
 cd senpai-academy
 ```
+
+این دستور فقط آخرین نسخه رو می‌گیره. کلون معمولی ویدئوهای قدیمی رو هم از تاریخچه دانلود می‌کنه.
 
 حالا از همین پوشه ایجنتت رو اجرا کن. مثلاً اگه OpenCode رو قبلاً نصب کردی، دستور `opencode` رو بزن. برای شروع دوره مطمئن شو می‌تونه [فایل AGENTS.md](AGENTS.md) و [راهنمای تدریس](teaching/PLAYBOOK.md) رو بخونه.
 

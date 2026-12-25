@@ -130,22 +130,33 @@ class Package(unittest.TestCase):
                     and "github.io/" not in url and url != film}
 
         self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
-        with self.public_file("assets/preview.gif").open("rb") as stream:
-            self.assertIn(stream.read(6), (b"GIF89a", b"GIF87a"))
 
-    def test_film_assets(self):
-        for language in ("", "-fa"):
-            with self.public_file(f"assets/paper-wave{language}.webp").open("rb") as stream:
-                header = stream.read(128)
-                self.assertEqual(header[8:12], b"WEBP")
-                self.assertIn(b"ANIM", header)
-        for film in ("SenPai-Academy-Paper-Wave-v2", "academy-v4", "academy-v4-fa"):
-            with self.public_file(f"assets/{film}.mp4").open("rb") as stream:
-                self.assertEqual(stream.read(8)[4:], b"ftyp")
+    def test_lightweight_start_in_every_language(self):
+        guides = [Path("README.fa.md"), Path("README.md"), *tracked("docs/i18n/README.*.md")]
+        self.assertGreaterEqual(len(guides), 12)
+        repo = "https://github.com/MatinSenPai/senpai-academy"
+        for guide in guides:
+            body = self.public_file(guide).read_text(encoding="utf-8")
+            with self.subTest(guide=guide):
+                self.assertIn(f"{repo}/releases/download/v0.4.0/academy-starter.zip", body)
+                self.assertIn(f"git clone --depth 1 --single-branch {repo}.git", body)
+                self.assertIn("?v=0.4.0#film", body)
+                self.assertIn("AGENTS.md", body)
+                self.assertIn("CHAT.md", body)
+                self.assertIn("issues/new/choose", body)
+                self.assertNotIn("archive/refs/heads/main.zip", body)
+
+    def test_media_stays_out_of_the_checkout(self):
+        # Use the index so even an accidental staged film is caught before release.
+        assets = tracked("assets")
+        for path in assets:
+            self.assertNotIn(path.suffix.lower(), {".mp4", ".mov", ".webm"}, path)
+        size = sum(self.public_file(path).stat().st_size for path in assets)
+        self.assertLess(size, 3 * 1024 * 1024, "Keep large media in Releases or Pages")
 
     def test_entry_points(self):
         for name in ("CLAUDE.md", "GEMINI.md", "README.md", "README.fa.md"):
             self.assertIn("AGENTS.md", self.public_file(name).read_text(encoding="utf-8"))
-        for image in ("logo", "banner", "senpai-academy", "banner-red", "banner-red-fa"):
+        for image in ("logo", "senpai-academy"):
             with self.public_file(f"assets/{image}.png").open("rb") as stream:
                 self.assertEqual(stream.read(8), b"\x89PNG\r\n\x1a\n")
