@@ -55,4 +55,103 @@ Vous pouvez rester dans la conversation. Pour conserver vos progrès, autorisez 
 
 Après un indice, essayez un autre exercice sans aide. Vous pouvez terminer le parcours sans passer le défi final. Pour valider la maîtrise du sujet, il faut le réussir.
 
+<p align="center"><a href="#start">Commencer</a> · <a href="#uses">Usages</a> · <a href="#lesson">Leçon</a> · <a href="#course">Parcours</a> · <a href="#notebook">Reprendre</a> · <a href="#faq">FAQ</a></p>
+
+<a id="start"></a>
+
+## Commencez ici
+
+1. Téléchargez et décompressez le kit de démarrage, ou utilisez les instructions de chat.
+2. Ouvrez dans votre agent le dossier qui contient `AGENTS.md`.
+3. Décrivez votre objectif et ce que vous voulez savoir faire seul.
+
+Python et Obsidian ne sont pas nécessaires pour commencer. Votre agent doit avoir son propre accès à un modèle.
+
+<a id="uses"></a>
+
+## Que pouvez-vous apprendre ?
+
+| Objectif | Exemple |
+| --- | --- |
+| Programmation | Apprendre Python ou Rust avec un petit projet et écrire vous-même la première étape. |
+| Langues | Pratiquer le français ou l’anglais dans une situation réelle, puis recevoir une correction. |
+| École et université | Étudier la physique, les mathématiques ou un résumé de recherche en séparant les preuves des hypothèses. |
+| Examens | Résoudre de nouvelles questions proches de l’examen sans voir les réponses. |
+| Réseaux et informatique | Suivre une requête HTTP ou un paquet réseau étape par étape. |
+| Compétences relationnelles | Répéter un entretien ou une conversation difficile avec un retour concret. |
+
+<a id="course"></a>
+
+## Le fonctionnement d’un parcours long
+
+Pour un objectif sérieux, le mentor affiche d’abord un Blueprint et attend votre approbation. Il demande ensuite **séparément** l’autorisation de créer le dossier de cours Academy, en montrant le chemin, les fichiers et l’option chat uniquement. Après cette autorisation, il demande si vous voulez des notes liées ou un carnet de suivi. Puis il demande si Obsidian est déjà disponible ou si vous souhaitez une proposition d’installation. Aucun fichier de notes et aucun logiciel ne sont créés sans accord explicite. Markdown suffit toujours.
+
+Le projet de programmation reste dans un dossier distinct des données du cours. La création de fichiers, l’exécution et l’installation ont chacune leur propre autorisation. Une question courte ou un exercice ne déclenche pas l’inscription complète à un cours.
+
+<a id="notebook"></a>
+
+## Mettre en pause et reprendre
+
+Choisissez un résumé à copier ou autorisez un dossier privé hors du projet. Sans autorisation, le chat et Markdown restent disponibles. Les tentatives et les indices ne sont enregistrés qu’après votre accord. Ne partagez pas vos fichiers ni votre historique sans le décider.
+
+<a id="faq"></a>
+
+## Questions fréquentes
+
+<details><summary>L’agent se souvient-il automatiquement de moi ?</summary>
+
+Non. Les agents ne se synchronisent pas automatiquement. Le dossier du cours, les notes et Obsidian sont des choix séparés qui demandent votre accord. Vérifiez les fichiers avant de les partager.
+</details>
+
+<details><summary>Puis-je utiliser un autre agent ?</summary>
+
+Oui. Choisissez un agent qui peut lire le dossier du projet ou `CHAT.md`. Demandez-lui de lire `AGENTS.md` et de signaler clairement tout accès impossible.
+</details>
+
+<details><summary>Le défi final est-il obligatoire ?</summary>
+
+Vous pouvez terminer le parcours sans le faire. Pour confirmer la maîtrise, il faut réussir un défi final indépendant.
+</details>
+
+<a id="lesson"></a>
+
+## Une courte leçon
+
+Un prix de 100 augmente de 20 %, puis baisse de 20 % du nouveau prix. Le résultat est-il supérieur à 100, inférieur ou égal à 100 ? Faites une prédiction avant d’ouvrir la réponse.
+
+<details><summary>Vérifier la réponse</summary>
+
+Le nouveau prix est 120. La remise vaut 20 % de 120, soit 24. Le résultat est **96**. Les pourcentages sont identiques, mais le montant de départ a changé.
+</details>
+
+## Guide et liens utiles
+
+[Compétences pédagogiques](../../skills/README.md) · [Guide Obsidian](../../OBSIDIAN.md) · [Autorisations et confidentialité](../../docs/PERMISSIONS.md) · [Mises à jour et récupération](../../UPDATES.md) · [Tests](../../tests/acceptance.md)
+
+## Contribuer
+
+MatinSenPai assure la maintenance du projet. Signalez les erreurs et idées dans un Issue. N’envoyez pas de Pull Request.
+
+
+## Licence
+
+SenPai Academy est un projet indépendant sous [Apache License 2.0](../../LICENSE).
+
 [Signaler un problème ou proposer une amélioration](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) · [AGENTS.md](../../AGENTS.md) · [Privacy](../../PRIVACY.md) · [Apache 2.0](../../LICENSE)
+<a id="guide"></a>
+
+## Guide du projet
+
+Consultez le protocole, les permissions et la confidentialité dans les fichiers liés. [Protocol](../../SPEC.md) · [Permissions](../../docs/PERMISSIONS.md) · [Privacy](../../PRIVACY.md) · [Teaching skills](../../skills/README.md)
+
+<a id="contributing"></a>
+
+## Contribuer
+
+MatinSenPai maintient ce projet. Ouvrez une Issue pour les erreurs ou suggestions, pas de Pull Request.
+
+<a id="license"></a>
+
+## Licence
+
+SenPai Academy utilise la licence Apache-2.0. [LICENSE](../../LICENSE)

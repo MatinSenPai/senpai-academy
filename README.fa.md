@@ -262,17 +262,23 @@ flowchart TD
 
 </details>
 
+<a id="guide"></a>
+
 ## راهنمای پروژه
 
 [راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4-fa.mp4">دانلود ویدئوی فارسی (1080p)</a> · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
 
 برای درس خوندن Markdown کافیه. [ابزارهای اختیاری پایتون](tools/README.md) برای [مدیریت وضعیت دوره](tools/STATE.md) و [گزارش پیشرفت](tools/TRANSFER.md) هم در دسترسن. [۲۷۴ سناریوی تدریس](tests/cases/README.md) · [تست‌های پذیرش](tests/acceptance.md) · [بررسی خودکار پروژه](.github/workflows/ci.yml)
 
+<a id="contributing"></a>
+
 ## مشارکت در پروژه
 
 توسعه و نگهداری این پروژه فقط به عهدهٔ [متین سنپای](https://github.com/MatinSenPai) است. برای گزارش باگ، بازخورد دربارهٔ تدریس یا پیشنهاد قابلیت جدید، لطفاً [یک Issue ثبت کن](https://github.com/MatinSenPai/senpai-academy/issues/new/choose). پول ریکوئست‌های دیگران بدون ادغام بسته می‌شن. جزئیات بیشتر در [راهنمای مشارکت](CONTRIBUTING.md) اومده.
 
 **مستندات فنی** · [پروتکل](SPEC.md) · [مجوزها](docs/PERMISSIONS.md) · [ارزیابی](skills/assess/SKILL.md) · [اصلاح داوری](skills/correction/SKILL.md) · [ادامهٔ جلسه](skills/session-handoff/SKILL.md)
+
+<a id="license"></a>
 
 ## مجوز
 
