@@ -8,4 +8,4 @@ For a longer course, say what you hope to do on your own. The Mentor proposes a 
 
 If a lesson jumps ahead, say “I can't read that yet. Pause this exercise and teach me the first unfamiliar part.” To keep a test independent, finish it before asking for coaching or agree to change it to practice.
 
-The teaching instructions are in `AGENTS.md`. This folder is the Academy project. A learner's project files are optional and separate. The complete repository also includes Python tools, examples and tests.
+The teaching instructions are in `AGENTS.md`. After a visible Blueprint approval, the Mentor can ask for consent to create a persistent Academy course folder. It then asks separately about linked study notes and whether to use or install Obsidian. A learner can decline each option and continue with plain Markdown or chat-only teaching. Keep the separate project path question for Cargo or other coding files. This folder is the Academy project. A learner's project files are optional and separate. The complete repository also includes Python tools, examples and tests.

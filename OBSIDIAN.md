@@ -15,7 +15,7 @@ The example contains fictional data. Keep it separate from your own vault. If yo
 
 From the repository root, open your agent. For OpenCode, launch `opencode` there and use `/models` to choose a model available to you. Free options and conditions may change. Check the [model list](https://opencode.ai/docs/zen/) for the current terms.
 
-> Read AGENTS.md and OBSIDIAN.md. I'm learning Japanese for a trip. Start with one question at a station. Save this course under ~/Academy/Courses/japanese and keep the vault indexes current. Ask for my attempt before explaining the answer.
+> Read AGENTS.md and OBSIDIAN.md. I'm learning Japanese for a trip. After I approve the Blueprint, ask before creating `~/Academy/Courses/japanese`. Then ask separately whether I want linked study notes and whether Obsidian is already installed or should be proposed for installation. Keep any language project in a separate folder. Ask for my attempt before explaining the answer.
 
 In Obsidian, open the newly created **Academy** folder as your vault and open **Home**. Keep the agent at the repository root so it can still read the teaching instructions. Start other subjects with “Add French as a separate course, keep my Japanese records intact.” Switch with “Resume Rust, including the hints I already used.” Over time the vault might look like this.
 
@@ -37,7 +37,7 @@ Academy/
     rust/
 ```
 
-The Mentor writes notes when you consent to saving. Obsidian displays the same Markdown files. There is no separate sync service, timer or background AI process. Opening a note does not start a class. A lesson appears after an agreed close. A pause only changes the checkpoint and index status.
+The Mentor asks for Academy storage after Blueprint approval. It then asks separately whether to maintain linked study notes and whether Obsidian is already installed or should be proposed for installation. It writes notes and installs nothing without explicit approval. Obsidian displays the same Markdown files. There is no separate sync service, timer or background AI process. Opening a note does not start a class. A lesson appears after an agreed close. A pause only changes the checkpoint and index status. Academy records and coding-project files remain separate.
 
 Interactive demonstrations are optional course materials. They are never created from a chat-only request or treated as evidence. Save or evolve one only after separate permission, keep versions append-only and review the [interactive artifact contract](SPEC.md#records) before linking it from an overview. Running, publishing or deleting a demo remains a separate choice.
 

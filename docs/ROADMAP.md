@@ -2,6 +2,8 @@
 
 [Design 0.1.0-draft.3](README.md) · Implementation reference · Protocol 0.4
 
+**[v0.7.0](../CHANGELOG.md)** · Ask separately before creating Academy records, maintaining linked study notes, using or installing Obsidian, and creating a coding workspace. Plain Markdown and chat-only teaching remain available. The public starter and release notes now point to v0.7.0.
+
 **[v0.6.0](../CHANGELOG.md)** · Check the next teaching decision against explicit evidence. Measure transfer on a changed problem and record comparable uninterrupted intervals separately. The public starter and release notes now point to v0.6.0.
 
 **[v0.5.0](../CHANGELOG.md)** · The existing plan and continuity flow now includes a first lesson from zero, a [first lesson benchmark](../tests/teaching-evals.md#first-lessons-across-subjects) and [opt-in updates](../UPDATES.md). Course records remain at 0.4.
@@ -73,15 +75,15 @@ Start from the reviewed public baseline and audit the existing protocol 0.3 work
 
 ## v0.7.0
 
-**Private workspace, memory and living notes** · D10, D13, D17–D19, D23, D26, D32
+**Private workspace, consent-gated notes and upgrades** · D10, D13, D17–D19, D23, D26, D32 · shipped in v0.7.0
 
-- Offer an external private location first, plus a custom folder or safe child of an existing vault. Preserve legacy layouts and agree on a single active copy. Follow the [migration plan](MIGRATIONS.md).
-- Separate linked study notes, learning records and teacher observations. Add learner-visible shared memory with explicit consent, editing and deletion. Keep independent language choices and bilingual notes.
-- Provide scoped health checks, backup, export, import and navigation verification. Publish reader compatibility before changing a record format.
+- Ask before creating an external private location, then accept a custom folder or safe child of an existing vault. Keep the chat-only fallback visible. Preserve legacy layouts and agree on a single active copy. Follow the [migration plan](MIGRATIONS.md) for later migrations.
+- Separate Academy records, linked study notes and teacher observations. Ask before maintaining a living notebook and before using or installing Obsidian. Keep plain Markdown available.
+- Keep coding work in a separate workspace with its own path and operation consent. Existing health checks, backup, export, import and navigation tools remain optional and retain their own permission boundaries.
 
-**Release check.** Round-trip an invented paused course into an existing vault with an unrelated note. Verify content, pending evaluation, links and rollback. Enrich an earlier concept without altering its assessment. Remove a shared preference and confirm it stays inactive after restoring an older copy.
+**Release check.** Verify the post-Blueprint storage question, both note and Obsidian consent questions, the chat-only fallback and the separate coding-project decision with deterministic contract tests. Live host behavior remains an external replay requirement.
 
-**Hold if** a migration overwrites an original, reads unrelated material, loses help, revives revoked permissions or exposes a teacher hypothesis in a textbook export.
+**Hold if** a migration overwrites an original, a declined consent produces a write, Academy consent creates a coding project, or a note or software install starts without approval.
 
 ## v0.8.0
 

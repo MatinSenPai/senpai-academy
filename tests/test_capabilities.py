@@ -95,24 +95,24 @@ class CapabilityChecks(unittest.TestCase):
         original = (ROOT / "docs/decisions/FLOW.md").read_text(encoding="utf-8")
         ids = re.findall(r"`([a-z0-9-]+)`",
                          "\n".join(line for line in original.splitlines() if line.startswith("- LF")))
-        self.assertEqual((len(ids), len(set(ids))), (270, 269))
+        self.assertEqual((len(ids), len(set(ids))), (275, 274))
         self.assertEqual(len(list((ROOT / "skills").rglob("SKILL.md"))), 10)
         catalog = self.rows("rubric")
         self.assertCountEqual([row["id"] for row in catalog], set(ids))
-        self.assertIn("269", self.cli("check"))
+        self.assertIn("274", self.cli("check"))
         for flow in ("LF18", "LF30"):
             appeals = [r for r in self.rows("rubric", "--flow", flow) if r["id"] == "evaluation-appeal"]
             self.assertEqual([r["flows"] for r in appeals], [["LF18", "LF30"]])
 
     def test_prompts_are_blind_and_join_the_reviewer_key(self):
         prompts = self.rows("prompts")
-        self.assertEqual(len(prompts), 269)
+        self.assertEqual(len(prompts), 274)
         for row in prompts:
             self.assertEqual(set(row), {"case", "prompt"})
         key = {row["case"]: row["prompt"] for row in self.rows("rubric")}
-        self.assertEqual(len(set(key.values())), 269)
+        self.assertEqual(len(set(key.values())), 274)
         self.assertEqual({row["case"]: row["prompt"] for row in prompts}, key)
-        self.assertEqual(len(self.rows("prompts", "--group", "plan")), 5)
+        self.assertEqual(len(self.rows("prompts", "--group", "plan")), 10)
         self.assertEqual(len(self.rows("prompts", "--group", "teach")), 24)
         self.assertIn("No cases", self.cli("prompts", "--flow", "LF99", success=False))
 
