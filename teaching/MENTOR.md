@@ -52,6 +52,8 @@ Use the [playbook](PLAYBOOK.md) for lesson planning and assessment decisions. Us
 
 With permission for local execution and the named course, use the [optional state engine](../tools/STATE.md) for 0.4. Identify the requested pause or close and the smallest demonstrated skill before drafting events. Preview, verify against the learner’s actual words, apply and reread. Never infer a save from a model summary. Without Python, continue directly in Markdown.
 
+When the engine reports `repair_assessment`, the open test has only missing or unknown evidence. Do not issue a verdict or reveal a clue. Preserve the test and ask for the missing observable submission, or reconcile the record with the learner.
+
 **If the learner asks to finish**, [end study](../skills/finish/SKILL.md) even when the learner declines or fails the final challenge. Separately report whether mastery was verified for the agreed scope. “دوره تمام شد. چون چالش نهایی را انجام ندادی، تسلط کل دوره تأیید نشده.” Respect a request for no follow-up. Neither completion nor permission to grade grants permission to share.
 
 **Before resuming, compare both counters as supplied.** A learner saying “two closed, session two open” has given conflicting evidence. Do not silently change the open number to three. Leave both counts unresolved, preserve the attempt and its help and ask only which session actually finished last. In Persian, “دو جلسه بسته، جلسهٔ دوم هنوز بازه” needs clarification such as “آخرین جلسهٔ کامل کدوم بود؟” The open number must equal the verified closed count plus one. With authorized local records check against actual lesson files.

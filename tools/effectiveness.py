@@ -1,7 +1,8 @@
 """Read-only, per-criterion first-attempt counts from the optional Markdown log."""
 from datetime import date
+import unicodedata
 
-from academy import identity, number, prose_lines, require
+from academy import identity, number, replay, require
 
 STAGES = ("baseline", "near", "transfer", "followup")
 
@@ -11,16 +12,18 @@ def labels(task):
     if "item" in task:
         keys.add(("item", identity(task["item"])))
     if "task" in task:
-        keys.add(("task", task["task"].strip()))
+        prompt = " ".join(task["task"].split())
+        keys.add(("task", unicodedata.normalize("NFC", prompt).casefold()))
     return keys
 
 
 def check_probe(event, task, hint, repeat):
     if not event.keys() & {"probe", "rubric", "access", "reasoning", "on", "gap"}:
         return
-    require(task.get("item") and event.get("probe") in STAGES and event.get("rubric")
+    require(task.get("item") and task.get("task") and event.get("evidence")
+            and event.get("probe") in STAGES and event.get("rubric")
             and event.get("access") in ("closed", "tools", "notes"),
-            "A probe needs a stable item, stage, rubric and access condition")
+            "A probe needs a task, stable item, evidence, stage, rubric and access condition")
     identity(event["rubric"])
     day = None
     if "on" in event:
@@ -45,19 +48,75 @@ def check_probe(event, task, hint, repeat):
     return day
 
 
-def events(text):
-    """Only explicit attempt headings outside fenced examples count."""
+def events(reflection):
+    """Replay has already removed fenced examples from Reflection."""
     block = None
-    reflection = text.partition("\n## Reflection\n")[2]
-    for _, line in prose_lines(reflection.splitlines() + [""]):
+    for line in reflection + [""]:
         if line.startswith("#") or not line.strip():
             if block:
                 yield block
-            block = {"op": line[4:]} if line in ("### start", "### aid", "### observe") else None
+            block = {"op": line[4:]} if line in (
+                "### start", "### aid", "### observe", "### judge") else None
         elif block and line.startswith("- "):
-            key, sep, value = line[2:].partition(": ")
+            key, sep, value = line[2:].partition(":")
             require(sep and key.lower() not in block, "Verify attempt fields before measuring")
-            block[key.lower()] = value
+            block[key.lower()] = value.strip()
+
+
+def observations(record, session, skills, seen):
+    """Match the optional log against the canonical skill IDs in each phase."""
+    history = []
+    header, reflection = replay(record, session, skills, history)
+    rows = [{}, {}]
+    for skill, stage, row in history:
+        rows[stage == "later practice"][skill] = row
+
+    log = [[], []]
+    phase = 0
+    for event in events(reflection):
+        if event["op"] == "judge":
+            phase = 1
+        else:
+            log[phase].append(event)
+
+    for phase, (summaries, entries) in enumerate(zip(rows, log)):
+        if phase and "Challenge" in header:
+            seen.update(labels({"task": header["Challenge"]}))
+        task, hint, repeat = {}, 0, False
+        observed, measured, last = set(), set(), {}
+        for event in entries:
+            if event["op"] == "start":
+                task, hint = event, 0
+                observed.clear()
+                keys = labels(task)
+                repeat = bool(keys & seen)
+                seen.update(keys)
+            elif event["op"] == "aid":
+                require(task and not observed, "Verify the order of aid and observations")
+                hint = max(hint, number(event.get("hint"), 6, "hint"))
+            elif event.get("skill"):
+                skill = identity(event["skill"])
+                require(skill not in observed, "Duplicate observation for this attempt")
+                observed.add(skill)
+                if "probe" in event:
+                    require(skill in summaries, "Reconcile the probe with its session skill")
+                    measured.add(skill)
+                # The session row retains the latest meaningful result, even if
+                # an unavailable attempt follows it in the same phase.
+                level = {"unknown": 0, "recognized": 1, "applied": 2 if hint else 3,
+                         "transfer": 4}.get(event.get("outcome"))
+                if skill not in last or level:
+                    last[skill] = (level, hint)
+                yield skill, event, task, hint, repeat
+            else:
+                require("probe" not in event, "Missing probe skill")
+        for skill, row in summaries.items():
+            if skill not in last:
+                # A handwritten observation interrupts this skill's interval.
+                yield skill, {}, {}, 0, False
+            elif skill in measured:
+                require(last[skill] == (row.level, row.hint),
+                        "Reconcile the session level and help with the attempt log")
 
 
 def record_delay(group, event, key, session, day, prior, latest):
@@ -84,50 +143,39 @@ def report(course, records):
     groups = {}
     seen = set()
     anchors = {}
-    latest = {}
+    skills = {}
+    latest = date.min
     for session, record in enumerate(records, 1):
-        # A Markdown-only session can document practice without a machine log.
-        header = record.partition("\n## Reflection\n")[0]
-        unlogged = {identity(line[len("## Skill: "):].strip()) for line in header.splitlines()
-                    if line.startswith("## Skill: ")}
-        task, hint, repeat = {}, 0, False
-        for e in events(record):
-            if e["op"] == "start":
-                task, hint = e, 0
-                keys = labels(e)
-                repeat = bool(keys & seen)
-                seen.update(keys)
-            elif e["op"] == "aid":
-                hint = max(hint, number(e.get("hint"), 6, "hint"))
-            elif e["op"] == "observe":
-                # Any intervening work on this skill ends the previous interval.
-                skill = identity(e["skill"]) if e.get("skill") else None
-                unlogged.discard(skill)
-                prior = anchors.pop(skill, None)
-                if "probe" not in e:
-                    continue
-                day = check_probe(e, task, hint, repeat)
-                require(skill, "Missing probe skill")
-                if day:
-                    latest[skill] = max(day, latest.get(skill, day))
-                key = (skill, identity(e["rubric"]), e["access"])
-                if key not in groups:
-                    groups[key] = dict(skill=skill, rubric=key[1], access=key[2],
-                                       assisted=0, repeated=0, unknown=0, delays=[], out_of_order=0,
-                                       **{k: dict(passed=0, attempted=0) for k in STAGES})
-                group = groups[key]
-                if repeat:
-                    group["repeated"] += 1
-                elif hint:
-                    group["assisted"] += 1
-                elif e["finding"] == "unknown":
-                    group["unknown"] += 1
-                else:
-                    count = group[e["probe"]]
-                    count["attempted"] += 1
-                    count["passed"] += e["finding"] == "yes"
-                    anchors[skill] = record_delay(group, e, key, session, day, prior, latest.get(skill))
-        for skill in unlogged:
-            anchors.pop(skill, None)
+        for skill, e, task, hint, repeat in observations(record, session, skills, seen):
+            prior = anchors.pop(skill, None)
+            if "probe" not in e:
+                continue
+            day = check_probe(e, task, hint, repeat)
+            if day:
+                latest = max(day, latest)
+            key = (skill, identity(e["rubric"]), e["access"])
+            if key not in groups:
+                groups[key] = dict(skill=skill, rubric=key[1], access=key[2],
+                                   assisted=0, repeated=0, unknown=0, delays=[], out_of_order=0,
+                                   **{k: dict(passed=0, attempted=0) for k in STAGES})
+            group = groups[key]
+            if repeat:
+                group["repeated"] += 1
+            elif hint:
+                group["assisted"] += 1
+            elif (e.get("outcome") == "unknown" or e["finding"] == "unknown"
+                  or (e["finding"] == "no" and e.get("reasoning") == "unverified")):
+                group["unknown"] += 1
+            else:
+                count = group[e["probe"]]
+                count["attempted"] += 1
+                count["passed"] += e["finding"] == "yes"
+                anchors[skill] = record_delay(group, e, key, session, day, prior, latest)
     result["groups"] = list(groups.values())
+    for group in result["groups"]:
+        # Individual intervals only. Adding them would erase intervening checks.
+        group["unrehearsed_days"] = [
+            d["days"] for d in group["delays"]
+            if d["gap"] == "clear" and d["finding"] == "yes"
+        ]
     return result

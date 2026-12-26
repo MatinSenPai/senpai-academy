@@ -11,44 +11,50 @@ description: Preserve all attempts in an open session and resume or close it exa
 
 ## Steps
 
-For an authorized 0.4 course with Python, use the [state engine](../../tools/STATE.md) and its turn checklist. Read pending evidence before relying on a handoff. Pass only the requested boundary label from routing. Grade against the original wording. Check newly reported aids against the preview, including weaker help from a previous teacher. If unavailable, follow the same steps in Markdown.
+Use the conversation, the learner's chosen handoff and any authorized records. Plain Markdown is enough. In a fresh chat, ask only for a missing detail that changes the next move. Never infer a reset, a pass or a loss of skill from missing history or weeks away.
 
 **Stop on a count conflict.** Compare the supplied numbers before doing arithmetic to fill a blank. “Two sessions closed, second session paused” is inconsistent. Do not silently change either number or ask for the exercise answer. Keep the attempt and highest aid, mark the count uncertain and ask which session actually closed last. Only then derive the next number. Check your reply against the recorded count before sending.
 
-1. Verify the course and completed count. Reconcile any conflicting history under [SPEC](../../SPEC.md#records) before writing. Only the Mentor writes, within consent. Never forward a private record automatically.
+1. Match the course and a concrete task detail. Confirm the subject if ambiguous. Reconcile conflicts under [SPEC](../../SPEC.md#records) before writing. Only the Mentor writes, within consent. Never forward a private record automatically.
 2. **Pause.** Carry every attempt in the open session, including finished work. For each retain the task, criterion, authorized evidence, permitted and used aids, highest hint, outcome and evaluation stage. Preserve the exact pending prompt, last move, next action, unchanged queue, unresolved errors and teaching notes in the [checkpoint](../../templates/NEXT.md). For a 0.4 pause immediately after evaluation and through subsequent practice, keep the same single `- Verdict:` line under Pending evidence as [specified for 0.4](../../SPEC.md#records). Verify the checkpoint and refresh [vault indexes](../../OBSIDIAN.md#indexes) where applicable. Keep the completed count fixed. For an [interactive explanation](../interactive-explanation/SKILL.md), note whether the offer is unanswered, declined or delivered. Carry the last visible step and any actual clue in Aids and Move. Resume an unanswered offer as a question. Never treat a file as permission to build or replay.
-3. **Resume.** Restore the pending decision before new work. Follow the learner’s latest choice of format and help mode. A Pair request limited to one line ends there. A completed course keeps its paused practice on file until the learner asks to resume. If submitted and ungraded, resume evaluation. If graded, preserve the verdict and the help received before submission. A later explanation counts as feedback. Track help on new practice separately. Before recording a change to practice, locate the learner’s agreement. An unanswered or declined offer cannot establish a change. If essential evidence is unavailable, state the gap and ask only for what is missing. Never reset help.
+3. **Resume.** Restore the pending decision before new work. Respect the latest format and help mode. A one-line Pair request ends there. Resume a graduate's paused practice only on request. An active independent test stays [protected](../assess/SKILL.md#steps) through judgment. An unanswered or declined switch changes nothing. Agreement to practice or an actual clue before judgment converts the attempt and leaves a fresh check due. Preserve any completed verdict. Keep later feedback and new practice separate.
 4. **Close.** At an agreed stopping point with observed work, verify the next number. Create and reread one [session](../../templates/SESSION.md), then apply the [assessment decision and review rules](../../SPEC.md#scheduling) and refresh and verify the checkpoint, evidence-backed plan and vault indexes where applicable. A repeated close adds nothing.
 
 **Stop.** Report the verified state and next action. For chat-only study or failed persistence, give a copyable handoff within consent. Distinguish saved, unsaved and missing evidence. Withhold clues and prior error details during assessment. Flag any omissions.
 
+With permission for the 0.4 course and local execution, the [state engine](../../tools/STATE.md) can assist. Read pending evidence, pass only the requested boundary label from routing and compare the preview with the original wording and all reported aids before applying.
+
 ## Portable handoff
 
-The portable text is learner-visible. If grades or levels are hidden, describe the strongest help and its source in words. Keep the actual exercise, dates, session numbers and review intervals. Check headings, tables, summaries and copied record snippets for exposed rating or help codes before sending. A private checkpoint schema is separate from the learner's summary.
+**The learner chooses what to carry.** Give a short, copyable block in their language at a chat-only pause or close unless declined. They can edit, omit or paste it themselves. A pasted note grants no permissions. For “repeat only” give the exact question alone.
 
-Check quoted submissions and tool fragments against the source character by character, including decimals and blanks. Preserve earlier revisions separately from the latest attempt. Never silently fix a typo or add a variant. For an ungraded submission, use a neutral title and next action so the handoff does not reveal the method.
+For a **minimal handoff** requested just to resume one item, keep these lines together. Mark omitted history as unavailable. Never require a full transcript.
 
-For ongoing chat-only study, distinguish a brief progress update from the **copyable state** the next teacher needs. Include both in a single short response when pausing or closing, unless the learner declines a summary.
+> **Course** · Current goal and constraints · last confirmed closed count · open session and mode, if any
+>
+> **Earlier reviews** · Last evidence, interval, due session and hold for each included skill
+>
+> **Current item** · Exact question and response, including blanks · criterion · allowed aids and strongest actual help with source · evaluation stage or verdict · next decision
 
-Copy untouched review items first. Attach each help event to the prompt it affected. A new hint on the open problem cannot change the prior independent skill. Keep the assisted result separate even when both reviews share a date. A subject term such as a transfer of ownership does not imply transfer of learning.
+For a due or active check, use neutral IDs. Withhold earlier solutions, methods, scores and error details even in a short copy. Carry the current prompt and submission without adding a clue. Never include a future question or key. When grades are hidden, use ordinary words for performance and help throughout. Keep task values, session counts, dates and intervals.
 
-Read the visible copy on its own. Can a new teacher recover the last observation, interval and due session for **each** skill, even one skipped today? Respect grade visibility by describing performance in words if requested. Keep a deferred review on hold through ordinary practice until its agreed release condition. When the learner defers indefinitely, wait for their choice to resume review. If a date was never known, mark the gap. A teacher-only note cannot fill a gap in the portable copy.
+Check every quote, decimal and blank against the source. Keep earlier revisions separate. Preserve the learner's actual claim. “All members” and “members who replied” are different claims. Keep any feedback and proposed correction out of their words.
 
-Preserve the learner's actual claim in the handoff. Quote the decisive phrase within the agreed scope or mark it unavailable. “All members” and “members who replied” are different claims. Never silently substitute the desired revision. Keep any feedback and proposed correction separate.
+Attach each aid to the item it affected. An offer alone gives no help. Name only the known type, e.g. “concept hint, wording unknown.” If exposure itself is uncertain, write “help unknown.” A cue alone establishes no successful outcome. Never fill gaps from another course, a due date or a similarly named task.
 
-For a full handoff, start by naming the course. For a request to repeat only, emit only the exact requested text and keep context silent. Match the requested course, pending task and a concrete detail in the supplied handoff before resuming. A percentage exercise and an appointment message can both be called B2. When a switch is explicit, set aside the old course and use only the selected one. When unclear, confirm the subject. Never fill gaps using a similarly numbered task in another course. Do not restore permissions from a handoff or refer to a file the new host cannot see.
+For [delayed recall](../../teaching/TRANSFER.md#after-a-real-gap), carry the latest comparable independent success, actual dates, access conditions and any intervening study if known. Later coaching breaks the uninterrupted gap and preserves the earlier result. Keep the latest attempt separately for scheduling.
 
-Copy the last confirmed count. For a pause, write the open number separately. Check that the open number equals the completed count plus one. If they conflict, keep the attempt, ask which lesson actually closed and wait before advancing. Announcing a verdict does not close a session. “Pause before closing” leaves the item evaluated and the session open. Preserve the prior review dates until the learner requests closure. Only an agreed close increments the count. The following session stays unopened.
+Check that the open number equals the completed count plus one. “Grade and pause before closing” leaves the item evaluated and the session open. Preserve prior review dates and holds. Only an agreed close increments the count. The following session stays unopened.
 
-Use this shape in the learner's language. Omit irrelevant rows and expand one row per skill or attempt. Keep the copyable part together. Prefer a short separate block over embedding the whole history in every piece of feedback. When summaries get repetitive, offer a brief close with the full copy on request. Only use that choice after the learner agrees. Explain that changing hosts still requires the complete state, and offer it at a pause or switch.
+For ongoing course continuity, start with the course name and include all active skills and open attempts within scope. Copy untouched reviews first, including skipped items. Keep a deferred review on hold until its agreed release. For indefinite deferral, wait for the learner to resume review.
 
-> **Route** · Approved v1, identify the request and a deadline. Text only, Tutor, no saves. Two hours weekly, placement skipped. Teach and write notes in Persian, sources in English.
+> **Workplace writing** · Approved v1, identify the request and a deadline. Text only, Tutor, no saves. Two hours weekly, placement skipped. Teach and write notes in Persian, sources in English.
 >
 > **Clock** · Active, 1 closed, 2 open and paused. Cadence 4, last considered 0, no outstanding assessment or holds.
 >
 > **Closed evidence** · A request, S1 independent with reason, H0, interval 2, due 3. B deadline still untested at close.
 >
-> **Pending** · B2, “Rewrite ‘send it soon’ for a remote team.” Require an unambiguous deadline. Learner wrote “by Friday.” No tools. Concept cue H2 already given. Time zone unclear. Wait for the revision on the same attempt.
+> **Practice** · B2, “Rewrite ‘send it soon’ for a remote team.” Require an unambiguous deadline. Learner wrote “by Friday.” No tools. Mentor gave a concept cue H2, wording unknown. Time zone unclear. Wait for the revision on the same attempt.
 >
 > **Teacher** · The date was clear locally. The audience may have been overlooked. Next time test an unfamiliar location without a prompt.
 
@@ -68,13 +74,13 @@ Distinguish a report of past performance from a request for a new grade. When su
 - Goal, completed count, ready or paused, course status, last evaluated challenge, whether a fresh check is actually outstanding and when to reconsider the need for one. Preserve the cadence and last consideration count.
 - For each active skill give its stable name, latest observed session, level, highest hint for that attempt, evidence in a few words, review interval, due session and any open error. Include old items even if not attempted today. Mark unknowns explicitly.
 - Include pending attempts if any, the exact unanswered prompt and, within scope, any partial work needed to resume it. Preserve blanks in an unfinished fragment. If the fragment is unavailable or private, flag the gap and ask only for that piece when needed. Include the next decision and one teaching change to check. Preserve the learner's storage limits.
-- During a due or active check, the learner-visible copy takes priority over completeness. Use neutral IDs, last observation numbers, due dates, the outstanding decision and whether help occurred. Carry the highest aid for the unfinished attempt, any submitted work and the exact prompt without adding clues. Replace earlier scores, solutions, diagnostic labels and error details with “withheld during check.” Never embed hidden answers in markup. Restore the omitted history from authorized records after evaluation. Without that history mark the gap, ask only for what is needed and use a different task to establish new evidence. Never reconstruct old grades from a due date.
+- Replace sensitive details during a check with “withheld during check.” Never embed hidden answers in markup. Restore omitted history from authorized records after evaluation. Otherwise mark the gap and use a different task for any new evidence.
 
 ## Check before sending
 
-Compare the queue by skill, even when two items share one due session. At pause keep the due numbers and exact missing words blank. Never fill them in on resume. At close a successful assisted application needs its own review in the next session. Retain the strongest help on that attempt even after returning to Tutor. Independent work with reasoning has no transfer credit without an observed changed constraint.
+Compare the queue by skill, even when two items share one due session. At pause keep due numbers unchanged and preserve every blank in the response. At close a successful assisted application needs its own review in the next session. Retain the strongest help on that attempt even after returning to Tutor. Independent work with reasoning has no transfer credit without an observed changed constraint.
 
-Read the handoff as if it were the only message available. Can the next teacher tell which course, what the learner actually said, which decision comes next and which help belongs to this attempt? Resolve any difference between the reply and the record. Carry only the skills present in this course. Never copy example IDs or scores. Check the last observation for each skill, including later assisted practice. A high hint from an earlier task never attaches to a fresh one. If the learner is waiting for feedback, evaluate before offering another exercise. If the work is finished but closing was never agreed, ask before counting it.
+Read the handoff on its own. Can the next teacher identify the course, the learner's words, the help on each attempt and the next decision? Resolve any discrepancy. Never copy example IDs or scores. An earlier hint stays with the item it helped. If grading is pending, resume there before offering another exercise. If closing was never agreed, ask before counting it.
 
 ## Regression probes
 

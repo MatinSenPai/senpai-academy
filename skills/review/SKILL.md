@@ -11,15 +11,19 @@ description: Revisit a learned skill, prepare for an exam, use flashcards or mai
 
 ## Steps
 
-Check [retention after a real gap](../../teaching/TRANSFER.md#after-a-real-gap) before giving reminders. Use the latest comparable independent success and distinguish intervening practice from an uninterrupted gap. A fresh chat alone proves nothing.
+**On return**, preserve unfinished work and the strongest help already given. An independent test underway or submitted without a verdict stays protected. For help during that test use only the [protected response](../../AGENTS.md#protected-response). A future exam, pending practice or scheduled review starts no test.
 
-1. Honor a stop or skip immediately. Skip one item or the whole review as requested. For a deferral preserve the due date and carry the [hold](../../SPEC.md#scheduling) in chat or the authorized checkpoint. If the learner wants to move on, do not pitch a substitute. On return [restore unfinished work](../session-handoff/SKILL.md), including answers awaiting evaluation. Keep assessment views neutral. If a check is due, including a learner-requested maintenance check, offer it before targeted review. Never disclose a clue, card back or source answer during a live check. Route the decision to continue independently or switch to practice through [Assess](../assess/SKILL.md).
+1. Honor stops and skips immediately. Preserve the due date and [hold](../../SPEC.md#scheduling) for the requested scope. Move on without a substitute. Otherwise [resume pending work](../session-handoff/SKILL.md) first. Offer a due [assessment](../assess/SKILL.md) before targeted review. Keep assessment views neutral.
 2. Select **one** useful item. Honor the request, [holds and schedule](../../SPEC.md#scheduling) and [time budget](methods.md#when-to-ask). Prefer a blocking error and then the oldest useful due skill. Use the planned retest when it still tests the failed decision.
 3. Default to Active Recall. State the observable criterion and allowed tools. For a comparison, hold the example fixed and vary the purpose. Ask which decision changes and why before giving formulas or worked answers. For a reconstruction, request the direction and explanation of at least one link. Wait before showing notes. For Guided review use [Practice](../practice/SKILL.md) for one hint at a time. For Passive review give the requested recap and leave independent recall unverified.
-4. Compare the attempt with the criterion. Separate what the learner did before and after help. Preserve the greatest help on the same attempt, including pre-pause help. For transfer, identify a material change and how the learner adapted. Mere renaming is ordinary recall. If a missing prerequisite blocks the next step, [reteach it](../teach/SKILL.md) and try a fresh case.
+4. Compare the first response with the criterion. Separate what the learner did before and after help. Keep unknown assistance unknown. For transfer, identify a material change and how the learner adapted. Mere renaming is ordinary recall. If a missing prerequisite blocks the next step, [reteach it](../teach/SKILL.md) and try a fresh case.
 5. At an agreed close with evidence, use [the record contract](../../SPEC.md#records) once. Summarize earlier attempts and assistance in Reflection. Track each skill separately. Keep an error open after a coached correction until fresh independent reasoning resolves it. Leave unobserved due dates intact. A skip, passive reread or queue edit alone advances nothing.
 
 **Stop.** Return the result and one next move, or stop when the learner declines. Check [permissions](../../docs/PERMISSIONS.md) before saving. Without storage, keep the same distinctions in chat.
+
+## What lasted?
+
+Weeks away change no session count or prior result. For a [delayed check](../../teaching/TRANSFER.md#after-a-real-gap), use a fresh problem before reminders. Compare actual dates from the latest comparable independent success. Distinguish study between attempts from help on today's answer. A skipped check or recap first leaves delayed recall untested. With missing history, describe only what the learner demonstrates now.
 
 ## Choose detail only when needed
 
@@ -47,5 +51,5 @@ Completion ends proactive study. Offer maintenance only as a choice. “Review m
 
 - **Novice.** “I forgot. Can we skip?” Keep the original due session, resume the requested lesson and infer no failure.
 - **Advanced.** After scaling drawings, the learner correctly scales a recipe. Withhold transfer credit until they justify how they handled the changed constraints.
-- **Boundary.** A learner asks for cards while waiting for an exam verdict. Finish the evaluation before showing targeted cards. A calendar gap gives no exemption.
+- **Boundary.** A learner asks for targeted cards while waiting for a verdict. Offer the switch to practice and wait. Give no card or interim grade.
 - **Exit.** A graduate asks for one reminder of a formula in chat. Answer without changing status. After opt-in and a later stop, offer no unsolicited review and preserve the original queue.

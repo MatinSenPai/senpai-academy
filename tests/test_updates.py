@@ -30,7 +30,7 @@ class Updates(unittest.TestCase):
         return stream.getvalue()
 
     def test_default_is_offline_and_creates_nothing(self):
-        self.assertIn('0.5.0', self.cli())
+        self.assertIn(updates.VERSION, self.cli())
         self.assertIn('off', self.cli('status'))
         self.assertFalse(list(self.home.iterdir()))
 
@@ -101,7 +101,7 @@ class Updates(unittest.TestCase):
 
     def test_release_change_never_upgrades_a_different_version(self):
         self.starter()
-        self.assertIn('release changed', self.install('v0.6.0', ok=False))
+        self.assertIn('release changed', self.install('v0.6.2', ok=False))
         self.assertEqual(self.remote.call_count, 1)
         self.assertFalse(list(self.home.iterdir()))
 

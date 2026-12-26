@@ -112,8 +112,17 @@ class Package(unittest.TestCase):
         stages = re.findall(r"\b(0[0-9]|10) [A-Z]", index)
         self.assertCountEqual(stages, [f"{i:02}" for i in range(11)])
 
+    def published_version(self):
+        # Development builds still link readers to the last published download.
+        current = self.public_file("VERSION").read_text(encoding="ascii").strip()
+        changes = self.public_file("CHANGELOG.md").read_text(encoding="utf-8")
+        headings = re.findall(r"^## v([0-9.]+) · (Unreleased|[0-9-]+) ·", changes, re.M)
+        self.assertTrue(headings)
+        self.assertEqual(headings[0][0], current)
+        return next(v for v, date in headings if date != "Unreleased")
+
     def test_demo_links_match_across_languages(self):
-        version = self.public_file("VERSION").read_text(encoding="ascii").strip()
+        version = self.published_version()
         def destinations(name):
             body = self.public_file(name).read_text(encoding="utf-8")
             for anchor in ("start", "uses", "lesson", "watch", "course", "notebook", "faq"):
@@ -143,7 +152,7 @@ class Package(unittest.TestCase):
         self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
 
     def test_lightweight_start_in_every_language(self):
-        version = self.public_file("VERSION").read_text(encoding="ascii").strip()
+        version = self.published_version()
         guides = [Path("README.fa.md"), Path("README.md"), *tracked("docs/i18n/README.*.md")]
         self.assertGreaterEqual(len(guides), 12)
         repo = "https://github.com/MatinSenPai/senpai-academy"

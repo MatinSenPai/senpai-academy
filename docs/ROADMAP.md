@@ -2,6 +2,8 @@
 
 [Design 0.1.0-draft.3](README.md) · Implementation reference · Protocol 0.4
 
+**[v0.6.0 draft](../CHANGELOG.md)** · Check the next teaching decision against explicit evidence. Measure transfer on a changed problem and record comparable uninterrupted intervals separately. The public starter stays on v0.5.0 until publication.
+
 **[v0.5.0](../CHANGELOG.md)** · The existing plan and continuity flow now includes a first lesson from zero, a [first lesson benchmark](../tests/teaching-evals.md#first-lessons-across-subjects) and [opt-in updates](../UPDATES.md). Course records remain at 0.4.
 
 **Release update** · [v0.4.0](../CHANGELOG.md) combines the proposed 0.3 reliability work and 0.4 course planning. The original targets below remain for design traceability. See the [release checklist](https://github.com/MatinSenPai/senpai-academy/issues/1) for the actual scope. Future milestones are proposals subject to the [design review](README.md#review-gate) in D30 and D35. D34 keeps an extension platform outside this plan.

@@ -79,6 +79,11 @@ class Lesson:
         self.phases = [{}]
         self.observed = set()
 
+    def can_judge(self):
+        """Return whether this assessment has at least one usable observation."""
+        return (self.mode == "assessment" and bool(self.observed)
+                and any(int(row["Level"]) for _, row in self.phases[0].values()))
+
     def add(self, raw):
         require(isinstance(raw, dict), "Expected an event")
         e = dict(raw)
@@ -124,8 +129,7 @@ class Lesson:
             validate(e, "result critique", "reviewer")
             require(e["result"].casefold() not in {"none", "pending", "n/a", "-", "—"},
                     "Give a completed decision")
-            require(self.mode == "assessment" and self.observed and
-                    any(int(row["Level"]) for _, row in self.phases[0].values()),
+            require(self.can_judge(),
                     "Need observed unaided assessment evidence")
             self.verdict = dict(Assessment="peer" if "reviewer" in e else "solo",
                                 Challenge=self.task["task"], Result=e["result"], Critique=e["critique"])
@@ -144,7 +148,9 @@ class Lesson:
             check_probe(e, self.task, self.hint, self.same_prompt)
             if "probe" in e and self.same_prompt:
                 require(e["outcome"] in ("unknown", "recognized"),
-                        "A repeated prompt cannot show independent transfer")
+                        "A repeated prompt cannot show independent application")
+            if self.same_prompt and e["outcome"] == "transfer":
+                require(False, "A repeated prompt cannot show independent transfer")
             key = identity(e["skill"])
             require(key not in self.observed, "Duplicate observation for this attempt")
             outcome = e["outcome"]
@@ -226,14 +232,18 @@ class Lesson:
 
 def recorded_items(records):
     for text in records:
+        header, _, reflection = text.partition("\n## Reflection\n")
+        # A handwritten exam may have a Challenge but no attempt log.
+        challenge = re.search(r"(?m)^- Challenge:[ \t]+(.+)$", header)
+        if challenge:
+            yield from labels({"task": challenge[1]})
         start = False
-        reflection = text.partition("\n## Reflection\n")[2]
         for _, line in prose_lines(reflection.splitlines()):
             if line.startswith("#") or not line.strip():
                 start = line == "### start"
-            elif start and line.startswith(("- Item: ", "- Task: ")):
-                field, _, value = line[2:].partition(": ")
-                yield from labels({field.lower(): value})
+            elif start and line.lower().startswith(("- item:", "- task:")):
+                field, _, value = line[2:].partition(":")
+                yield from labels({field.lower(): value.strip()})
 
 
 def restore(parts, course, records):
@@ -262,10 +272,32 @@ def receipt(root, request, snapshot):
     return digest([request, revision(root, (profile, clean, records, vault))])
 
 
+def next_turn(course, lesson, manual):
+    """Keep the immediate decision separate from scheduling and prior verdicts."""
+    if manual:
+        return "reconcile"
+    if lesson.mode == "assessment":
+        if lesson.can_judge():
+            return "await_verdict"
+        return "repair_assessment" if lesson.observed else "protect_test"
+    if lesson.mode == "evaluated":
+        return "preserve_verdict"
+    if lesson.mode == "practice":
+        if lesson.observed:
+            return "preserve_observation"
+        return "resume_assisted" if lesson.hint else "resume_practice"
+    if course.status == "completed":
+        return "complete"
+    if course.exam_due:
+        return "offer_check"
+    return "consider_check" if course.needs_decision else "continue"
+
+
 def summary(root, snapshot, course, lesson, result):
     protocol = fields(split_notes(snapshot[1])["Protocol"].splitlines(),
                       ("Format",), ("Cadence", "Considered", "Check"))
     return dict(result=result, revision=revision(root, snapshot), after=course.number - 1,
+                action=next_turn(course, lesson, result == "manual"),
                 open=course.number if lesson.task else None, mode=lesson.mode,
                 hint=lesson.hint, check="due" if course.exam_due else "none",
                 considered=int(protocol.get("Considered", 0)), held=course.has_holds,

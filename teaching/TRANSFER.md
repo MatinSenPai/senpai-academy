@@ -4,7 +4,7 @@ Use this inside the existing teaching, practice, assessment and review flow. The
 
 ## Before teaching
 
-Choose one decision the learner should be able to make without prompting. Agree on the observable criterion, any essential tools and the intended delay. Keep a private comparison task in reserve, outside the lesson and learner-facing notes. Do not expose its key or the trick it depends on. If placement was skipped, use the earliest suitable independent work as a baseline or say no baseline exists.
+Choose one decision the learner should be able to make without prompting. Agree on the criterion, allowed tools and any useful delay. Keep future questions and keys out of study notes. A new teacher can design a comparable task from the criterion. If placement was skipped, use the earliest suitable independent work as a baseline or say no baseline exists.
 
 1. When a baseline is appropriate, try a short accessible problem before instruction. Skip the probe for a declared beginner with no entry point or a declined check. Mark the baseline unavailable and [teach first](../skills/teach/methods.md#first-lesson). Capture what the learner actually decided and one reason. Distinguish an unavailable rule from a misconception. Do not count a missing response as an error.
 2. If the learner already succeeds, check the edge of their knowledge or skip familiar material. Easy wins can hide a ceiling. Preserve the original criterion when comparing results. Label a harder extension separately.
@@ -23,7 +23,7 @@ Use different material for demonstrations. Never disclose a reserved probe. Resp
 
 ## Check without help
 
-For a protected check present only the agreed problem, criterion and permitted logistics. Withhold method names, earlier errors, examples and answers. Lock the first attempt before feedback. For a set testing the same skill, hold feedback until all related answers are in. A hint or solution from any source changes the evidence. Keep that practice and offer a fresh item later. Never demand a retake to erase an earlier failure.
+For an [active independent test](../skills/assess/SKILL.md#steps), present only the agreed problem, criterion and logistics. Withhold methods, earlier errors, examples and answers through the verdict. For related items wait for all agreed answers before feedback. Preserve the first response. A delivered clue before judgment converts the attempt to practice and leaves a fresh check due. Feedback after judgment leaves the verdict intact.
 
 Evaluate result and reason separately using the [scientific check](QUALITY.md). For compound predicates, check each possible truth value. An excluded row need not mean the condition was false. A lucky answer, identical replay, memorized explanation, unverified claim or missing material cannot prove independent transfer. For a transfer success name the changed constraint and the concrete adaptation. Check a plausible counterexample. Record tool-assisted performance separately. A new task with familiar numbers may still be a repeat if its solution was shown.
 
@@ -39,19 +39,24 @@ Report comparable first attempts as counts. Mention what changed, what remains u
 
 ## After a real gap
 
-When a learner wants to check what lasts, agree on one useful skill and the delay that matters to them. Two or four weeks can be useful examples. Do not start a timer, book a mandatory test or make other study wait. At the end of instruction, invite them to reconstruct a decision and its check in their own words. After feedback, reserve a different task of comparable difficulty for their return.
+**Weeks away prove neither retention nor forgetting.** Keep earlier results, session counts and review dates. Restore unfinished work first, including any independent submission awaiting judgment. A new chat, a missed review or a due date starts no test.
 
-1. **Check first.** On return, preserve unfinished work. Offer one fresh problem before showing notes, earlier mistakes, hints or even the name of the method. If the learner prefers a recap, teach now and leave independent retention open. A learner who declines can move on immediately.
-2. **Measure the right gap.** Compare with the most recent independent success on the same skill and criterion. Use the actual dates. A month since enrollment and three days since the last comparable success support a three-day comparison at most. A later practice session breaks an uninterrupted gap. If relevant, ask about intervening practice *after* collecting the answer. Accept uncertainty. Never inspect other activity.
-3. **Judge each part separately.** Check the first answer and its reason before coaching. A verified fresh success after a meaningful interval supports retention within that scope and access condition. If practice intervened, say “with review.” If uncertain, report performance on both dates and leave continuous unaided retention unknown. Separate performance with notes or tools. A changed rule requires revalidation. A mismatch on one decision calls for a targeted contrast and another fresh check later. Preserve the earlier success.
-4. **Report only what can be seen.** A skipped check, a new learner or missing history leaves the gap unknown. A new chat can test current performance. It cannot supply an earlier demonstration. A stateless simulator missing a private convention cannot demonstrate forgetting it. A correct answer from general knowledge cannot establish what teaching contributed.
+When the learner wants to check what lasted, pick one useful decision. Offer one fresh, comparable problem **before** any recap, method name, worked example or error reminder. Ask for the agreed result and reason. Wait. If the learner skips or asks for a recap instead, leave delayed recall untested and continue as requested. Never delay wanted teaching to preserve a comparison.
 
-Answer the learner's question first. Report the observed interval separately from any suggested future schedule. A missed check does not create an exam obligation. If a cue has already been given, a fresh task today can show recovery. It cannot restore the spoiled interval. Wait for another real gap to assess delayed recall. Check the reply for accidental language switches and unnecessary instructions.
+Judge the first answer and its reasoning separately. Count days from the **latest** comparable independent success using actual attempt dates, the same skill, rule, difficulty and access conditions. Any intervening work on that skill breaks an uninterrupted gap, even a repeated item or coached revision. Successful checks on days 0, 14 and 28 can show two 14-day gaps. Ask about intervening study only after the answer, if relevant. Never inspect other activity.
 
-Example handoff, only if wanted — “Scale conversion · 3 May independent · 24 May new map, no aids, explanation correct · 21 days between checks, intervening practice unknown. Next time try a change in area.” Keep the next question and answer out of the handoff.
+| Evidence | What to say |
+| --- | --- |
+| Fresh, verified unaided success after a meaningful gap, learner reports no relevant rehearsal | Describe the decision they retained and the observed interval. Limit the claim to that task and those conditions. |
+| Intervening practice or uncertain history | Say “with review” for known practice. Otherwise report the two observations and leave uninterrupted retention unknown. Silence in a log proves nothing. |
+| A cue before today's answer, notes or tools used, or help unknown | Describe the help or uncertainty. A fresh task after coaching can show recovery today. Delayed unaided recall needs another real gap. |
+| Missing earlier success, dates or comparable task | Describe today's evidence alone. A missing record or an unavailable private rule cannot establish a learning loss. |
+| A verified error today | Name the missed decision, preserve the earlier result and offer focused practice. |
+
+Optional [handoff](../skills/session-handoff/SKILL.md#portable-handoff) line for a completed comparison — “Map scale · 3 May and 24 May, different maps, correct reasoning without aids on both · 21 days apart, intervening study unknown.” Keep future questions and answers out of the handoff.
 
 ## Markdown first
 
-Within existing save permission, add one short line to the attempt history in Reflection. For example, “Route cost · rubric v1 · transfer · task C · no resources · H0 · result right, explanation unverified · ask for the changed assumption.” Withhold independent credit until verified. A later explanation after help belongs to practice. Keep the original result. Without files keep this in the chat handoff only if wanted.
+Use one short line in chat if wanted, or in Reflection with save permission. For example, “Route cost · rubric v1 · transfer · task C · no aids · result right, explanation unverified · ask for the changed assumption.” Withhold independent credit until verified. A later explanation after help belongs to practice. Keep the original result.
 
 An example summary might read “You solved both familiar tasks and one of two changed situations on your own. The remaining case reversed the direction. Next, try a fresh reverse problem.” Avoid percentages on tiny samples. Keep tools and notes separate from closed-resource work. The [optional report](../tools/TRANSFER.md) uses the same distinctions. It does not award mastery or schedule mandatory tests.

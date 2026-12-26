@@ -91,3 +91,19 @@ Status includes after, open, mode, hint, check, considered, consider (a decision
 ## Optional review before an observation
 
 An observe event may include a nested [review](QUALITY.md) with question identical to the open task. The engine checks its consistency before accepting the observation. It retains only the resulting Finding from the review in the attempt log. Never insert an unchecked draft into the evidence field. Unknown supports only unknown and cannot create a learner error. Partial and negative findings cannot justify credit for successful application. Use separate observations for independently supported skills. The existing permission, assistance and repeated-item rules still apply. Use the same checks by hand in plain Markdown.
+
+## Next turn
+
+Use the status field `action` as a local suggestion. The same decisions work directly from Markdown. The learner can always pause. A due date, a return or an automated suggestion cannot start a test.
+
+| Action | Decision |
+| --- | --- |
+| `reconcile` | Read the manual checkpoint before proposing any change. Respect the recorded assessment protections. |
+| `protect_test`, `repair_assessment`, `await_verdict` | Withhold clues. Repair an assessment with no usable observation, or evaluate once a submission is recorded. |
+| `preserve_verdict` | The item is graded. Keep feedback after grading separate and leave the session open. |
+| `resume_practice`, `resume_assisted` | Continue this attempt with its actual help. A new instructor cannot reset it. |
+| `preserve_observation` | Keep the result. Wait for the learner's next choice or agreed close. |
+| `offer_check`, `consider_check` | Offer a due check or consider its usefulness. Respect a decline. |
+| `continue`, `complete` | Follow the learner's request. Keep a completed course closed unless reopening was agreed. |
+
+A draft from `--preview` describes a possible next state. Use a fresh status read after saving. No action supplies consent or determines subject correctness.

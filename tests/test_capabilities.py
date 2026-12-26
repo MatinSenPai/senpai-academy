@@ -66,6 +66,11 @@ class CapabilityChecks(unittest.TestCase):
             for value in (case["expect"], case["reject"], *case["turns"]):
                 self.assertNotIn(value, context)
 
+    def test_fresh_returns_hide_grading_criteria(self):
+        rows = self.rows("return")
+        self.assertEqual(len({r["case"] for r in rows}), 20)
+        self.assertTrue(all(set(r) == {"case", "turns"} and len(r["turns"]) == 1 for r in rows))
+
     def test_matched_panel_has_isolated_six_turn_conversations(self):
         source = json.loads((ROOT / "tests/panel.json").read_text(encoding="utf-8"))
         rows = self.rows("panel")

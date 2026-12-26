@@ -87,3 +87,7 @@ Use `context --group teach` to prepare a fixed tutor brief for that collection, 
 ## Build the Markdown starter
 
 Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.4.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
+
+### Learning trials
+
+Maintainers can run [fresh return scenarios and isolated practice trials](../docs/TESTING.md#fresh-chats-and-delayed-evidence) with `benchmark.py return` and [study.py](study.py). Both work offline. For learner records, [state status](STATE.md#next-turn) suggests the next action. The [effectiveness report](TRANSFER.md#reading-the-intervals) shows comparable observation intervals separately.

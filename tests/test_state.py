@@ -98,6 +98,38 @@ class State(unittest.TestCase):
         self.assertIn("## After assessment", text)
         self.assertIn("due 3", self.file.read_text())
 
+    def test_return_guidance_uses_attempt_state_not_the_calendar(self):
+        exam = dict(START, mode="assessment")
+        status = self.send(exam)
+        self.assertEqual(status["action"], "protect_test")
+        self.assertEqual(self.send(OBS)["action"], "await_verdict")
+        self.assertEqual(self.send(dict(op="judge", result="Pass", critique="Verified"))["action"],
+                         "preserve_verdict")
+        self.assertEqual(self.send(dict(START, id="b", task="New task"))["action"],
+                         "resume_practice")
+        self.assertEqual(self.send(dict(op="aid", hint=3, source="clue"))["action"],
+                         "resume_assisted")
+        self.assertEqual(self.send(OBS)["action"], "preserve_observation")
+        self.assertEqual(self.send(CLOSE)["action"], "continue")
+        self.send(exam, dict(op="convert"), OBS, CLOSE)
+        self.assertEqual(self.cli()["action"], "offer_check")
+        self.assertEqual(self.send(START)["action"], "resume_practice")
+
+    def test_unknown_assessment_cannot_be_judged_or_misreported_as_ready(self):
+        exam = dict(START, mode="assessment")
+        self.assertEqual(self.send(exam)["action"], "protect_test")
+        status = self.send(dict(OBS, outcome="unknown", evidence="No observable answer"))
+        self.assertEqual(status["action"], "repair_assessment")
+        self.send(dict(op="judge", result="Pass", critique="No evidence"), fail=True)
+
+    def test_repeated_prompt_cannot_be_credited_as_transfer(self):
+        self.send(START, OBS, CLOSE)
+        repeated = dict(START, id="b")
+        attempt = dict(OBS, outcome="transfer", transfer="changed units",
+                       evidence="Solved the same prompt again")
+        self.send(repeated, attempt, fail=True)
+        self.assertEqual(self.cli()["after"], 1)
+
     def test_scheduling_and_holds_are_independent(self):
         self.send(dict(op="consider", check="due"), fail=True)
         for i in range(4):
@@ -143,6 +175,7 @@ class State(unittest.TestCase):
         old = self.file.read_bytes()
         status = self.cli()
         self.assertEqual((status["hint"], status["mode"], status["result"]), (3, "practice", "manual"))
+        self.assertEqual(status["action"], "reconcile")
         self.send(OBS, CLOSE, fail=True)
         self.assertEqual(self.file.read_bytes(), old)
 

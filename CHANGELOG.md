@@ -1,5 +1,17 @@
 # SenPai Academy changes
 
+## v0.6.0 · Unreleased · Protocol 0.4
+
+- Guide the next turn from the open attempt. Distinguish an offered check from an active test and a completed judgment. Preserve prior assistance when changing tutors.
+- Separate current performance from delayed evidence. Keep real gaps distinct, account for intervening Markdown work and avoid counting repeated items as fresh attempts.
+- Teach the full rule before relying on an example. Check a new decision before claiming transfer. Add [fresh chat checks](docs/TESTING.md#fresh-chats-and-delayed-evidence) with synthetic tasks. Keep ten skills, optional Python and plain Markdown.
+
+### فارسی
+
+- تصمیم برای ادامهٔ درس بر اساس وضعیت همان تمرین گرفته می‌شود. موعد آزمون، آزمون فعال و پاسخ داوری‌شده از هم جدا می‌مانند.
+- در گزارش ماندگاری، تمرین بین دو جلسه، دریافت کمک و تکرار سؤال لحاظ می‌شود. بازگشت بعد از چند هفته به‌تنهایی چیزی را ثابت نمی‌کند.
+- برای سنجش آموزش، حل مسئله‌ای با شرط تازه از تکرار مثال جدا شد. ساختار ده مهارت و امکان استفاده بدون نصب حفظ شده است.
+
 ## v0.5.0 · 2026-12-26 · Protocol 0.4
 
 [Release checklist](https://github.com/MatinSenPai/senpai-academy/issues/9) · [Milestone](https://github.com/MatinSenPai/senpai-academy/milestone/2)
