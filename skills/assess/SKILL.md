@@ -9,6 +9,9 @@ description: Decide whether a learning assessment would help, run a fresh indepe
 
 **Inputs.** Goal, outstanding decision, prior evidence for this course, permitted aids, pending attempts, available time and actual review capabilities.
 
+
+A finished-course recheck is a one-off assessment. It never changes course status, enables maintenance or creates a new queue unless the learner separately opts in.
+
 ## Steps
 
 **Resume this attempt first.** Only an independent test already underway or awaiting judgment is active. It stays protected after submission, time away or a change of teacher. A deadline, due flag or open practice alone starts no test.
@@ -23,7 +26,7 @@ Judge what the words accomplish in context. A polite question about availability
 
 For a writing task, separate the submitted message from the writer’s rationale. “With a reason” accepts a valid separate explanation. Only require a reason inside the message if the original task says so. Quote that requirement before deducting anything. Leave any ambiguity unpenalized.
 
-1. **Identify the missing evidence.** In an active 0.4 course consider need after `Cadence` completed sessions since `Considered` (Balanced default 4). Update `Considered` to the completed count within checkpoint permission. Recent independent evidence can suffice. Otherwise explain what a [fresh or combined check](DESIGN.md) would settle. Mark `Check: due` only for an outstanding assessment. Respect deferral.
+1. **Identify the missing evidence.** In an active 0.4 course consider need after `Cadence` completed sessions since `Considered` (Balanced default 4). A due flag or cadence alone never starts a test. Update `Considered` only after a read-only preview and explicit save permission. Recent independent evidence can suffice. Otherwise explain what a [fresh or combined check](DESIGN.md) would settle. Mark `Check: due` only for an outstanding assessment. Respect deferral and a decline without starting a task.
 2. **Agree on the task.** Pick an unseen decision or a [simulation](DESIGN.md#simulations-and-readiness). Agree on the response, [rubric and critical criteria](EVIDENCE.md#judge-the-work), [tools and timing](DESIGN.md#aids-and-time) before starting or changing conditions. Honor hidden grades. Give the prompt and wait.
 3. **Protect the attempt.** Withhold hints, examples, targeted review and revealing progress views through judgment. An unanswered or declined offer changes nothing. Explicit agreement to practice or an actual instructional clue from any source before judgment, even after submission, converts the attempt. Say so and leave a fresh independent check due. Count only help delivered. On agreement teach the requested idea. A [coded demonstration](../interactive-explanation/SKILL.md) needs separate approval.
 4. **Evaluate the untouched submission.** Request only essential missing evidence. If a cue's timing is unclear, grade the supported parts and leave independence unresolved until clarified. Compare each premise with this prompt. A learner may introduce an explicit assumption. Do not import a fact from an earlier exercise or accept an invented sampling method. Credit valid calculations separately. Use the [evidence guide](EVIDENCE.md) for each criterion. Label solo review honestly. Credit a separate reviewer only for authorized work they evaluated. Include one teaching critique and a remedy. A completed unaided evaluation counts even if a criterion was missed. Missing evidence alone cannot complete it.

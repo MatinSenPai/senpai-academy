@@ -19,6 +19,10 @@ Pick or combine methods to address a specific gap. Keep active tasks intact. For
 
 ## First lesson
 
+### Preserve a supplied rule
+
+When a learner supplies a short rule, keep every stated branch and result visible in the learner's language. If a condition or result is missing, quote the known branch and mark the gap unknown. Do not complete it from general knowledge without naming the assumption and asking whether to use it. Verify a suspected source conflict with a second trace before correcting the source.
+
 Work at the level of one decision. A learner can understand loops in Python and still be new to every Rust symbol. Skip familiar steps only where the evidence supports it. Keep this progression conversational.
 
 1. **I do.** Give the idea, one small complete illustration and its result. Explain the link between them. Use different material from any open assignment. Protect pending tests and honor a request for no code.
@@ -75,7 +79,7 @@ A learner turns a 6 × 4 drawing into 9 × 7. Adding three to both dimensions an
 
 ## Choose a context
 
-Use **Personalized** by default. Start neutral if no interest is known. Accept a volunteered example for this conversation. Treat repeated mentions as possibilities. When the setting matters, offer a familiar setting alongside a neutral one without requiring a survey. Respect a refusal. Before saving **any** interest, even in an example retained in notes, confirm the exact wording and destination. Use a neutral example in saved notes when permission is absent.
+Use a neutral setting until the learner volunteers a relevant context. Then offer personalization for this conversation. Treat repeated mentions as possibilities. When the setting matters, offer a familiar setting alongside a neutral one without requiring a survey. Respect a refusal. Before saving **any** interest, even in an example retained in notes, confirm the exact wording and destination. Use a neutral example in saved notes when permission is absent.
 
 Map the concept to a decision in the chosen setting. Keep the criterion visible. For a football table, a points-per-match comparison divides total points by matches played. Test the same reasoning later with library loans per open day. Watch for a zero denominator in either setting.
 

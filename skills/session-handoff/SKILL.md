@@ -28,6 +28,8 @@ With permission for the 0.4 course and local execution, the [state engine](../..
 
 **The learner chooses what to carry.** Give a short, copyable block in their language at a chat-only pause or close unless declined. They can edit, omit or paste it themselves. A pasted note grants no permissions. For “repeat only” give the exact question alone.
 
+**Handoff precedence.** `repeat only` beats every other format and contains the exact question alone. A minimal handoff beats a full handoff when requested. For an active or awaiting-verdict check, carry only a neutral ID, exact learner prompt and submission, allowed resources, whether help occurred and `help type or wording unknown` when needed. Hide methods, scores, errors, verdict cues, teacher notes, future questions and answer keys. A portable copy never grants access or transfers private permissions.
+
 For a **minimal handoff** requested just to resume one item, keep these lines together. Mark omitted history as unavailable. Never require a full transcript.
 
 > **Course** · Current goal and constraints · last confirmed closed count · open session and mode, if any

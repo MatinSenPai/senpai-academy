@@ -144,7 +144,7 @@ def report(course, records):
     seen = set()
     anchors = {}
     skills = {}
-    latest = date.min
+    latest = {}
     for session, record in enumerate(records, 1):
         for skill, e, task, hint, repeat in observations(record, session, skills, seen):
             prior = anchors.pop(skill, None)
@@ -152,7 +152,7 @@ def report(course, records):
                 continue
             day = check_probe(e, task, hint, repeat)
             if day:
-                latest = max(day, latest)
+                latest[skill] = max(day, latest.get(skill, day))
             key = (skill, identity(e["rubric"]), e["access"])
             if key not in groups:
                 groups[key] = dict(skill=skill, rubric=key[1], access=key[2],
@@ -170,7 +170,8 @@ def report(course, records):
                 count = group[e["probe"]]
                 count["attempted"] += 1
                 count["passed"] += e["finding"] == "yes"
-                anchors[skill] = record_delay(group, e, key, session, day, prior, latest)
+                anchors[skill] = record_delay(group, e, key, session, day, prior,
+                                              latest.get(skill, date.min))
     result["groups"] = list(groups.values())
     for group in result["groups"]:
         # Individual intervals only. Adding them would erase intervening checks.

@@ -27,6 +27,8 @@ Academy/
       Overview.md
       PROFILE.md
       NEXT.md
+      materials/
+        interactive/       # optional approved demos, separate from records
       sessions/
         0001.md
         0002.md
@@ -36,6 +38,8 @@ Academy/
 ```
 
 The Mentor writes notes when you consent to saving. Obsidian displays the same Markdown files. There is no separate sync service, timer or background AI process. Opening a note does not start a class. A lesson appears after an agreed close. A pause only changes the checkpoint and index status.
+
+Interactive demonstrations are optional course materials. They are never created from a chat-only request or treated as evidence. Save or evolve one only after separate permission, keep versions append-only and review the [interactive artifact contract](SPEC.md#records) before linking it from an overview. Running, publishing or deleting a demo remains a separate choice.
 
 ## Indexes
 

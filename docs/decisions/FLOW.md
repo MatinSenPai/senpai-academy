@@ -6,7 +6,7 @@
 
 [Entry](#mentor) · [Plan](#plan) · [Teach](#teach) · [Practice](#practice) · [Assess](#assess) · [Review](#review) · [Finish](#finish)
 
-The [coverage checks](../../tests/cases/README.md) map the 255 references here to 254 distinct procedures. LF18 and LF30 both route an evaluation appeal through [Correction](../../skills/correction/SKILL.md#steps). Use the same original evidence and announced criteria whether the judgment came from practice or an assessment.
+The [coverage checks](../../tests/cases/README.md) map the 270 references here to 269 distinct procedures. LF18 and LF30 both route an evaluation appeal through [Correction](../../skills/correction/SKILL.md#steps). Use the same original evidence and announced criteria whether the judgment came from practice or an assessment.
 
 ## Mentor
 
@@ -24,6 +24,16 @@ The [coverage checks](../../tests/cases/README.md) map the 255 references here t
 | LF05 | 03 Roadmap | Show the journey, chapters, lessons and sessions with outcomes and prerequisite links. Distinguish Essential, Recommended, Optional, Deep Dive, Remedial and Demonstrated work. Offer Mermaid with a text equivalent. Expand one chapter at a time, retain history and confirm major changes. |
 | LF06 | 04 Study planning | Adapt long-term, weekly and session plans across six session types. Let learners change detail, pace and Flexible, Goal-based or Deadline-driven planning. Estimate from declared or observed study time, exclude message gaps and negotiate trade-offs when work accumulates. |
 
+<details><summary>Consolidated procedure names</summary>
+
+- LF02 · `discovery`
+- LF03 · `blueprint`
+- LF04 · `placement`
+- LF05 · `roadmap`
+- LF06 · `study-planning`
+
+</details>
+
 ## Teach
 
 | ID | Decision | What stays available |
@@ -39,9 +49,10 @@ The [coverage checks](../../tests/cases/README.md) map the 255 references here t
 
 <details><summary>Consolidated procedure names</summary>
 
+- LF07 · `active-test-related-side-question`
 - LF09 · `detect-illusion-of-understanding`
 - LF10 · `explanation-recovery`, `prerequisite-backtracking`
-- LF11 · `learning-experience-design`, `interactive-explanation`, `simulation-design`, `scenario-learning`, `lab-validation`
+- LF11 · `learning-experience-design`, `interactive-explanation`, `interactive-quality`, `interactive-consent`, `interactive-file-scope`, `simulation-design`, `scenario-learning`, `lab-validation`
 - LF12 · `interest-discovery`, `contextualize-learning`, `themed-learning`, `cross-course-learning`
 - LF13 · `adaptive-pacing`, `concept-chunking`, `progressive-disclosure`
 - LF14 · `reflect`, `teaching-audit`, `teaching-experiments`, `learner-feedback`, `progressive-independence`
@@ -63,10 +74,10 @@ The [coverage checks](../../tests/cases/README.md) map the 255 references here t
 
 <details><summary>Consolidated procedure names</summary>
 
-- LF15 · `mistake-driven-practice`
+- LF15 · `mistake-driven-practice`, `practice-lecture-lock`
 - LF16 · `adaptive-difficulty`, `productive-struggle`, `integration-challenge`
 - LF17 · `one-hint`, `assistance-tracking`, `independent-retry`
-- LF18 · `evaluate-submission`, `feedback-design`, `mistake-analysis`, `mistake-patterns`, `mistake-notebook`, `evaluation-appeal`
+- LF18 · `evaluate-submission`, `feedback-design`, `feedback-wait-until-done`, `mistake-analysis`, `mistake-patterns`, `mistake-notebook`, `evaluation-appeal`
 - LF19 · `project-design`, `project-discovery`, `project-decomposition`, `project-mentoring`, `contribution-tracking`, `project-review`, `project-defense`, `project-retrospective`, `portfolio-curation`
 - LF20 · `practice-environment`, `exercise-scaffolding`, `test-driven-exercises`, `submission-review`, `submission-history`, `practice-playground`
 - LF21 · `exercise-generation`, `exercise-selection`, `exercise-variation`, `exercise-validation`, `exercise-bank`
@@ -90,14 +101,14 @@ The [coverage checks](../../tests/cases/README.md) map the 255 references here t
 
 <details><summary>Consolidated procedure names</summary>
 
-- LF23 · `assessment-planning`, `assessment-readiness`, `assessment-consolidation`, `cumulative-assessment`, `retention-assessment`
+- LF23 · `assessment-planning`, `assessment-readiness`, `scheduled-consideration-no-write`, `assessment-consolidation`, `cumulative-assessment`, `retention-assessment`
 - LF24 · `exam-blueprint`, `question-generation`, `question-validation`, `multiple-choice-design`, `adaptive-testing`, `exam-variants`, `exam-delivery`
 - LF25 · `rubric-design`, `evidence-based-grading`, `partial-credit`, `grading-calibration`, `self-assessment`, `grading-validation`
 - LF26 · `mastery-criteria`, `mastery-evaluation`, `evidence-timeline`, `knowledge-graph`, `mastery-revalidation`, `evidence-reconciliation`
-- LF27 · `assessment-contract`, `exam-session`, `assessment-isolation`, `timed-assessment`, `academic-integrity`, `evidence-provenance`, `independence-verification`
+- LF27 · `assessment-contract`, `exam-session`, `assessment-isolation`, `timed-assessment`, `academic-integrity`, `evidence-provenance`, `handoff-active-check-no-clue`, `independence-verification`
 - LF28 · `examiner`, `blind-review`, `reference-solution-validation`, `review-coordination`, `disagreement-resolution`, `examination-board`, `teaching-quality-review`
 - LF29 · `assessment-report`, `question-review`, `learning-analytics`, `performance-comparison`, `skill-heatmap`, `confidence-analysis`, `learning-action-plan`, `periodic-report`, `report-export`
-- LF30 · `remediation-planning`, `targeted-reassessment`, `retake-design`, `retake-readiness`, `evaluation-appeal`, `correction-propagation`, `attempt-history`, `recovery-report`
+- LF30 · `remediation-planning`, `targeted-reassessment`, `retake-design`, `retake-readiness`, `completed-course-recheck-preserves-status`, `evaluation-appeal`, `correction-propagation`, `attempt-history`, `recovery-report`
 - LF31 · `exam-profile`, `exam-style-analysis`, `mock-exam`, `exam-simulator`, `interview-simulator`, `mock-exam-series`, `time-management-analysis`, `exam-readiness-analysis`
 
 </details>
@@ -123,7 +134,7 @@ The [coverage checks](../../tests/cases/README.md) map the 255 references here t
 - LF34 · `recall`, `review-method-selection`, `blank-page-review`, `reverse-teaching`, `review-variation`, `micro-review`, `relearning`
 - LF35 · `flashcard-generation`, `flashcard-design`, `flashcard-review`, `flashcard-validation`, `flashcard-maintenance`, `flashcard-import`, `flashcard-export`
 - LF36 · `interleaved-review`, `integrated-review`, `contrastive-review`, `concept-connections`, `concept-mapping`, `review-compression`, `connection-discovery`
-- LF37 · `welcome-back`, `backlog-triage`, `recovery-session`, `review-load-management`, `vacation-mode`, `course-restart`, `learning-reentry`
+- LF37 · `welcome-back`, `backlog-triage`, `recovery-session`, `review-load-management`, `vacation-mode`, `course-restart`, `review-direct-lesson-with-due`, `learning-reentry`
 - LF38 · `review-center`, `cross-course-prioritization`, `cross-course-review`, `cross-course-connections`, `course-switching`, `daily-learning-brief`, `course-balance`
 - LF39 · `exam-preparation`, `exam-triage`, `revision-planning`, `high-yield-review`, `exam-survival-kit`, `last-minute-review`, `exam-strategy`, `post-exam-reflection`
 - LF40 · `retention-analysis`, `long-term-review`, `natural-retention`, `retention-dashboard`, `knowledge-freshness`, `knowledge-refresh`, `review-retirement`

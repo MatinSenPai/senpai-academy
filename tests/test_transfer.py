@@ -156,11 +156,22 @@ class DelayedEvidence(unittest.TestCase):
                     last + last[last.index("### observe"):]):
             self.report(first, bad, fail=True)
 
-    def test_backdating_a_new_skill_cannot_establish_a_month_of_retention(self):
+    def test_backdating_a_skill_cannot_establish_a_month_of_retention(self):
         groups = self.report(self.probe("a", 25, skill="units", stage="near"),
-                             self.probe("b", 1, stage="near"), self.probe("c", 29))
-        self.assertEqual(groups[1]["delays"], [])
-        self.assertEqual(groups[1]["out_of_order"], 1)
+                             self.probe("b", 1, skill="units", stage="near"),
+                             self.probe("c", 29, skill="units"))
+        self.assertEqual(groups[0]["delays"], [])
+        self.assertEqual(groups[0]["out_of_order"], 1)
+
+    def test_date_order_is_independent_per_skill(self):
+        groups = self.report(self.probe("a", 25, skill="scale", stage="near"),
+                             self.probe("b", 1, skill="units", stage="near"),
+                             self.probe("c", 29, skill="scale"),
+                             self.probe("d", 15, skill="units"))
+        self.assertEqual(groups[0]["delays"],
+                         [dict(session=3, days=4, gap="clear", finding="yes")])
+        self.assertEqual(groups[1]["delays"],
+                         [dict(session=4, days=14, gap="clear", finding="yes")])
 
     def test_only_observed_unrehearsed_intervals_support_a_qualified_claim(self):
         before = self.probe("a", 1, stage="near")

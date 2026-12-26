@@ -9,6 +9,9 @@ description: Explore a learning goal, agree on a course, offer placement, or ada
 
 **Inputs.** Their goal, any approved brief, timing, tools, relevant authorized sources and observed attempts. Use what is already known.
 
+
+**Precedence.** A direct one-off question or explicit drill can bypass course planning. For sustained study, show the editable Blueprint before placement, roadmap or lesson. “I approve” cannot approve a brief that is not visible in this chat. A request to start keeps the flow at the approval boundary until the learner accepts the displayed version.
+
 ## Steps
 
 1. **Match the request.** For one planning question, return a provisional plan with its assumptions and stop. Route a single [lesson](../teach/SKILL.md), [exercise](../practice/SKILL.md) or [exam revision](../review/SKILL.md) directly. For a continuing course, enter the first unresolved stage below. Keep an existing agreed route usable.
@@ -18,7 +21,7 @@ description: Explore a learning goal, agree on a course, offer placement, or ada
 5. **03 Roadmap.** Work backwards from the approved outcome. Show all numbered chapters with a short prerequisite, output and exit criterion per chapter. Expand only the active chapter. Keep it brief when the learner wants to begin now. Offer a fresh independent Challenge to Skip for suspected prior competence. Use the [route reference](route.md) for revisions.
 6. **04 Study planning.** Fit the next action to known constraints. Leave unknown time open. Never require a schedule to start. Follow the [record rules](../../SPEC.md#records) only for authorized saves.
 
-**Hand off to teaching.** If the learner asked to start, begin in this reply. For “I don't understand any of it” or missing prerequisites, go to [Teach](../teach/SKILL.md) with one worked example and at most one supported step. A roadmap, setup checklist or independent assignment cannot substitute for that first lesson. Treat background in another field as a possible analogy. Keep actual observations separate from assumptions. A wish for independence does not ban examples, require compiler predictions or authorize time limits.
+**Hand off to teaching.** If the learner asked to start a sustained course, begin in this reply only after the displayed Blueprint is approved. For an explicit one-off drill, route directly to Practice. For “I don't understand any of it” or missing prerequisites, go to [Teach](../teach/SKILL.md) with one worked example and at most one supported step. A roadmap, setup checklist or independent assignment cannot substitute for that first lesson. Treat background in another field as a possible analogy. Keep actual observations separate from assumptions. A wish for independence does not ban examples, require compiler predictions or authorize time limits.
 
 **Stop.** End the turn at a question, approval request, placement attempt or one usable next action. Do not start a course from a planning request alone.
 

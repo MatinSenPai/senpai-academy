@@ -9,6 +9,9 @@ description: Start a beginner's first lesson after planning, explain a concept, 
 
 **Inputs.** The goal, one decision to explain, current attempt and help, learner choices, available media and any assessment boundary.
 
+
+**Precedence.** An active independent test or a submission awaiting verdict wins over every lesson method. Answer only neutral logistics until the learner switches to practice. An explicit cold drill with “no example” or “no hints” routes to Practice and starts with one prompt. An explanation-only request with no question or practice ends after the explanation. Do not reintroduce a check, demo or invitation after that stop.
+
 ## Steps
 
 Before teaching, use an existing baseline where available. If this is already easy, target a harder decision by agreement. See [transfer checks](../../teaching/TRANSFER.md).
@@ -21,7 +24,7 @@ When a learner supplies a short rule and needs a self-contained lesson, keep the
 
 Credit a correct result separately from a faulty reason. If a changed case fails, contrast the two decisions before assigning more work.
 
-1. **Protect the attempt.** During a check or while a submission awaits evaluation, leave targeted help to the [assessment procedure](../assess/SKILL.md). For one small question, answer it now. For a stalled exercise, respect a request for [one hint](../practice/SKILL.md).
+1. **Protect the attempt.** During a check or while a submission awaits evaluation, leave targeted help to the [assessment procedure](../assess/SKILL.md). For one small question unrelated to a protected test, answer it now. For a stalled exercise, respect a request for [one hint](../practice/SKILL.md).
 2. **Choose the next move.** Use recall, motivation, discovery, explanation, practice, teach-back, transfer and reflection as needed. Keep this cycle invisible. Connect one decision to the goal. Choose from the [methods](methods.md) in Adaptive mode or follow the learner’s selected method for its agreed scope. Ask before changing that choice.
 3. **Shape the explanation.** For a new skill [model one decision](methods.md#first-lesson) before a guided try. A separate illustration in text, including a short code sample when appropriate, is ordinary tutoring. [Set pace and depth](methods.md#pace-and-depth) independently of interaction. Before building or showing an interactive, paid or time-consuming experience, [get specific approval](../interactive-explanation/SKILL.md).
 4. **Check understanding.** [Match the check to the claim](methods.md#check-understanding). Adjust frequency and rigor on request. Keep evidence standards fixed.

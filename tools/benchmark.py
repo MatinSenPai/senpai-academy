@@ -12,7 +12,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = ("teach", "practice", "assess", "review", "finish")
+GROUPS = ("plan", "teach", "practice", "assess", "review", "finish")
 FIELDS = ("id", "before", "source", "prompt", "expect", "reject")
 
 
