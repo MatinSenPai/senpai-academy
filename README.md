@@ -259,17 +259,23 @@ Ask “Check for an Academy update” or use `/update`. You can opt into a weekl
 
 </details>
 
+<a id="guide"></a>
+
 ## Project guide
 
 [Learning guide](https://matinsenpai.github.io/senpai-academy/?v=0.7.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4.mp4">Download film (1080p)</a> · [What changed](CHANGELOG.md) · [Teaching skills](skills/README.md) · [Protocol](SPEC.md) · [Security](SECURITY.md)
 
 Markdown is enough to teach. The optional [Python tools](tools/README.md) support [course state](tools/STATE.md) and [progress reports](tools/TRANSFER.md). Explore the [274 teaching scenarios](tests/cases/README.md), [acceptance tests](tests/acceptance.md) and [CI workflow](.github/workflows/ci.yml).
 
+<a id="contributing"></a>
+
 ## Contributing
 
 [MatinSenPai](https://github.com/MatinSenPai) is the sole maintainer. Please [open an issue](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) for bugs, teaching feedback or feature requests. External pull requests will be closed without merging. See the [contribution guide](CONTRIBUTING.md) for examples.
 
 **Technical reference** · [Protocol](SPEC.md) · [Permissions](docs/PERMISSIONS.md) · [Assessment](skills/assess/SKILL.md) · [Corrections](skills/correction/SKILL.md) · [Handoffs](skills/session-handoff/SKILL.md)
+
+<a id="license"></a>
 
 ## License
 

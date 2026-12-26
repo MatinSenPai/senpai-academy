@@ -55,4 +55,103 @@ Yalnızca sohbette çalışabilirsin. İlerlemeni kaydetmek istersen proje dış
 
 İpucu aldıysan yeni bir soruyu tek başına çözmeyi dene. Son görevi yapmadan kursu bitirebilirsin. Konuya hâkim olduğunu doğrulamak için bu görevi başarman gerekir.
 
+<p align="center"><a href="#start">Başla</a> · <a href="#uses">Kullanımlar</a> · <a href="#lesson">Ders</a> · <a href="#course">Yolculuk</a> · <a href="#notebook">Devam et</a> · <a href="#faq">SSS</a></p>
+
+<a id="start"></a>
+
+## Buradan başla
+
+1. Başlangıç paketini indirip aç veya yalnızca sohbet yönergelerini kullan.
+2. `AGENTS.md` dosyasının bulunduğu klasörü ajanında aç.
+3. Hedefini ve kendi başına ne yapabilmek istediğini anlat.
+
+Başlamak için Python veya Obsidian kurman gerekmez. Ajanının kendi model erişimi olmalıdır.
+
+<a id="uses"></a>
+
+## Neler öğrenebilirsin?
+
+| Hedef | Örnek |
+| --- | --- |
+| Programlama | Küçük bir projeyle Python veya Rust öğren ve ilk adımı kendin yaz. |
+| Diller | Fransızca veya İngilizceyi gerçekçi konuşmalarda dene, sonra düzeltme al. |
+| Okul ve üniversite | Fizik, matematik veya araştırma özetini kanıtlarla varsayımları ayırarak çalış. |
+| Sınavlar | Cevapları görmeden yeni ve benzer sorular çöz. |
+| Ağlar ve bilgisayar | Bir HTTP isteğini veya ağ paketini adım adım takip et. |
+| Sosyal beceriler | Mülakat ya da zor bir konuşmayı somut geri bildirimle prova et. |
+
+<a id="course"></a>
+
+## Uzun bir kurs nasıl ilerler?
+
+Ciddi bir hedef için mentor önce görünür bir Blueprint gösterir ve onayını bekler. Ardından Academy kurs klasörünü oluşturmak için **ayrı olarak** izin ister; yolu, dosyaları ve yalnızca sohbet seçeneğini gösterir. Depolama onayından sonra bağlantılı ders notları veya sürekli bir defter isteyip istemediğini sorar. Daha sonra Obsidian'ın mevcut olup olmadığını ya da kurulum önerisi isteyip istemediğini sorar. Açık onayın olmadan not yazılmaz ve yazılım kurulmaz. Düz Markdown her zaman yeterlidir.
+
+Programlama projesi kurs kayıtlarından ayrı bir klasörde kalır. Dosya oluşturma, kod çalıştırma ve araç kurma ayrı izinler gerektirir. Kısa bir soru veya alıştırma tam kurs başlangıç akışını zorunlu kılmaz.
+
+<a id="notebook"></a>
+
+## Duraklat ve geri dön
+
+Kopyalanabilir bir özet seç veya proje dışında özel bir klasöre izin ver. Dosya izni vermezsen sohbet ve Markdown ile devam edebilirsin. Denemelerin ve ipuçların yalnızca onayından sonra kaydedilir. Dosyalarını ve öğrenme geçmişini karar vermeden paylaşma.
+
+<a id="faq"></a>
+
+## Sık sorulan sorular
+
+<details><summary>Ajan beni otomatik olarak hatırlar mı?</summary>
+
+Hayır. Ajanlar otomatik olarak senkronize olmaz. Kurs klasörü, ders notları ve Obsidian ayrı izinler gerektiren seçeneklerdir. Paylaşmadan önce dosyaları kontrol et.
+</details>
+
+<details><summary>Başka bir ajan kullanabilir miyim?</summary>
+
+Evet. Proje klasörünü veya `CHAT.md` dosyasını okuyabilen bir ajan kullan. `AGENTS.md` dosyasını okumasını ve erişemiyorsa bunu açıkça söylemesini iste.
+</details>
+
+<details><summary>Final görevi zorunlu mu?</summary>
+
+Görevi yapmadan kursu bitirebilirsin. Hâkimiyeti doğrulamak için bağımsız final görevini geçmek gerekir.
+</details>
+
+<a id="lesson"></a>
+
+## Kısa bir ders
+
+100 liralık bir fiyat önce %20 artıyor, sonra yeni fiyat üzerinden %20 düşüyor. Sonuç 100'den büyük mü, küçük mü, yoksa tam 100 mü? Cevabı açmadan önce tahmin et.
+
+<details><summary>Cevabı kontrol et</summary>
+
+Yeni fiyat 120. İndirim, 120'nin %20'si olan 24. Sonuç **96**. Yüzdeler aynı, fakat yüzde hesabının başlangıç miktarı değişti.
+</details>
+
+## Rehber ve yararlı bağlantılar
+
+[Öğretim becerileri](../../skills/README.md) · [Obsidian rehberi](../../OBSIDIAN.md) · [İzinler ve gizlilik](../../docs/PERMISSIONS.md) · [Güncellemeler ve geri alma](../../UPDATES.md) · [Testler](../../tests/acceptance.md)
+
+## Katkıda bulunma
+
+Projeyi MatinSenPai sürdürüyor. Hataları ve önerileri Issue olarak gönder. Pull Request gönderme.
+
+
+## Lisans
+
+SenPai Academy, [Apache License 2.0](../../LICENSE) ile lisanslanan bağımsız bir projedir.
+
 [Sorun bildir veya öneride bulun](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) · [AGENTS.md](../../AGENTS.md) · [Privacy](../../PRIVACY.md) · [Apache 2.0](../../LICENSE)
+<a id="guide"></a>
+
+## Proje rehberi
+
+Teknik referans, izinler ve gizlilik için aşağıdaki bağlantılara bakın. [Protocol](../../SPEC.md) · [Permissions](../../docs/PERMISSIONS.md) · [Privacy](../../PRIVACY.md) · [Teaching skills](../../skills/README.md)
+
+<a id="contributing"></a>
+
+## Katkıda bulunma
+
+Projeyi MatinSenPai sürdürüyor. Hataları ve önerileri Issue olarak gönderin, Pull Request göndermeyin.
+
+<a id="license"></a>
+
+## Lisans
+
+SenPai Academy Apache-2.0 lisansını kullanır. [LICENSE](../../LICENSE)

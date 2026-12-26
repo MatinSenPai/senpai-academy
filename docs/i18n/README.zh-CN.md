@@ -56,3 +56,88 @@ cd senpai-academy
 看过提示后，可以再独立做一道新题。你可以跳过最终挑战并结束课程。如果希望确认自己已掌握课程内容，就需要通过最终挑战。
 
 [反馈问题或提出建议](https://github.com/MatinSenPai/senpai-academy/issues/new/choose) · [AGENTS.md](../../AGENTS.md) · [Privacy](../../PRIVACY.md) · [Apache 2.0](../../LICENSE)
+
+<p align="center"><a href="#start">开始</a> · <a href="#uses">用途</a> · <a href="#lesson">练习</a> · <a href="#course">课程</a> · <a href="#notebook">继续学习</a> · <a href="#faq">常见问题</a></p>
+
+<a id="start"></a>
+
+## 从这里开始
+
+1. 下载并解压入门包，或使用仅聊天的说明。
+2. 在你的智能体中打开包含 `AGENTS.md` 的文件夹。
+3. 说明你的目标，以及希望自己能够完成的事情。
+
+开始学习不需要安装 Python 或 Obsidian。你的智能体需要有自己的模型访问权限。
+
+<a id="uses"></a>
+
+## 可以学习什么？
+
+| 目标 | 示例 |
+| --- | --- |
+| 编程 | 用小项目学习 Python 或 Rust，并亲自写出第一步。 |
+| 语言 | 练习法语或英语对话，在尝试之后再获得纠正。 |
+| 学校和大学 | 学习物理、数学或研究摘要，区分证据与猜测。 |
+| 考试 | 隐藏答案，练习新的相似题。 |
+| 网络和计算机 | 分步骤追踪 HTTP 请求或网络数据包。 |
+| 软技能 | 练习面试或困难对话，获得具体反馈。 |
+
+<a id="lesson"></a>
+
+## 先做一个小练习
+
+如果是零基础，可以说“先用一个小例子讲解，再让我自己试一步”。让智能体等待你的尝试。遇到困难时只要一个提示，然后再次尝试。
+
+<a id="course"></a>
+
+## 长期课程如何进行？
+
+对于严肃的学习目标，导师会先展示可编辑的 Blueprint 并等待你的批准。之后会**单独询问**是否可以创建 Academy 课程文件夹，并展示路径、记录和仅聊天选项。你同意保存后，导师会单独询问是否维护互相链接的学习笔记或持续笔记本。随后询问是否已经有 Obsidian，或是否需要安装建议。没有明确批准，就不会写笔记或安装软件。普通 Markdown 始终可用。
+
+编程项目与课程记录保存在不同目录。创建文件、运行代码和安装工具都需要单独授权。简短问题或练习不会强制进入完整课程流程。
+
+<a id="notebook"></a>
+
+## 暂停并回来
+
+选择可复制的 handoff，或授权项目外的私人文件夹。如果不想使用文件，可以继续使用聊天和 Markdown。只有在你同意后才保存尝试和提示。不要在未决定前分享文件或学习记录。
+
+<a id="faq"></a>
+
+## 常见问题
+
+<details><summary>智能体会自动记住我吗？</summary>
+
+不会。智能体之间不会自动同步。课程文件夹、学习笔记和 Obsidian 是分别需要授权的选项。分享前请检查文件。
+</details>
+
+<details><summary>可以使用其他智能体吗？</summary>
+
+可以。选择能够读取项目文件夹或 `CHAT.md` 的智能体，让它先阅读 `AGENTS.md`，并在无法访问时明确说明。
+</details>
+
+<details><summary>最终挑战是必须的吗？</summary>
+
+可以不参加最终挑战就结束课程。若要确认掌握程度，需要通过独立的最终挑战。
+</details>
+
+## 参与贡献
+
+本项目由 MatinSenPai 维护。请通过 Issue 提交错误和建议。请不要提交 Pull Request。
+<a id="guide"></a>
+
+## 项目指南
+
+技术参考、权限和隐私说明请查看下面的链接。 [Protocol](../../SPEC.md) · [Permissions](../../docs/PERMISSIONS.md) · [Privacy](../../PRIVACY.md) · [Teaching skills](../../skills/README.md)
+
+<a id="contributing"></a>
+
+## 参与贡献
+
+本项目由 MatinSenPai 维护。请通过 Issue 提交错误和建议，不要提交 Pull Request。
+
+<a id="license"></a>
+
+## 许可证
+
+SenPai Academy 使用 Apache-2.0 许可证。 [LICENSE](../../LICENSE)
