@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[शुरुआती पैकेज डाउनलोड करें](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.0/academy-starter.zip)** · [▶ अंग्रेज़ी वीडियो · 58 सेकंड](https://matinsenpai.github.io/senpai-academy/?v=0.7.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#film)
+**[शुरुआती पैकेज डाउनलोड करें](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** · [▶ अंग्रेज़ी वीडियो · 58 सेकंड](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.1#film)
 
 ZIP फ़ाइल खोलकर उसकी सामग्री एक फ़ोल्डर में निकालें। शुरुआत के लिए आपका AI एजेंट और Markdown फ़ाइलें काफ़ी हैं। Python इंस्टॉल करना ज़रूरी नहीं है।
 

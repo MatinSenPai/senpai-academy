@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/?v=0.7.0#film">▶ Watch the 58s film</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
+  <a href="#start"><strong>Get started</strong></a> · <a href="#uses">Pick a subject</a> · <a href="#lesson">Try a lesson here</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/?v=0.7.1#film">▶ Watch the 58s film</a> · <a href="#notebook">Resume</a> · <a href="#faq">FAQ</a>
 </p>
 
 <a href="#start">
@@ -32,7 +32,7 @@
 
 ## Your first lesson
 
-1. **[Download the starter ZIP](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.0/academy-starter.zip)** and unzip it. The Markdown files are enough to study. For the optional tools and examples, use the Git command below.
+1. **[Download the starter ZIP](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip)** and unzip it. The Markdown files are enough to study. For the optional tools and examples, use the Git command below.
 2. **Open your agent.** Open the folder containing [AGENTS.md](AGENTS.md) as its workspace. If you use a terminal, start your agent inside that folder. [Setup by agent](adapters/README.md)
 3. **Send this message** in the agent's chat. Replace the first sentence with your own goal.
 
@@ -86,7 +86,7 @@ Pick a prompt below once your agent has read the instructions. You can spend fiv
 | **Edit a video** | “My rough cut runs 45 seconds. Help me cut it to 30. Make me justify each cut before suggesting yours.” |
 | **Have a hard conversation** | “Play a teammate who missed a deadline. Let me ask what happened and agree on a next step without assigning blame.” |
 
-**Something else?** “I want to learn ___ so I can ___. I have ___ minutes. Teach me in ___.” You can also ask to compare two paths. [More starting points](teaching/SUBJECTS.md) · [Prompt library](https://matinsenpai.github.io/senpai-academy/?v=0.7.0#prompts)
+**Something else?** “I want to learn ___ so I can ___. I have ___ minutes. Teach me in ___.” You can also ask to compare two paths. [More starting points](teaching/SUBJECTS.md) · [Prompt library](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#prompts)
 
 <a id="lesson"></a>
 
@@ -119,7 +119,7 @@ You need 20 more, starting from 80. That’s **25%**. Multiply 80 by 1.25 to che
 
 </details>
 
-The page saves nothing. [Try the interactive version](https://matinsenpai.github.io/senpai-academy/?v=0.7.0#demo) or ask your agent for the same kind of exercise in a different subject.
+The page saves nothing. [Try the interactive version](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#demo) or ask your agent for the same kind of exercise in a different subject.
 
 <a id="course"></a>
 
@@ -263,7 +263,7 @@ Ask “Check for an Academy update” or use `/update`. You can opt into a weekl
 
 ## Project guide
 
-[Learning guide](https://matinsenpai.github.io/senpai-academy/?v=0.7.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4.mp4">Download film (1080p)</a> · [What changed](CHANGELOG.md) · [Teaching skills](skills/README.md) · [Protocol](SPEC.md) · [Security](SECURITY.md)
+[Learning guide](https://matinsenpai.github.io/senpai-academy/?v=0.7.1#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4.mp4">Download film (1080p)</a> · [What changed](CHANGELOG.md) · [Teaching skills](skills/README.md) · [Protocol](SPEC.md) · [Security](SECURITY.md)
 
 Markdown is enough to teach. The optional [Python tools](tools/README.md) support [course state](tools/STATE.md) and [progress reports](tools/TRANSFER.md). Explore the [274 teaching scenarios](tests/cases/README.md), [acceptance tests](tests/acceptance.md) and [CI workflow](.github/workflows/ci.yml).
 

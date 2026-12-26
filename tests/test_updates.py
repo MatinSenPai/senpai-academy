@@ -71,19 +71,19 @@ class Updates(unittest.TestCase):
         import zipfile
         stream = BytesIO()
         with zipfile.ZipFile(stream, 'w') as archive:
-            items = {'VERSION': '0.7.1', 'README.md': 'instructions', 'AGENTS.md': 'mentor'}
+            items = {'VERSION': '0.7.2', 'README.md': 'instructions', 'AGENTS.md': 'mentor'}
             for skill in ('plan', 'teach', 'practice', 'assess', 'review', 'finish', 'session-handoff',
                           'course-transfer', 'interactive-explanation', 'correction'):
                 items[f'skills/{skill}/SKILL.md'] = 'skill'
             for path, data in {**items, **(extras or {})}.items():
                 archive.writestr('senpai-academy/' + path, data)
         data = stream.getvalue()
-        meta = {'tag_name': 'v0.7.1', 'draft': False, 'prerelease': False, 'assets': [
+        meta = {'tag_name': 'v0.7.2', 'draft': False, 'prerelease': False, 'assets': [
             {'name': 'academy-starter.zip', 'size': len(data),
              'digest': 'sha256:' + hashlib.sha256(data).hexdigest()}]}
         self.remote.side_effect = [BytesIO(json.dumps(meta).encode()), BytesIO(data)]
 
-    def install(self, tag='v0.7.1', ok=True):
+    def install(self, tag='v0.7.2', ok=True):
         return self.cli('install', '--confirm', tag, '--parent', str(self.home), ok=ok)
 
     def test_confirmed_install_only_creates_a_new_starter_beside_old_work(self):
@@ -91,17 +91,17 @@ class Updates(unittest.TestCase):
         old.write_text('leave me alone', encoding='utf-8')
         self.starter()
         self.install()
-        destination = self.home / 'senpai-academy-v0.7.1'
+        destination = self.home / 'senpai-academy-v0.7.2'
         self.assertEqual((destination / 'AGENTS.md').read_text(), 'mentor')
         self.assertEqual(old.read_text(), 'leave me alone')
         self.assertEqual(self.remote.call_args.args[0].full_url,
-                         'https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.1/academy-starter.zip')
+                         'https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.2/academy-starter.zip')
         self.install(ok=False)
         self.assertEqual((destination / 'AGENTS.md').read_text(), 'mentor')
 
     def test_release_change_never_upgrades_a_different_version(self):
         self.starter()
-        self.assertIn('release changed', self.install('v0.7.2', ok=False))
+        self.assertIn('release changed', self.install('v0.7.3', ok=False))
         self.assertEqual(self.remote.call_count, 1)
         self.assertFalse(list(self.home.iterdir()))
 
@@ -177,7 +177,7 @@ class Updates(unittest.TestCase):
             self.cli('weekly')
             clock.today.return_value = date(2027, 1, 3)
             self.starter()
-            self.assertIn('Available v0.7.1', self.cli('check'))
+            self.assertIn('Available v0.7.2', self.cli('check'))
             self.assertIn('next 2027-01-10', self.cli())
             self.assertEqual(self.remote.call_count, 1)
 
