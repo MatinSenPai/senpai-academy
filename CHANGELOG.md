@@ -1,5 +1,21 @@
 # SenPai Academy changes
 
+## v0.7.1 · 2026-12-26 · Documentation parity
+
+### English
+
+- Align the ten translated README guides with the English guide structure, including onboarding, use cases, lesson and course flows, consent boundaries, FAQ, guide, contribution and license sections.
+- Point the English, Persian and translated quick-start links at the v0.7.1 starter and site entry points.
+- Standardize the public GitHub release notes for v0.2.0 through v0.7.1 in English with consistent highlights, verification limits and resource links.
+- Preserve the Markdown-only path, separate Academy and coding-project storage, and explicit Obsidian consent in every guide.
+
+### فارسی
+
+- ساختار ده README ترجمه‌شده با راهنمای انگلیسی هماهنگ شد و بخش‌های شروع، کاربردها، درس، دوره، رضایت‌ها، پرسش‌های متداول، راهنما، مشارکت و مجوز در همهٔ آن‌ها قرار گرفت.
+- لینک‌های شروع انگلیسی، فارسی و ترجمه‌ها به starter و ورودی نسخهٔ ۰٫۷٫۱ به‌روزرسانی شدند.
+- متن releaseهای عمومی گیت‌هاب از ۰٫۲٫۰ تا ۰٫۷٫۱ یکدست و انگلیسی شد و بخش‌های قابلیت‌ها، محدودیت اعتبارسنجی و منابع را دارد.
+- مسیر Markdown، جدایی پرونده‌های Academy از پروژهٔ کدنویسی و رضایت مستقل برای Obsidian حفظ شد.
+
 ## v0.7.0 · 2026-12-26 · Protocol 0.4
 
 ### English

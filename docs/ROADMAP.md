@@ -2,7 +2,7 @@
 
 [Design 0.1.0-draft.3](README.md) · Implementation reference · Protocol 0.4
 
-**[v0.7.0](../CHANGELOG.md)** · Ask separately before creating Academy records, maintaining linked study notes, using or installing Obsidian, and creating a coding workspace. Plain Markdown and chat-only teaching remain available. The public starter and release notes now point to v0.7.0.
+**[v0.7.1](../CHANGELOG.md)** · Ask separately before creating Academy records, maintaining linked study notes, using or installing Obsidian, and creating a coding workspace. Plain Markdown and chat-only teaching remain available. The public starter and release notes now point to v0.7.1.
 
 **[v0.6.0](../CHANGELOG.md)** · Check the next teaching decision against explicit evidence. Measure transfer on a changed problem and record comparable uninterrupted intervals separately. The public starter and release notes now point to v0.6.0.
 
