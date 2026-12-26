@@ -30,7 +30,7 @@ class InteractiveReferenceChecks(unittest.TestCase):
 
     def test_code_and_animation_share_a_four_step_state_table(self):
         self.assertEqual(self.html.count('data-step="'), 4)
-        for marker in ("ownership-token", "runtime-stage", "predict-other", "const states=[",
+        for marker in ("ownership-token", "runtime-stage", "compare-grid", "after-snapshot", "predict-other", "const states=[",
                        "nameBinding.classList.toggle", "otherBinding.classList.toggle",
                        "compilePill.textContent"):
             self.assertIn(marker, self.html)
