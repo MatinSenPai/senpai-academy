@@ -6,7 +6,7 @@ Give the tutor only the learner's message, one turn at a time. Keep rubrics out 
 
 ## First lessons across subjects
 
-The [first lesson scripts](first_lessons.json) cover 18 fictional conversations. The four-turn Rust case starts with a goal and tests whether the tutor can recover after a learner reports no Rust knowledge. Other cases include a skipped placement, a language breakdown, no materials, an explicit drill, explanation alone and a protected assessment. Keep these cases separate from the 254 capability checks.
+The [first lesson scripts](first_lessons.json) cover 18 fictional conversations. The four-turn Rust case starts with a goal and tests whether the tutor can recover after a learner reports no Rust knowledge. Other cases include a skipped placement, a language breakdown, no materials, an explicit drill, explanation alone and a protected assessment. Keep these cases separate from the 269 capability checks.
 
 ```sh
 python3 tools/benchmark.py first-lessons
