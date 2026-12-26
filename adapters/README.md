@@ -12,6 +12,10 @@ When providing a long bundle of teaching references, put the [short reply check]
 
 Replace the bracketed parts or just describe your goal. Keep the same workspace to resume. To avoid saving, add “Use chat only and give me a checkpoint when I pause.”
 
+For a continuing course, wait for the first visible Blueprint approval, then ask one separate Academy storage question. If the learner agrees, confirm the course path. Ask a second question for a separate project path before creating or editing code. A declined storage request keeps the course chat-only.
+
+After Academy storage is accepted, ask separately whether to maintain linked study notes and whether the learner wants to use or install Obsidian. Never create notes or install software without approval. Markdown remains available.
+
 | Environment | What to provide | What to verify |
 | --- | --- | --- |
 | Codex or another workspace agent | Open the project root and point to [AGENTS.md](../AGENTS.md) | Ask for the next action on a new course. Expect a purpose question or a course brief for approval. |

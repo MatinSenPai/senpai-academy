@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Başlangıç paketini indir](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.6.0/academy-starter.zip)** · [▶ İngilizce video · 58 sn](https://matinsenpai.github.io/senpai-academy/?v=0.6.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#film)
+**[Başlangıç paketini indir](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.0/academy-starter.zip)** · [▶ İngilizce video · 58 sn](https://matinsenpai.github.io/senpai-academy/?v=0.7.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#film)
 
 ZIP dosyasını çıkar. Başlamak için Markdown dosyaları ve kendi asistanın yeterli. Python kurman gerekmiyor.
 

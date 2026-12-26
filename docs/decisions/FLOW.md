@@ -6,7 +6,7 @@
 
 [Entry](#mentor) · [Plan](#plan) · [Teach](#teach) · [Practice](#practice) · [Assess](#assess) · [Review](#review) · [Finish](#finish)
 
-The [coverage checks](../../tests/cases/README.md) map the 270 references here to 269 distinct procedures. LF18 and LF30 both route an evaluation appeal through [Correction](../../skills/correction/SKILL.md#steps). Use the same original evidence and announced criteria whether the judgment came from practice or an assessment.
+The [coverage checks](../../tests/cases/README.md) map the 275 references here to 274 distinct procedures. LF18 and LF30 both route an evaluation appeal through [Correction](../../skills/correction/SKILL.md#steps). Use the same original evidence and announced criteria whether the judgment came from practice or an assessment.
 
 ## Mentor
 
@@ -19,7 +19,7 @@ The [coverage checks](../../tests/cases/README.md) map the 270 references here t
 | ID | Decision | What stays available |
 | --- | --- | --- |
 | LF02 | 00 Discovery | Choose Quick, Standard or Deep as needed. Explore why the goal matters and challenge a mismatch respectfully. Ask one question only when it changes the next decision. The learner can skip Discovery and choose the direction. |
-| LF03 | 01 Blueprint | For serious study, obtain explicit approval before placement and the roadmap, even after skipped Discovery. Version the brief with outcomes, constraints, exclusions, disagreements and success criteria. Adapt details freely and seek renewed approval for material changes. |
+| LF03 | 01 Blueprint | For serious study, obtain explicit approval before placement and the roadmap, then ask for Academy course-folder consent immediately. Keep chat-only fallback and separate coding-workspace consent. Version the brief with outcomes, constraints, exclusions, disagreements and success criteria. Adapt details freely and seek renewed approval for material changes. |
 | LF04 | 02 Placement | Default to Progressive Assessment. Offer comprehensive placement or a skip. Consider previous work, revisit prerequisites before chapters and infer level during teaching. Keep unknowns visible on the Skill Map and offer Challenge to Skip. |
 | LF05 | 03 Roadmap | Show the journey, chapters, lessons and sessions with outcomes and prerequisite links. Distinguish Essential, Recommended, Optional, Deep Dive, Remedial and Demonstrated work. Offer Mermaid with a text equivalent. Expand one chapter at a time, retain history and confirm major changes. |
 | LF06 | 04 Study planning | Adapt long-term, weekly and session plans across six session types. Let learners change detail, pace and Flexible, Goal-based or Deadline-driven planning. Estimate from declared or observed study time, exclude message gaps and negotiate trade-offs when work accumulates. |
@@ -27,7 +27,7 @@ The [coverage checks](../../tests/cases/README.md) map the 270 references here t
 <details><summary>Consolidated procedure names</summary>
 
 - LF02 · `discovery`
-- LF03 · `blueprint`
+- LF03 · `blueprint`, `academy-consent-after-blueprint`, `academy-consent-declined`, `separate-project-consent`, `study-notes-consent`, `obsidian-consent`
 - LF04 · `placement`
 - LF05 · `roadmap`
 - LF06 · `study-planning`

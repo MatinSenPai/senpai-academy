@@ -18,7 +18,7 @@
 </p>
 
 <p align="center" dir="rtl">
-  <a href="#start"><strong>شروع یادگیری</strong></a> · <a href="#uses">انتخاب موضوع</a> · <a href="#lesson">تمرین همین‌جا</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#film">▶ ویدئوی فارسی (۵۸ ثانیه)</a> · <a href="#notebook">ادامهٔ درس</a> · <a href="#faq">سؤال‌های متداول</a>
+  <a href="#start"><strong>شروع یادگیری</strong></a> · <a href="#uses">انتخاب موضوع</a> · <a href="#lesson">تمرین همین‌جا</a> · <a id="watch" href="https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#film">▶ ویدئوی فارسی (۵۸ ثانیه)</a> · <a href="#notebook">ادامهٔ درس</a> · <a href="#faq">سؤال‌های متداول</a>
 </p>
 
 <a href="#start">
@@ -32,7 +32,7 @@
 
 ## اولین درس رو چطور شروع کنم؟
 
-۱. **[بستهٔ شروع رو دانلود کن](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.6.0/academy-starter.zip)** و از حالت فشرده دربیار. همین فایل‌های Markdown برای درس خوندن کافیه. برای ابزارهای اختیاری و مثال‌ها، دستور Git پایین رو ببین.
+۱. **[بستهٔ شروع رو دانلود کن](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.7.0/academy-starter.zip)** و از حالت فشرده دربیار. همین فایل‌های Markdown برای درس خوندن کافیه. برای ابزارهای اختیاری و مثال‌ها، دستور Git پایین رو ببین.
 
 ۲. **یکی از ایجنت‌هات رو انتخاب کن.** پوشه‌ای که فایل [AGENTS.md](AGENTS.md) توشه رو توی ایجنت باز کن. اگه از ترمینال استفاده می‌کنی، ایجنت رو از داخل همون پوشه اجرا کن. [راهنمای هر ایجنت](adapters/README.md)
 
@@ -88,7 +88,7 @@ cd senpai-academy
 | **تدوین ویدئو** | «نسخهٔ اولیهٔ ویدئوم ۴۵ ثانیه‌ست. باید به ۳۰ ثانیه برسه. قبل از پیشنهادت ازم بخواه دلیل هر کاتی که می‌زنم رو بگم.» |
 | **مهارت‌های ارتباطی** | «هم‌تیمی من باش که کار رو دیر تحویل داده. بذار بدون مقصر پیدا کردن بفهمم چی شده و روی قدم بعدی توافق کنیم.» |
 
-**موضوعت اینجا نیست؟** بگو «می‌خوام … یاد بگیرم تا بتونم … . امروز … دقیقه وقت دارم.» حتی اگه بین دو مسیر شک داری، از مدرس بخواه باهات مقایسه‌شون کنه. [ایده‌های بیشتر](teaching/SUBJECTS.md) · [پیام‌های آماده](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#prompts)
+**موضوعت اینجا نیست؟** بگو «می‌خوام … یاد بگیرم تا بتونم … . امروز … دقیقه وقت دارم.» حتی اگه بین دو مسیر شک داری، از مدرس بخواه باهات مقایسه‌شون کنه. [ایده‌های بیشتر](teaching/SUBJECTS.md) · [پیام‌های آماده](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#prompts)
 
 <a id="lesson"></a>
 
@@ -121,7 +121,7 @@ cd senpai-academy
 
 </details>
 
-این صفحه چیزی ذخیره نمی‌کنه. [نسخهٔ تعاملی تمرین](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#demo) رو ببین یا از ایجنتت بخواه با همین روش موضوع خودت رو تمرین کنین.
+این صفحه چیزی ذخیره نمی‌کنه. [نسخهٔ تعاملی تمرین](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#demo) رو ببین یا از ایجنتت بخواه با همین روش موضوع خودت رو تمرین کنین.
 
 <a id="course"></a>
 
@@ -140,7 +140,7 @@ flowchart TD
     style Q fill:#be2017,stroke:#090909,color:#fff
 ```
 
-برای یه سؤال کوتاه، مستقیم برو سر اصل مطلب. برای دورهٔ جدی، اول سر هدف، زمان و کاری که آخر دوره می‌خوای انجام بدی توافق می‌کنین. مدرس قبل از ساخت نقشهٔ راه، [طرح دوره](skills/plan/SKILL.md) رو برای تأیید بهت نشون می‌ده. تعیین سطح می‌تونه تدریجی یا جامع باشه، یا کلاً ازش بگذری. مسیر کلی رو از اول می‌بینی و جزئیات هر فصل با توجه به عملکردت شکل می‌گیره.
+برای یه سؤال کوتاه، مستقیم برو سر اصل مطلب. برای دورهٔ جدی، اول سر هدف، زمان و کاری که آخر دوره می‌خوای انجام بدی توافق می‌کنین. مدرس قبل از ساخت نقشهٔ راه، [طرح دوره](skills/plan/SKILL.md) رو برای تأیید بهت نشون می‌ده. بعد جداگانه اجازهٔ ساخت پوشهٔ دورهٔ Academy، نگه‌داری جزوه‌های پیوسته، و استفاده یا نصب Obsidian رو می‌پرسه. مسیر پروژهٔ کدنویسی هم اجازه و پوشهٔ جدا می‌خواد. هرکدوم رو نخواستی، با چت یا Markdown معمولی ادامه می‌دی. تعیین سطح می‌تونه تدریجی یا جامع باشه، یا کلاً ازش بگذری. مسیر کلی رو از اول می‌بینی و جزئیات هر فصل با توجه به عملکردت شکل می‌گیره.
 
 <details>
 <summary><strong>یه دورهٔ شش‌هفته‌ای بساز</strong> · نمونهٔ تحلیل داده</summary>
@@ -198,7 +198,7 @@ flowchart TD
 
 [دفتر نمونه رو ببین](examples/obsidian/Home.md) یا [نسخهٔ قابل دانلود](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.2.0/SenPai-Academy-Obsidian-Demo.zip) رو بگیر. بعد از خارج کردن از حالت فشرده، پوشهٔ `Academy` رو در Obsidian به‌عنوان Vault باز کن و از **Home** شروع کن. مثال‌ها رو از جزوه‌های شخصی جدا نگه دار.
 
-با اجازهٔ تو، ایجنت دوره‌ها رو توی `~/Academy/Courses/` یا مسیر دلخواهت ذخیره می‌کنه. برنامه توی `PROFILE.md`، وضعیت ادامه توی `NEXT.md` و درس‌ها توی `sessions/` قرار می‌گیرن. [راهنمای Obsidian](OBSIDIAN.md) · [دوره‌های قدیمی](OBSIDIAN.md#already-using-version-01)
+با اجازهٔ تو، ایجنت دوره‌ها رو توی `~/Academy/Courses/` یا مسیر دلخواهت ذخیره می‌کنه. بعد جداگانه می‌پرسه جزوه‌های پیوسته می‌خوای یا نه و Obsidian روی دستگاهت هست یا می‌خوای پیشنهاد نصب بگیری. برنامه توی `PROFILE.md`، وضعیت ادامه توی `NEXT.md` و درس‌ها توی `sessions/` قرار می‌گیرن. [راهنمای Obsidian](OBSIDIAN.md) · [دوره‌های قدیمی](OBSIDIAN.md#already-using-version-01)
 
 </details>
 
@@ -228,9 +228,9 @@ flowchart TD
 </details>
 
 <details>
-<summary>ایجنت خودش من رو یادش می‌مونه؟ اطلاعاتم کجا می‌ره؟</summary>
+<summary>ایجنت خودش من رو یادش می‌مونه؟ جزوه‌هام کجا می‌رن؟</summary>
 
-ایجنت‌ها خودکار با هم همگام نمی‌شن. توی حالت چت، انتقال خلاصه با خودته. نوشتن فایل به اجازه‌ات نیاز داره. سرویس‌دهندهٔ ایجنت ممکنه پیام‌هات رو پردازش یا نگهداری کنه. یادداشت‌های خصوصی رو بیرون از ریپوی عمومی نگه دار و تنظیمات سرویس رو بررسی کن. [حریم خصوصی](PRIVACY.md)
+ایجنت‌ها خودکار با هم همگام نمی‌شن. توی حالت چت، انتقال خلاصه با خودته. مدرس جداگانه قبل از ساخت پوشهٔ Academy، نوشتن جزوهٔ پیوسته، یا استفاده و نصب Obsidian ازت اجازه می‌گیره. Markdown معمولی همیشه گزینه‌ست. سرویس‌دهندهٔ ایجنت ممکنه پیام‌هات رو پردازش یا نگهداری کنه. یادداشت‌های خصوصی رو بیرون از ریپوی عمومی نگه دار و تنظیمات سرویس رو بررسی کن. [حریم خصوصی](PRIVACY.md)
 
 </details>
 
@@ -264,9 +264,9 @@ flowchart TD
 
 ## راهنمای پروژه
 
-[راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4-fa.mp4">دانلود ویدئوی فارسی (1080p)</a> · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
+[راهنمای فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.7.0#start) · <a href="https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-v4-fa.mp4">دانلود ویدئوی فارسی (1080p)</a> · [تغییرات](CHANGELOG.md) · [مهارت‌های تدریس](skills/README.md) · [پروتکل](SPEC.md) · [امنیت](SECURITY.md)
 
-برای درس خوندن Markdown کافیه. [ابزارهای اختیاری پایتون](tools/README.md) برای [مدیریت وضعیت دوره](tools/STATE.md) و [گزارش پیشرفت](tools/TRANSFER.md) هم در دسترسن. [۲۵۴ سناریوی تدریس](tests/cases/README.md) · [تست‌های پذیرش](tests/acceptance.md) · [بررسی خودکار پروژه](.github/workflows/ci.yml)
+برای درس خوندن Markdown کافیه. [ابزارهای اختیاری پایتون](tools/README.md) برای [مدیریت وضعیت دوره](tools/STATE.md) و [گزارش پیشرفت](tools/TRANSFER.md) هم در دسترسن. [۲۷۴ سناریوی تدریس](tests/cases/README.md) · [تست‌های پذیرش](tests/acceptance.md) · [بررسی خودکار پروژه](.github/workflows/ci.yml)
 
 ## مشارکت در پروژه
 

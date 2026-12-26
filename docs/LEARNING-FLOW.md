@@ -36,7 +36,9 @@ flowchart TD
     S00 --> S01{"01 Blueprint approved?"}
     S01 -->|Revise| S00
     S01 -->|Stop here| Stop["Leave the choice open"]
-    S01 -->|Yes| S02["02 Placement or skip"]
+    S01 -->|Yes| Storage{"Academy folder consent?"}
+    Storage -->|Course folder| S02["02 Placement or skip"]
+    Storage -->|Chat only| S02
     S02 --> S03["03 Roadmap"]
     S03 --> S04["04 Study planning"]
     S04 --> Route{"Next useful action?"}
@@ -79,6 +81,14 @@ During Discovery, establish how the learner wants to plan. **Flexible** uses tod
 > **Does this match the course you want me to plan?**
 
 Keep a versioned Blueprint. Seek renewed approval for material changes to the Blueprint or roadmap. The Mentor can adjust minor details. Wait for explicit approval **before creating a serious course roadmap**. A revision returns to the disputed point. If the learner declines, leave the Blueprint open or answer a smaller request. Approval covers the direction only. Saving, sharing and building an artifact have their own [permission rules](PERMISSIONS.md).
+
+### The storage gate after Blueprint approval
+
+After the learner approves a continuing-course Blueprint, ask one focused Academy storage question before placement, a roadmap or a lesson. Show the default `~/Academy/Courses/<id>`, the records to be created, a custom path or dedicated child of an existing vault, and chat-only continuation. A storage decline keeps the course in chat and receives a copyable handoff.
+
+This permission creates Academy records only. It never authorizes a coding workspace, code writes, execution, installation, sharing or publishing. When the learner asks to build the coding project, ask separately for its path and operations. Keep it outside Academy records by default.
+
+After the learner accepts Academy storage, ask two separate optional questions. First ask whether to maintain linked study notes or a living notebook, and show where those notes would live. Then ask whether Obsidian is already available or whether the learner wants an installation proposal. Note writing and installation each need explicit approval. A decline leaves the course usable with ordinary Markdown.
 
 ## 02–04 · Choose a starting point and plan the work
 

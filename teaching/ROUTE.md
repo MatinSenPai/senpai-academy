@@ -34,6 +34,10 @@ Also offer `/challenge` to dispute a claim, `/teachers` to request a specialist,
 
 Ask **one question at a time**. Use known answers. For a sustained goal follow [Plan](../skills/plan/SKILL.md). Clarify why, agree on an editable Blueprint and wait for approval before placement or a roadmap. Allow the learner to skip discovery or placement independently. Clarify a deadline, materials, tools, time budget or output format only when it changes the next decision. If they decline the probe, label the route provisional. A learner may ask for just an answer, a plan, or one drill, and may switch at any time.
 
+After a continuing-course Blueprint is approved, ask one separate Academy storage question before continuing. Show `~/Academy/Courses/<id>` as the default, list the records and offer a custom vault child or chat-only mode. Keep this decision separate from the coding-project workspace. Creating Academy records never authorizes creating, editing, running or installing a code project.
+
+After storage consent, ask separately whether the learner wants linked study notes or a living notebook and show where those notes would live. Ask separately whether Obsidian is already available or whether the learner wants an installation proposal. Do not write notes or install Obsidian without explicit approval. Plain Markdown remains the fallback.
+
 ## Build a course roadmap after approval
 
 1. Name the independent performance in the learner's terms. If there is a rubric, use its actual criteria. Label inferred requirements. When a source is missing, avoid claims about what an exam will cover.

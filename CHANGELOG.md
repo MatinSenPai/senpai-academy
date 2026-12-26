@@ -1,5 +1,22 @@
 # SenPai Academy changes
 
+## v0.7.0 · 2026-12-26 · Protocol 0.4
+
+### English
+
+- Add a mandatory Academy storage question immediately after a continuing-course Blueprint is approved. Show the proposed path, records and chat-only fallback before placement or a roadmap.
+- Keep coding work outside Academy records by default. Ask separately for the project path and file or execution operations.
+- Ask separately whether to maintain linked study notes or a living notebook, and whether Obsidian is already available or should be proposed for installation. Never create notes or install software without explicit approval. Plain Markdown remains sufficient.
+- Extend the offline inventory with the storage, notes and Obsidian consent boundaries. The benchmark now contains 274 procedures across 275 references, with 187 deterministic tests passing.
+- Keep live model behavior explicitly unclaimed when no provider credential or harness is available.
+
+### فارسی
+
+- بعد از تأیید Blueprint دورهٔ جدی، قبل از تعیین سطح یا نقشهٔ راه دربارهٔ ساخت پوشهٔ Academy، مسیر و فایل‌های آن رضایت جداگانه گرفته می‌شود.
+- مسیر پروژهٔ کدنویسی و عملیات فایل یا اجرا از پرونده‌های دوره جدا می‌ماند و اجازهٔ مستقل می‌خواهد.
+- بعد از رضایت ذخیره‌سازی، دربارهٔ نگه‌داری جزوهٔ پیوسته و استفاده یا پیشنهاد نصب Obsidian جداگانه سؤال می‌شود. هیچ جزوه یا نرم‌افزاری بدون اجازه ساخته یا نصب نمی‌شود و Markdown معمولی همیشه در دسترس است.
+- سناریوهای آفلاین این مرزها را پوشش می‌دهند. موجودی فعلی ۲۷۴ رویه در ۲۷۵ ارجاع و ۱۸۷ تست موفق دارد.
+
 ## v0.6.0 · 2026-12-25 · Protocol 0.4
 
 - Guide the next turn from the open attempt. Distinguish an offered check from an active test and a completed judgment. Preserve prior assistance when changing tutors.

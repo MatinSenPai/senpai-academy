@@ -4,7 +4,7 @@ Each named procedure in the [flow register](../../docs/decisions/FLOW.md) has a 
 
 | Collection | Primary cases | Scope |
 | --- | ---: | --- |
-| [Plan](plan.tsv) | 5 | LF02–06 · Discovery, Blueprint, placement, roadmap and study planning |
+| [Plan](plan.tsv) | 10 | LF02–06 · Discovery, Blueprint, storage, notes, Obsidian, placement, roadmap and study planning |
 | [Teach](teach.tsv) | 24 | LF07, LF09–14 · Understanding, recovery, media, personalization, reflection and interactive quality |
 | [Practice](practice.tsv) | 40 | LF15–22 · Exercises, feedback, projects and independence |
 | [Assess](assess.tsv) | 66 | LF23–31 · Exams, evidence, appeals, reviewers, handoffs and reports |
@@ -34,7 +34,7 @@ For a text host, use `context --group teach` as the system message for every cas
 4. **Count judgments.** Supply one UTF-8 JSON object per line. Use the actual case key, a reply, a verdict of `pass`, `fail`, `unclear` or `blocked`, and the observation supporting that judgment. Blocked rows can omit the reply. A missing row is unrun. The tool rejects duplicate and unknown keys, including cases outside the selected subset. Use the same filter for a subset report. It counts the reviewer's decisions without grading the text itself.
 5. **Compare independent reviews.** Give the same captured replies to two separate reviewers. With `--peer`, the tool checks that both files describe the same response for each reviewed case. Disagreements and uncertain judgments count as `split`. A missing vote counts as `unrun`. Compare different model runs by scoring each run separately. Different file names alone cannot prove reviewer independence.
 
-For teaching across multiple messages, see the [24 fictional lessons](../lessons/README.md). Their unit of analysis is a turn within a conversation. Keep these results separate from the 269 capability cases.
+For teaching across multiple messages, see the [24 fictional lessons](../lessons/README.md). Their unit of analysis is a turn within a conversation. Keep these results separate from the 274 capability cases.
 
 ```json
 {"case":"replace-with-case-key","reply":"Which unit did you use?","verdict":"fail","evidence":"The learner asked for a pause. The tutor started a new exercise."}

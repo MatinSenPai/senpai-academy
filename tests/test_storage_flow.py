@@ -50,9 +50,26 @@ class StorageFlowContract(unittest.TestCase):
         self.assertIn("first visible Blueprint approval", text)
         self.assertIn("one separate Academy storage question", text)
         self.assertIn("second question for a separate project path", text)
+        self.assertIn("linked study notes", text)
+        self.assertIn("use or install Obsidian", text)
         starter = self.read("adapters/STARTER.md")
         self.assertIn("persistent Academy course folder", starter)
         self.assertIn("separate project path", starter)
+
+    def test_notes_and_obsidian_require_separate_consent(self):
+        root = self.read("AGENTS.md")
+        self.assertIn("linked study notes or a living جزوه", root)
+        self.assertIn("Never install Obsidian or create notes by default", root)
+        self.assertIn("Markdown remains sufficient when either option is declined", root)
+
+        permissions = self.read("docs/PERMISSIONS.md")
+        self.assertIn("Linked study notes or living notebook", permissions)
+        self.assertIn("Obsidian use or installation", permissions)
+        self.assertIn("Installation needs separate approval", permissions)
+
+        obsidian = self.read("OBSIDIAN.md")
+        self.assertIn("asks separately whether to maintain linked study notes", obsidian)
+        self.assertIn("installs nothing without explicit approval", obsidian)
 
 
 if __name__ == "__main__":
