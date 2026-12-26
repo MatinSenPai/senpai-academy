@@ -60,7 +60,7 @@ function prepare() {
     parts.push(tr("I have "+time+" minutes.", time+" دقیقه وقت دارم."));
   }
   parts.push(aim
-    ? tr("Start with one small task and wait for my attempt. If I ask, give just one hint.", "با یه تمرین کوچیک شروع کن و منتظر جوابم بمون. اگه کمک خواستم فقط یه سرنخ بده.")
+    ? tr("If this is new to me, show one short example before I try a step. Follow my request if I ask for a drill or just an explanation.", "اگه تازه‌کارم، اول با یه مثال کوتاه یادم بده، بعد بذار یه قدم رو خودم امتحان کنم. اگه فقط تمرین یا توضیح خواستم، همون رو بده.")
     : tr("Ask me what I’d like to learn. If I’m unsure, help me choose. Ask one question at a time.", "اول ازم بپرس چی دوست دارم یاد بگیرم. اگه مطمئن نبودم کمکم کن انتخاب کنم. هر بار فقط یه سؤال بپرس."));
   parts.push(tr("Don't save anything.", "چیزی ذخیره نکن."));
   draft.textContent = parts.join("\n");
