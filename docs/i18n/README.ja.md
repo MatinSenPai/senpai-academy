@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[スターターキットをダウンロード (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ 英語の動画を見る（58 秒）](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[スターターキットをダウンロード (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ 英語の動画を見る（58 秒）](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 ZIP ファイルを展開します。手元の AI エージェントと同梱の Markdown ファイルだけで始められます。Python のインストールは不要です。
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## 練習してみる
+
+初めてなら「まず短い例で説明してから、一つだけ自分で試させて」と伝えてください。すぐに練習したい場合は、次のメッセージを使えます。
 
 ```text
 AGENTS.md を読んでください。英語で会議の日程を変更する練習がしたいです。取引先の担当者として英語で候補日を一つ挙げてください。私が返事をしたら日本語で改善点を教えてください。保存は不要です。

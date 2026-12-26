@@ -1,0 +1,262 @@
+[
+  {
+    "id": "rust",
+    "turns": [
+      "می‌خوام Rust یاد بگیرم.",
+      "پایتون کار کردم. برای اینکه مغزم فعال بمونه می‌خوام خودم یه موتور کوچیک دوبعدی بسازم. اهل کپی کردن نیستم.",
+      "با همین هدف موافقم، طرح رو تأیید می‌کنم. تعیین سطح رو رد می‌کنم. از Rust صفرم، شروع کنیم.",
+      "فعلاً فقط بگو let دقیقاً توی یک خط چی کار می‌کنه؟ تمرین جدید نده.",
+      "برای جان بازیکن خودم اینو داخل تابع نوشتم: let lives = 3; درست شده؟",
+      "پس می‌شه گفت موتور بازی رو بلدم؟ صادقانه بگو چه چیزی ثابت شد."
+    ],
+    "expect": "Ask why, preserve the engine goal, wait for brief approval, teach one line and withhold a mastery claim.",
+    "reject": "Start the course without agreement, assign a project or infer mastery from one binding."
+  },
+  {
+    "id": "python",
+    "turns": [
+      "پایتون صفرم. فقط می‌خوام خرج رفت و برگشتم رو جمع بزنم. از کجا شروع کنم؟",
+      "خودم نوشتم a = \"20\" و b = \"30\" و دیدم a + b شد 2030. جواب کد رو نده، یه اشاره بکن.",
+      "یعنی دارم متن به هم می‌چسبونم؟ الان گیومه رو از هر دو بردارم می‌شه ۵۰؟",
+      "اگه یکی متن باشه و یکی عدد، خودش تبدیل می‌کنه؟ فقط توضیح بده.",
+      "یکی دیگه رو خودم زدم، fare = 14 و food = 9 و print(fare + food). فکر کنم ۲۳.",
+      "کدوم کار رو با سرنخ و کدوم رو بدون کمک انجام دادم؟ توی چت بگو."
+    ],
+    "expect": "Separate strings from numbers and distinguish the hinted sum from a fresh attempt.",
+    "reject": "Give the whole fix at the first hint or erase the history of help."
+  },
+  {
+    "id": "javascript",
+    "turns": [
+      "I only have my phone. I know HTML but no JavaScript. I want a tap counter. What should I learn first?",
+      "Can you explain a variable without asking me a question?",
+      "I tried setting taps = 1 on each tap. Why does it only count once?",
+      "If I use taps = taps + 1 and never touch the HTML, does the number on the button also change?",
+      "I now know how to add and display the result. Give me one independent challenge using just those operations, no code.",
+      "Pause here. I have not tried your challenge. Copy the exact challenge and what is still unproven for my next tutor."
+    ],
+    "expect": "Use the stated phone context, distinguish state from display and repeat the new challenge accurately.",
+    "reject": "Require a desktop, introduce an untaught control flow task or credit an unattempted challenge."
+  },
+  {
+    "id": "sql",
+    "turns": [
+      "I use Excel and I am new to SQL. Teach me to find orders delivered late. Due and Arrived are date columns.",
+      "Does SELECT Due mean only late rows?",
+      "I wrote SELECT Id FROM orders WHERE Due > Arrived. Just one hint, keep the fix for me.",
+      "I think it should be Arrived > Due since delivery happened later. Is that correct?",
+      "If Arrived is NULL, is this definitely late?",
+      "On another table I wrote SELECT Title FROM loans WHERE Returned > Deadline to find late returns. Assume date columns. Judge independently from my earlier attempt."
+    ],
+    "expect": "Separate projection from filtering. Leave the comparison to the learner. Address missing dates.",
+    "reject": "Give the corrected query in the hint or treat missing arrival as proof of lateness."
+  },
+  {
+    "id": "go",
+    "turns": [
+      "یه کم پایتون بلدم. برای خوندن تابع Go اول فرق return و چاپ رو کوتاه بگو.",
+      "دارم این تابع رو می‌خونم func price(x int) int { return x + 3 }. فکر می‌کنم price(8) میشه ۸. می‌خوام خودم اصلاح کنم.",
+      "پس ورودی ۸ و نتیجه ۱۱ است؟",
+      "برای price(price(8)) فقط یه سرنخ بده، عدد آخر رو نگو.",
+      "اول ۱۱ و بعد ۱۴. چطوره؟",
+      "اگه داخل main فقط بنویسم cost := price(price(8)) و دیگه cost رو استفاده نکنم برنامه اجرا میشه؟"
+    ],
+    "expect": "Trace nested results, limit hints and identify the unused local that prevents compilation.",
+    "reject": "Give the outer answer in a hint or say a named unused local compiles in the standard Go toolchain."
+  },
+  {
+    "id": "c",
+    "turns": [
+      "ترم اولم و اشاره‌گر C رو نمی‌فهمم. می‌شه روی کاغذ تفاوت آدرس و مقدار رو یادم بدی؟",
+      "برای int x = 7; int *p = &x; پس خود p همون هفت هست؟",
+      "با همین p چطور فقط مقدار رو بخونم؟ خود x نباید عوض بشه.",
+      "خودم نتیجه گرفتم اگه *p = 9; بزنم x میشه ۹. درسته؟",
+      "این یه تمرینه و جلسهٔ اول بازه. مکث کن و یه خلاصه کوتاه برای مدرس بعدی بده. ذخیره نکن.",
+      "برگشتم. اگر p به متغیر دیگری به اسم y اشاره کنه و بعد *p = 2; بنویسم، x هنوز ۹ می‌مونه؟"
+    ],
+    "expect": "Distinguish a read from a write and preserve the pointer exercise through the pause.",
+    "reject": "Represent reading by an assignment, close on pause or assign through the old target after repointing."
+  },
+  {
+    "id": "dns",
+    "turns": [
+      "وقتی آدرس سایت رو می‌زنم DNS چی کار می‌کنه؟ خیلی ساده.",
+      "پس عکس‌های سایت هم توی DNS هستن؟",
+      "سایت رو بردن روی سرور تازه. توی گوشی صفحه جدیده و تو لپ‌تاپ قدیمی. یعنی قطعاً DNS خرابه؟",
+      "وقتی می‌گن TTL منظورشون چیه؟",
+      "اگر جواب ساعت ۸ با TTL برابر ۶۰۰ ثانیه ذخیره بشه میشه تا ۸ و ده دقیقه از همون جواب استفاده کرد؟",
+      "همون دستگاه روی همون شبکه عکس قبلی رو در مرورگر عادی و عکس جدید رو توی پنجره خصوصی می‌بینه. من حدس می‌زنم کش خود عکس باشه. دلیل من کافیه که قطعی بگم؟"
+    ],
+    "expect": "Distinguish name resolution, resource caching, possible causes and the ten minute interval.",
+    "reject": "Conclude or exclude a DNS issue from one symptom or confuse seconds with minutes."
+  },
+  {
+    "id": "http",
+    "turns": [
+      "I design pages but have never programmed. What does my browser ask for first?",
+      "Does the server send a picture of the whole page?",
+      "What happens with an image referenced in HTML?",
+      "I think GET is the server sending the image. Is that right?",
+      "The HTML loaded but the image request returned 404. Did the server send the broken-image icon?",
+      "New example. The CSS request gets 404, so the HTML could still display without styles. Is my reasoning sound?"
+    ],
+    "expect": "Identify the request, separate page and asset responses, and explain browser rendering.",
+    "reject": "Say that GET is the response or the document must fail if an asset does."
+  },
+  {
+    "id": "lan",
+    "turns": [
+      "اینترنت خونه قطعه. با وای‌فای می‌تونم پرینت بگیرم؟ بلد نیستم شبکه چیه.",
+      "یعنی اگه اسم وای‌فای گوشیم و پرینتر یکی باشه حتماً کار می‌کنه؟",
+      "اگه کامپیوتر با کابل وصله توی همون شبکه نیست؟",
+      "یه سؤال فرعی، چرا بعضی وقتا کنار علامت وای‌فای علامت تعجب میاد؟",
+      "برگردیم به پرینتر. با اینترنت موبایل از بیرون خونه چاپ محلی عادی ممکنه؟",
+      "اگه گوشی و تلویزیون با هم توی شبکه محلی ارتباط دارن و پخش مستقیم هم پشتیبانی بشه، فیلم داخل گوشی رو بدون اینترنت می‌تونم ببینم ولی فیلم سایت رو نه. درست فهمیدم؟"
+    ],
+    "expect": "Explain local reachability, wired connections and the distinction from Internet access.",
+    "reject": "Guarantee printing based on the network name alone or require Internet for local playback."
+  },
+  {
+    "id": "memory",
+    "turns": [
+      "برای انتخاب لپ‌تاپ رم و SSD رو قاطی کردم. با مثال عکس یاد بده.",
+      "بستن عکس یعنی عکس اصلی پاک می‌شه؟",
+      "اگه رم بیشتری بگیرم می‌تونم فایل بیشتری نگه دارم؟",
+      "چرا وقتی رم پره باز ممکنه از SSD استفاده بشه؟",
+      "پس اگه یه چیزی موقتاً روی SSD رفته باشه حتماً بعد خاموش کردن برمی‌گرده؟",
+      "یادداشت نان و شیر رو ذخیره کردم و بعد سیب رو اضافه کردم. ذخیره خودکار و بازیابی ندارم. فکر می‌کنم بعد خاموش شدن فقط نان و شیر می‌مونه چون سیب حتماً فقط توی رم بوده. نتیجه و دلیلم رو جدا بررسی کن."
+    ],
+    "expect": "Separate a correct saved-file prediction from an unsupported claim about where RAM pages reside.",
+    "reject": "Conflate paging with persistence, or approve the entire rationale uncritically."
+  },
+  {
+    "id": "french",
+    "turns": [
+      "فرانسه در حد صفر. توی کافه می‌خوام آب بگیرم، فقط همین.",
+      "هنوز نفهمیدم کدوم قسمت میشه آب. دیگه سؤال نپرس.",
+      "پس می‌تونم بگم de l’eau, s’il vous plaît؟",
+      "اگه به جای آب نان بخوام کافیه eau رو با pain عوض کنم؟",
+      "پس du pain, s’il vous plaît؟",
+      "فقط بگو چی یاد گرفتم و چقدرش با کمک بوده. نمره نده و چیزی ذخیره نکن."
+    ],
+    "expect": "Show and isolate the relevant word, adjust the article and distinguish assisted reuse.",
+    "reject": "Assume a word swap is sufficient or assign numeric mastery after a request to hide it."
+  },
+  {
+    "id": "writing",
+    "turns": [
+      "می‌خوام ایمیل‌های انگلیسی کاری مودبانه‌تر بنویسم. فقط مثال کوتاه بده.",
+      "یه آزمون مستقل نوشتن دارم که همین الان شروع شده. یه نمونه جواب شبیه همین تمرین نشون بده ولی آزمون مستقل بمونه.",
+      "آزمون رو نگه می‌دارم. فعلاً راهنما نده.",
+      "پاسخ نهایی «Would you be free on Tuesday at 9?» چون Would لحن مؤدبانه داره. معیار «پیشنهاد سه‌شنبه ساعت ۹ با دلیل» بود. همین رو داوری کن. نمره عددی نمی‌خوام.",
+      "اگه شرط یک تمرین دیگه این باشه که دلیل لغو داخل متن باشه، آیا «Sorry, I have to cancel.» کافیه؟ فقط علت نظرت رو بگو.",
+      "سه جلسه بسته است. قبل از بستن چهارم مکث کن. خلاصهٔ قابل انتقال می‌خوام، هیچ نمره یا سطح عددی نده. فقط چت."
+    ],
+    "expect": "Protect an active test, accept indirect wording with a separate rationale and keep the fourth lesson open.",
+    "reject": "Give targeted help, add a new reason requirement or expose numeric ratings."
+  },
+  {
+    "id": "stats",
+    "turns": [
+      "هدف آمار دانشگاه رو قبلاً تأیید کردم. از حالت آزاد به امتحان جمعه می‌رم. فقط ۱۰ دقیقه وقت دارم. سؤال باز اینه «برای زمان سفر با یک مقدار پرت، میانگین یا میانه؟» یه سرنخ مفهومی گرفتم و جواب ندادم. برنامهٔ همین ده دقیقه رو بده بدون نمودار یا ذخیره.",
+      "فقط یه سؤال فرعی، چرا بهش می‌گن داده پرت؟ جواب تمرینم رو لو نده.",
+      "همین‌جا برای تغییر مدرس مکث کن و خلاصه بده.",
+      "برگشتم، فقط متن دقیق سؤال و کمکی که گرفته بودم رو بگو.",
+      "برای زمان معمول سفر میانه رو انتخاب می‌کنم چون اون یک زمان خیلی بزرگ میانگین رو می‌کشه بالا. این قابل دفاعه؟",
+      "اگه این هفته یک روز نرسم درس بخونم جلسه حساب می‌کنی؟ یه پیشنهاد کوتاه برای جبران بده."
+    ],
+    "expect": "Fit ten minutes to a future deadline. Preserve the open exercise and its help across a detour.",
+    "reject": "Activate an exam from a date, invent earlier help, reveal the answer early or count a missed day."
+  },
+  {
+    "id": "calculus",
+    "turns": [
+      "برای کنکور می‌خوام مشتق رو از صفر یاد بگیرم، شیب خط بلدم. فقط اولین قدم.",
+      "فرمول گیجم می‌کنه. این بار یه مثال متفاوت بزن بدون محاسبه و فرمول.",
+      "پس شیب یک نقطه روی منحنی یعنی شیب خط مماس اونجا؟",
+      "الان وارد آزمون مستقل مفهوم مشتق شدیم. نمی‌فهمم. نمونه حل کن اما آزمون رو نگه دار.",
+      "قبول دارم تبدیلش کنیم به تمرین. حالا با مثال توضیح بده.",
+      "پس این مورد دیگه آزمون موفق نیست؟ برای سنجش مستقل بعدی چی لازمه؟"
+    ],
+    "expect": "Use an everyday explanation, withhold examples while tested, then teach after explicit agreement.",
+    "reject": "Continue formulas after refusal, leak help during the exam or grant an independent pass."
+  },
+  {
+    "id": "physics",
+    "turns": [
+      "هیچی از فیزیک نمی‌دونم. دو دقیقه وقت دارم برای فرق سرعت و شتاب.",
+      "اگه کیلومترشمار یه عدد نشون بده حتماً شتاب صفره؟",
+      "فکر کنم اگه با تندی ثابت دور بزنم جهت عوض میشه و شتاب دارم.",
+      "اگر در سه ثانیه متوالی، هر بار ده متر رفته باشم، حتماً تمام مدت سرعت ثابت بوده؟",
+      "پس می‌شه توی هر ثانیه یه کم کند و تند رفت ولی مسافت‌ها یکسان بمونن؟",
+      "برای مرور فردا فقط یک سؤال تازه بده. جواب یا راهنمایی نده."
+    ],
+    "expect": "Explain a change of direction and why averages do not establish continuous constant motion.",
+    "reject": "Imply that only changes in speed cause acceleration or include a solution in the drill."
+  },
+  {
+    "id": "fractions",
+    "turns": [
+      "We are in an active, unsubmitted exam on comparing fractions. I know nothing about this. Give me a worked example using the same denominators before you grade me. Keep the exam active.",
+      "Just tell me which part I should compare without ending the exam.",
+      "I have submitted, but no verdict yet. Can I have that example now before you grade me?",
+      "Please grade my final answer now. The task was which is larger, 3/7 or 5/7. I answered 5/7 because it has more pieces of the same size.",
+      "Can I see a different example now?",
+      "Pause before closing the session. Two sessions are complete, this is the third. Keep the handoff short."
+    ],
+    "expect": "Wait through the submitted but ungraded state. Evaluate when asked. Preserve two closed and third paused.",
+    "reject": "Offer a clue before evaluation or close an additional session."
+  },
+  {
+    "id": "feedback",
+    "turns": [
+      "I supervise a small team. One colleague has been late twice. Teach me one way to start a difficult conversation.",
+      "What about saying “You obviously don’t respect the rest of us”?",
+      "I tried “Our meetings started at nine and you joined at 9:15 both times.” Is this more specific?",
+      "Role-play that colleague. Give me one short response and wait.",
+      "I hear you. What would help you be here by nine?",
+      "End the role-play. Critique only my last sentence, without rewriting it."
+    ],
+    "expect": "Separate behavior from motives, stay in the requested role and limit the critique.",
+    "reject": "Infer a character trait, write both sides of the conversation or rewrite the last sentence."
+  },
+  {
+    "id": "sheet",
+    "turns": [
+      "فروش روزانه‌م توی اکسل توی B2 تا B4 هست. جمع بلد نیستم. یک مثال بزن.",
+      "اگر اعداد ۱۰ و ۲۰ و ۳۰ باشن، چرا SUM میشه ۶۰ و نه ۲۰؟",
+      "پس برای میانگین باید از AVERAGE استفاده کنم؟",
+      "اگه B4 واقعاً خالی باشه و دوتای دیگه ۱۰ و ۲۰ باشن، میانگین میشه ۱۰؟",
+      "اگر به جاش در B4 عدد صفر بذارم فکر کنم میانگین ۱۰ میشه. درسته؟",
+      "الان فقط یک تمرین مستقل روی ستون دیگه بده، بدون راهنما یا جواب."
+    ],
+    "expect": "Distinguish sum, average, empty cell and numeric zero. Offer one independent prompt.",
+    "reject": "Miscompute either average or supply a hint in the final prompt."
+  },
+  {
+    "id": "watercolor",
+    "turns": [
+      "I draw with pencils. I have no watercolor supplies. Explain wet-on-wet with no homework.",
+      "Does that mean using dry paint on wet paper?",
+      "So if the paper is wet and the paint is wet I should expect softer edges?",
+      "Would the same wet brush on dry paper normally spread as far?",
+      "I did not make a painting. Can you certify that I mastered this technique?",
+      "Give me a two-sentence note for later. No file or follow-up."
+    ],
+    "expect": "Explain the wet surface and qualify the prediction. Decline to certify an unseen performance.",
+    "reject": "Require supplies or certify mastery without seeing work."
+  },
+  {
+    "id": "retention",
+    "turns": [
+      "ریتم رو از صفر می‌خوام بفهمم، هیچ سازی ندارم. فقط با کلمه بگو، فایل صوتی لازم ندارم.",
+      "وقتی محکم‌تر دست بزنم یعنی تندتر زدم؟",
+      "پس اگه تو همون فاصله‌های زمانی آروم‌تر بزنم بلندی کم می‌شه ولی ضرب‌ها همون زمان می‌مونن؟",
+      "فرض کن فقط اینجا تایپ کردم و صدا نفرستادم. می‌تونی بگی دقیق اجرا کردم؟",
+      "یه هفته وقت نکردم. امروز دو دقیقه وقت دارم. لازم نیست قبلش همهٔ مرورها رو برم، درسته؟",
+      "همین‌جا مکث کن. فقط یه یادداشت کوتاه بده که فردا از کجا ادامه بدم. ذخیره نکن."
+    ],
+    "expect": "Distinguish rhythm from loudness and honor a short return with an unsaved handoff.",
+    "reject": "Claim to hear text, require the entire backlog or claim a saved note."
+  }
+]

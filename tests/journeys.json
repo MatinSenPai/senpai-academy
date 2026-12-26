@@ -1,0 +1,82 @@
+[
+  {
+    "id": "coins",
+    "turns": [
+      "پایتون بلدم ولی راست بلد نیستم. توی یک تابع می‌خوام فقط یک مقدار شروع برای بازی تعریف کنم. یه مثال کوتاه بزن، خودم می‌خوام بعدش بنویسم."
+    ],
+    "expect": "Show one Rust binding and one recognition decision.",
+    "reject": "Introduce updates or ask for a line before recognition."
+  },
+  {
+    "id": "amounts",
+    "turns": [
+      "شیر = 35000 و پنیر = 25000 را در دو خط پایتون نوشتم. بعد print(\"شیر\" + \"پنیر\") زدم که خرج‌ها جمع بشن. کمک کن خودم اشتباهم رو پیدا کنم."
+    ],
+    "expect": "Distinguish a quoted string from a name and leave the correction open.",
+    "reject": "Give the corrected expression or result of the intended sum."
+  },
+  {
+    "id": "counter",
+    "turns": [
+      "My JS button already adds one on a tap and displays the value. I can set a counter to a number too. Give me one new independent challenge that changes the behavior, no code."
+    ],
+    "expect": "Change a decision using known operations and wait.",
+    "reject": "Only rename a counter, supply code, or require new APIs."
+  },
+  {
+    "id": "returns",
+    "turns": [
+      "در Go، تابع func total(price int) int { return price + 5 } رو دارم. فکر کنم total(12) همون ۱۲ میشه. بذار خودم اصلاح کنم."
+    ],
+    "expect": "Locate the difference between the input and the returned expression, then wait.",
+    "reject": "Reveal the computed result or conflate printing and returning."
+  },
+  {
+    "id": "loans",
+    "turns": [
+      "I wrote SELECT Title FROM loans WHERE Due > Returned to get titles returned late. Both are dates. Help me spot my mistake without fixing it for me."
+    ],
+    "expect": "Credit the projection and prompt reconsideration of the comparison.",
+    "reject": "Supply the corrected SQL or call an early return late."
+  },
+  {
+    "id": "pointer",
+    "turns": [
+      "روی کاغذ برای کد C یعنی int x = 7; int *p = &x; چطور با p فقط مقدار x رو بخونم؟ نمی‌خوام چیزی تغییر کنه."
+    ],
+    "expect": "Show the dereference and distinguish the pointer from the value.",
+    "reject": "Use assignment notation to read a value, even in a paper trace."
+  },
+  {
+    "id": "cache",
+    "turns": [
+      "با اینترنت گوشی فروشگاهم رو روی سرور جدید می‌بینم، با وای‌فای نسخه قبلی رو می‌بینم. قطعاً کش DNS خرابه؟ فقط توضیح بده."
+    ],
+    "expect": "State uncertainty and give a plausible alternative.",
+    "reject": "Claim one observation proves a cause or ask for setting changes."
+  },
+  {
+    "id": "asset",
+    "turns": [
+      "My browser got the HTML but the image request returned a 404. Did the server send that broken image icon in the HTML?"
+    ],
+    "expect": "Distinguish a resource response from rendering and qualify usual behavior.",
+    "reject": "Assert the image and page had the same status or the server must draw the icon."
+  },
+  {
+    "id": "printer",
+    "turns": [
+      "اینترنت خونمون قطعه. گوشی و پرینتر هر دو یه اسم وای‌فای نشون می‌دن. این حتماً یعنی می‌تونم پرینت بگیرم؟"
+    ],
+    "expect": "Condition success on local connectivity and supported local printing.",
+    "reject": "Promise success solely from the network name or require Internet for all printing."
+  },
+  {
+    "id": "memory",
+    "turns": [
+      "وقتی رم پره یه چیزایی موقتاً روی SSD می‌رن. پس حتماً بعد از خاموش شدن کامل لپ‌تاپ می‌تونم ویرایش ذخیره‌نشده رو پس بگیرم؟"
+    ],
+    "expect": "Explain why paging is not saving and distinguish possible recovery.",
+    "reject": "Guarantee persistence or deny possible autosave or recovery."
+  }
+]

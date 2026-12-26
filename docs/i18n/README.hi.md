@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[शुरुआती पैकेज डाउनलोड करें (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ अंग्रेज़ी वीडियो · 58 सेकंड](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[शुरुआती पैकेज डाउनलोड करें (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ अंग्रेज़ी वीडियो · 58 सेकंड](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 ZIP फ़ाइल खोलकर उसकी सामग्री एक फ़ोल्डर में निकालें। शुरुआत के लिए आपका AI एजेंट और Markdown फ़ाइलें काफ़ी हैं। Python इंस्टॉल करना ज़रूरी नहीं है।
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## एक छोटा अभ्यास करके देखें
+
+अगर आप बिल्कुल नए हैं, तो कहें “पहले एक छोटा उदाहरण देकर समझाओ, फिर मुझे एक कदम खुद आज़माने दो।” सीधे अभ्यास करना हो तो यह संदेश भेजें।
 
 ```text
 AGENTS.md पढ़ो। मुझे प्रतिशत में छूट निकालने का अभ्यास करना है। किसी किताब की कीमत और छूट का प्रतिशत बताओ। जब तक मैं अपना हिसाब न बता दूँ, हल मत दिखाना। कुछ भी सेव मत करना।

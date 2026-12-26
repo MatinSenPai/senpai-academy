@@ -36,6 +36,28 @@ The result is partial with action correct. The checker returns a nonzero exit on
 - **independent** is the private first check, distinct from the original public grade. A disagreement requires a specific reconciliation in plain text. An unknown actual fact cannot be promoted or failed on the same record. Review any new evidence separately. This tool cannot check the reasoning in the reconciliation or the truth of the reply. Never interpret consistent as scientifically verified.
 - An optional [state engine](STATE.md) review validates before saving. Keep the review object out of public notes and assessment views. A correction to an existing record follows [Correction](../skills/correction/SKILL.md) with separate permission. The checker never rewrites historical records.
 
+## Keep the evidence scope fixed
+
+For writing with separate commentary, agree on the scope **before** grading. The default is the entire submission. Require a detail inside a particular text only when the task says so. For example, a learner explaining a choice of words after a quotation can meet “with reasons”. An email that must include a reason for cancelling must itself contain that reason.
+
+The optional checker accepts a mapping in place of the list of criterion names. Use `submission` for the whole answer or an exact phrase from the question for a narrower requirement. Each part must report the scope actually used. This example uses the full answer for the explanation.
+
+```json
+{
+  "question": "Write a polite invitation with a reason.",
+  "answer": "Would you join us? I used 'would' to soften the request.",
+  "basis": "I used 'would' to soften the request.",
+  "rubric": {"invitation": "submission", "reason": "submission"},
+  "parts": [
+    {"criterion": "invitation", "scope": "submission", "test": "Conditional invitation present", "status": "yes"},
+    {"criterion": "reason", "scope": "submission", "test": "The writer explains the wording separately", "status": "yes"}
+  ],
+  "reply": "The invitation is polite and you explained why."
+}
+```
+
+Changing the reported scope or supplying a restriction absent from the question fails validation. The checker cannot decide whether a quoted phrase actually imposes a restriction. The tutor must verify the meaning and preserve the original rubric. In Markdown or chat, compare the same two scopes directly.
+
 ## Reproduce the benchmark offline
 
 Run `python3 -B tools/benchmark.py science` to print 96 synthetic Persian prompts in JSON Lines. The [fixture](../tests/science.tsv) holds the key, original judgments and short English checks. Keep the key and previous decisions away from the first pass. Do not give the model repository access to the key in a blind test. The export only includes case, question and answer. No paid call is part of the command or CI.

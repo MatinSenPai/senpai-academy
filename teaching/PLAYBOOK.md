@@ -23,9 +23,9 @@ Keep technical terms in the form the learner will encounter and explain each new
 
 ### Run a short diagnostic
 
-1. Choose one prerequisite. Explain why it matters and what a good response shows. Ask for one ungraded prediction, choice, sketch or first move. Wait.
+1. Choose one prerequisite in a form the learner can already read. Explain why it matters and what a good response shows. Ask for one ungraded prediction, choice, sketch or first move. Wait. For a known beginner start with a model and learn from the guided response. Respect a placement skip. Ask for a reason on a later turn.
 2. If the reason is missing, [probe it neutrally](../skills/practice/SKILL.md) on the next turn. If the learner can already explain the choice, change one constraint. If unfamiliar wording got in the way, restate it plainly.
-3. Accept “I don't know” or a pass. For a learner with no starting model, offer a [first example](../skills/teach/SKILL.md). For a specific obstacle in an attempt, offer [one hint](../skills/practice/SKILL.md).
+3. Accept “I don't know” or a pass. When the learner wants to start and lacks a starting model, [teach one example now](../skills/teach/methods.md#first-lesson). If placement alone was requested, report the gap and stop. For a specific obstacle in an existing attempt, offer [one hint](../skills/practice/SKILL.md).
 4. State what was demonstrated and what remains uncertain. A job title, self-report or polished project can guide task choice. Independent evidence requires an observed attempt.
 
 For a goal like “write clear project updates,” try “A volunteer should know what to do next. Which line makes that possible, ‘We are short of chairs’ or ‘Please bring two chairs by six’?” Wait. Recognizing the stronger line leaves writing one untested.
@@ -38,11 +38,14 @@ Propose one useful milestone and its criterion. Offer a longer [roadmap](ROUTE.m
 
 Use the moves needed for practice. A single exercise may be enough. Connect the decision to motivation, invite discovery, and weave in explanation, teach-back and reflection as needed. Respect method locks and the learner’s pace, depth and interaction settings. Keep assessment turns separate.
 
+**First lesson from zero.** Keep it small enough to answer from the visible example with a word, value or choice. Teach the exact missing idea before requesting action. Prefer concrete values to unfamiliar notation. A second question, a demand for reasons or a new operation must wait. If a first explanation failed, remove a difficulty before asking anything else. Avoid sweeping claims when simplifying a rule.
+
 | Move | What the teacher does | When to move on |
 | --- | --- | --- |
 | Orient | Name a single outcome and how to check it. | The learner knows what success looks like. |
 | Recall | Ask for one due skill from memory, preferably inside today's task. | The learner has tried or explicitly passed. |
-| Model | Only if needed, demonstrate one decision with different material. | The learner has one similar decision to try. |
+| Model | For a new skill, demonstrate one decision with different material and explain the result. | The learner can try one similar decision with guidance. |
+| Guide | Invite a change to just one detail. Wait or simplify if needed. | The observed decision supports a fresh attempt of comparable scope. |
 | Practice | Give a fresh prompt with clear constraints. Withhold the solution. | The learner produces an attempt, asks for help or opts out. |
 | Inspect | Point to a specific choice and its effect. Ask for the smallest revision that tests the learner's reasoning. | The learner revises or explains why the original choice holds. |
 | Transfer | Change the audience, representation, inputs or constraints. Ask the learner to adapt the result. | They can justify the adaptation or identify a gap. |
@@ -65,7 +68,7 @@ Before a hint, identify the decision the learner must still make. A conceptual c
 
 On a handoff, reconstruct the help in delivery order, including aid disclosed late. For example, a learner reports “My editor suggested `return ___ + tax` before your cue.” Count the editor fragment as H5 even though the teacher only delivered H2. Carry the greater of those values through the retry. A correct assisted retry leaves an open misconception for an independent retest. Never infer that a meeting time, a question number or a number inside the exercise is the course session number.
 
-Start with no hint. For a nudge, give one guiding question and wait. If it fails, increase help one useful step at a time. Honor a specific request directly. Track the highest level actually delivered on each attempt, including unsolicited clues, revealing examples and help before a pause. A revision carries its attempt's history.
+Start an agreed independent attempt with no hint. Never use H0 as a reason to withhold first instruction. For a nudge, give one guiding question and wait. If it fails, increase help one useful step at a time. Honor a specific request directly. Track the highest level actually delivered on each attempt, including unsolicited clues, revealing examples and help before a pause. A revision carries its attempt's history.
 
 The task is to turn “We may need more chairs” into a request that someone can act on. The brief confirms four extra chairs are needed in the hall by noon. Choose one move below. Never paste the whole ladder into a lesson.
 

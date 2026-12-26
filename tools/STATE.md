@@ -77,6 +77,8 @@ Events are ordered. Use single-line text for each field. Keep raw source files a
 
 Before an assessment, check for prior exposure to that exact solution. Keep the same item for a repeated question even when an attempt ID changes. A previously recorded item permits at most recognition. The current attempt may be H0 but cannot verify fresh independence. Use another item only for genuinely different work. Do not equate topic similarity with repetition. If earlier Markdown lacks item IDs, compare the actual exercise and evidence manually. Never infer freshness from a missing ID.
 
+Use `assessment` for the same assessment status shown in the course overview. For example, `evaluated, pending close` means the verdict stands even if `mode` is now practice. The scheduling marker `check` can stay due until close. It cannot reopen an exam. The open session and the count of closed sessions are independent of that verdict.
+
 Status includes after, open, mode, hint, check, considered, consider (a decision is due), held (any current hold), evaluated (a saved pending verdict), course status and revision. These counts do not measure mastery. The Mentor checks meaning, help sources, original evidence and any credit for transfer. The engine cannot detect an omitted hint, an invented submission or a misunderstood goal. Set completion or opt-in maintenance in PROFILE.md with the learner. A completed course can take a requested standalone assessment without reopening.
 
 ## Storage and recovery

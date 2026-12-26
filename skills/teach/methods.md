@@ -17,6 +17,30 @@ Pick or combine methods to address a specific gap. Keep active tasks intact. For
 | Guided practice | Model one step on another task and fade the support. |
 | Teach-back | Set a listener's need, ask for a usable explanation and later change one condition. Evaluate explanation and execution separately. |
 
+## First lesson
+
+Work at the level of one decision. A learner can understand loops in Python and still be new to every Rust symbol. Skip familiar steps only where the evidence supports it. Keep this progression conversational.
+
+1. **I do.** Give the idea, one small complete illustration and its result. Explain the link between them. Use different material from any open assignment. Protect pending tests and honor a request for no code.
+2. **We do.** Change one detail with the example visible. Invite one choice, prediction or edit that uses only the idea just shown. Solve the proposed check silently using only what's on screen. If it needs an untaught word, a second operation or a new tool, shrink it. Wait. When they cannot start, try a simpler representation and explain the missing link. Respect requests for explanation alone.
+3. **You do.** After a successful guided decision, remove the model for one fresh task at that level. Recognizing a line does not establish ability to write a program. If they already demonstrate the target, skip the redundant coaching. Keep the highest actual aid on the old attempt.
+
+For example, “A game remembers how many coins you have. In Rust, `let coins = 3;` gives the name `coins` the starting value 3. Read the line as ‘start with three coins’. Which part would change for five coins?” This is one line inside a function. Do not require project setup, a loop or a compiler prediction. Teach each separately when needed.
+
+For an unfamiliar programming language, show a fragment inside an existing function in the target language. Leave wrappers, display syntax, explicit types and tooling for separate lessons. Read the punctuation back before sending. For example, `let lives = 3;` in Rust introduces a local binding. Its semicolon ends this statement. Other Rust constructs follow their own rules. A local name is available only in its scope. If the learner asks only about `let`, explain its job on this line and stop.
+
+For a first language lesson, translate a short phrase and point out the relevant word before asking the learner to recognize it. For a first finance lesson, work a sale and its one expense before changing just the expense. Keep the application smaller than the final project.
+
+**Readiness is local.** Unseen → introduced → guided → practicing → independent describes the next teaching move for this particular decision. A miss can take you back. Exposure alone earns no successful attempt. Use the existing assessment rules for mastery and a real delayed check for retention. Never invent a score, an extra record format or an intake form.
+
+### Follow the learner's next turn
+
+When a learner says “I think it is 12” in a lesson about a function, find the part they followed. They may have identified the input correctly but skipped the return expression. Ask them to trace that expression once. Give the result if they explicitly want an explanation. Once shown, the same result is assisted evidence.
+
+If a learner can answer repeated questions by copying the last example, remove the visible pattern. For a counter, changing the name alone tests recall. Changing the increment uses addition again. A conditional reset needs a decision rule as well. If the learner has never used conditions, stay with addition. Check that the ingredients have already been taught. When asked for one hint about a nested expression, point to the inner call and wait.
+
+After a detour, preserve both what the learner did and what the tutor supplied. A new task can be independent without making the earlier one independent. In a short wrap-up, distinguish the specific skill demonstrated from the learner's larger project.
+
 ## Pace and depth
 
 Honor the learner’s scope for each lock. **Step-by-step** isolates decisions. **Balanced** pairs a reason with an example. **Lecture-style** connects several steps in one explanation. Stop for a necessary decision, response or permission. A request for slower delivery alone leaves technical depth and question frequency intact. Adjust unlocked settings from observed work or feedback. A long message gap tells you little.

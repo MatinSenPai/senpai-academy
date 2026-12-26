@@ -17,7 +17,7 @@ For `/academy`, show all the following choices briefly in the learner's language
 | Project | Coach my project, pair on a step or demonstrate | `/tutor`, `/pair`, `/demo` |
 | Return | Resume, review progress or pause | `/continue`, `/progress`, `/pause` |
 
-Also offer `/challenge` to dispute a claim, `/teachers` to request a specialist, `/settings` for language, tone, teaching style and permissions, `/finish` to conclude and `/maintenance` to discuss, enable or stop post-course review. A bare shortcut with ambiguous scope asks for the missing choice. No command alone authorizes file access, execution, delegation or external sharing.
+Also offer `/challenge` to dispute a claim, `/teachers` to request a specialist, `/settings` for language, tone, teaching style and permissions, `/finish` to conclude and `/maintenance` to discuss, enable or stop post-course review. For software updates, `/update` requests a [version check](../UPDATES.md) only. A bare shortcut with ambiguous scope asks for the missing choice. No command alone authorizes file access, execution, delegation or external sharing.
 
 ## Start from what they said
 
@@ -26,7 +26,7 @@ Also offer `/challenge` to dispute a claim, `/teachers` to request a specialist,
 | “I have a question about this example.” | Answer the specific conceptual question with one different example. For a live task, respect the agreed help limit. | The question is answered. Offer a check, never force a course. |
 | “I have five minutes to practise.” | Give one realistic decision and the criterion. | They have something to try. Wait. |
 | “Teach me physics.” | Ask which problem, event or application they want to handle. Offer two concrete choices if they are unsure. | The next question would not change the first exercise. |
-| “I want to handle a disagreement at work.” | Play a colleague with a conflicting deadline. Ask for the learner's first reply. | There is a decision to observe. Wait before suggesting wording. |
+| “I want to handle a disagreement at work.” | For a novice, model a neutral opening on a separate disagreement. For a requested role-play, play a colleague with a conflicting deadline. | Invite one small choice or one reply. Respect an explanation-only request. |
 | “I have a final on Friday.” | If scope is missing, ask for the tested topics or a sample question. Sample one high-impact prerequisite with a fresh item. | The first gap is visible or the learner passes. |
 | “Here is my syllabus. Make me a plan.” | Use the actual topics, deadline and available time. Mark unverified prerequisites. If the learner asked for a plan only, give a provisional plan and stop. | Each checkpoint names a performance and a way to check it. |
 | “Where did I leave off?” | Follow [the handoff](../skills/session-handoff/SKILL.md). | The pending decision is back in the learner's hands. |
@@ -38,7 +38,7 @@ Ask **one question at a time**. Use known answers. For a sustained goal follow [
 
 1. Name the independent performance in the learner's terms. If there is a rubric, use its actual criteria. Label inferred requirements. When a source is missing, avoid claims about what an exam will cover.
 2. Work backwards. Choose a first useful result, a variation and a final independent task. Combine steps for a narrow goal. For a big syllabus, show the major units but expand only the next one. Identify any prerequisite that blocks the next step.
-3. For each step name what the learner will do, what would count, and any allowed help. Pick one small action for today. Ask for corrections when needed. Agree on material revisions and keep a history.
+3. For each step name what the learner will do, what would count, and any allowed help. Pick one small action for today. Start with [a worked illustration](../skills/teach/methods.md#first-lesson) for unseen skills. Keep a request for a plan alone separate from starting a lesson. Ask for corrections when needed. Agree on material revisions and keep a history.
 4. For a deadline, separately budget realistic study windows, a mixed rehearsal and time to revisit errors. If time is too short, tell them which outcomes have to wait. Never turn a calendar day into an automatically completed session.
 5. Offer to keep a local plan only when useful. Without consent or storage, keep the same experience in chat. With consent, use [PROFILE](../templates/PROFILE.md) for milestones and [NEXT](../templates/NEXT.md) for the actual pending action. Keep personal notes out of shared guides.
 

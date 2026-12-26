@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Baixar o pacote inicial (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ Vídeo em inglês · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[Baixar o pacote inicial (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ Vídeo em inglês · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 Descompacte o ZIP. Para começar, bastam os arquivos Markdown e seu agente de IA. O Python é opcional.
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## Experimente uma atividade
+
+Se estiver começando do zero, peça “Mostre um exemplo curto e depois me deixe tentar um passo”. Para ir direto à prática, use esta mensagem.
 
 ```text
 Leia AGENTS.md. Tenho dez minutos para praticar Python. Crie uma lista de pedidos de uma loja e me peça para contar os clientes distintos. Espere minha tentativa antes de mostrar qualquer código. Não salve nada.

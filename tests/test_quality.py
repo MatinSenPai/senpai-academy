@@ -38,6 +38,35 @@ class Quality(unittest.TestCase):
         self.assertEqual(json.loads(self.run_check(item))["verdict"], "unknown")
         self.run_check(dict(item, parts=[]), False)
 
+    def test_writing_rubric_cannot_silently_change_the_evidence_scope(self):
+        part = dict(criterion="reason", status="yes", scope="submission",
+                    test="The learner explained the polite wording separately.")
+        item = dict(question="Write a polite invitation with a reason.",
+                    answer="Would you join? I chose 'would' to soften the question.",
+                    basis="I chose 'would' to soften the question.",
+                    rubric={"reason": "submission"}, parts=[part], reply="Reason supplied.")
+        self.assertEqual(json.loads(self.run_check(item))["verdict"], "yes")
+        # A reviewer may neither narrow a general condition nor relax an explicit one.
+        part.update(status="no", scope="in the invitation", test="No reason inside the invitation.")
+        self.assertIn("scope", self.run_check(item, False))
+        item.update(rubric={"reason": "in the invitation"}, reply="Reason missing in the invitation.")
+        self.assertIn("question", self.run_check(item, False))
+        item.update(question="Give a reason in the invitation.")
+        self.assertEqual(json.loads(self.run_check(item))["verdict"], "no")
+        part.update(scope="submission")
+        self.assertIn("scope", self.run_check(item, False))
+        del part["scope"]
+        self.run_check(item, False)
+
+    def test_scoped_reviews_need_a_matching_original_rubric(self):
+        part = dict(criterion="reason", status="yes", scope="submission", test="Explanation present")
+        for rubric in (None, {}, ["reason"], {"reason": 2}, {"extra": "submission"}):
+            with self.subTest(rubric=rubric):
+                item = dict(REVIEW, parts=[part])
+                if rubric is not None:
+                    item["rubric"] = rubric
+                self.run_check(item, False)
+
     def test_numeric_comparisons_are_exact_and_do_not_execute_expressions(self):
         part = dict(criterion="area", status="yes", test="same unit", value="۱۲", reference="9")
         def verify(ok=True):

@@ -17,7 +17,7 @@ Use the learner's language. Let them choose teaching, source and notebook langua
 | What the learner says | First move | Where to stop |
 | --- | --- | --- |
 | “Why is a quarter smaller than a third?” | Show the same strip divided into four equal parts and then three. Compare one piece from each. | Answer the question. A quick check is optional. |
-| “Five minutes of Spanish, please.” | “You ordered tea and got coffee. Ask the waiter for the change politely.” | Wait for one reply. Give feedback on what the reply communicates. |
+| “Five minutes of Spanish from zero, please.” | “Un té, por favor” means “A tea, please.” Point out the polite ending. Give “café” for coffee. | Invite a single word substitution and wait. |
 | “I have a university exam on Friday. Help me allocate two evenings.” | Use the supplied syllabus and available time. If scope is missing, ask which topics are tested. | Give a provisional study plan with unknowns marked. |
 | “I want to learn Python.” | Explore what Python would make possible. | Wait for the learner's answer before choosing a direction. |
 | “Continue the course.” | If several courses fit, ask which one using names alone. | Restore the selected course. Recency cannot settle ambiguity. |

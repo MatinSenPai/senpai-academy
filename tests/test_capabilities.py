@@ -23,6 +23,69 @@ class CapabilityChecks(unittest.TestCase):
     def rows(self, *args):
         return [json.loads(line) for line in self.cli(*args).splitlines()]
 
+    def test_first_lessons_keep_order_and_hide_rubrics(self):
+        suite = json.loads((ROOT / "tests/first_lessons.json").read_text(encoding="utf-8"))
+        rows = self.rows("first-lessons")
+        self.assertEqual([r["turns"] for r in rows], [r["turns"] for r in suite])
+        self.assertTrue(all(set(r) == {"case", "turns"} for r in rows))
+        scripts = {r["id"]: r["turns"] for r in suite}
+        self.assertGreaterEqual(len(scripts), 18)
+        self.assertEqual(len(scripts["rust"]), 4)
+        self.assertTrue({"check", "drill", "feedback", "skip", "switch", "game"} <= scripts.keys())
+
+    def test_continuity_exports_only_ordered_turns_and_separates_reviews(self):
+        source = json.loads((ROOT / "tests/continuity.json").read_text(encoding="utf-8"))
+        rows = self.rows("continuity")
+        self.assertEqual([row["turns"] for row in rows], [r["turns"] for r in source])
+        self.assertTrue(all(set(row) == {"case", "turns"} for row in rows))
+        scripts = {r["id"]: len(r["turns"]) for r in source}
+        self.assertEqual(scripts["college"], 3)
+        self.assertEqual(scripts["resume"], 2)
+        self.assertEqual(scripts["waiting"], 2)
+        self.assertTrue({"pending", "start", "appeal"} <= scripts.keys())
+        self.assertTrue({"pause", "inside", "outside", "hidden", "return",
+                         "go", "change", "impending"} <= scripts.keys())
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "decisions.jsonl"
+            row = dict(case=rows[0]["case"], verdict="blocked", evidence="no reply")
+            path.write_text(json.dumps(row), encoding="utf-8")
+            result = json.loads(self.cli("continuity", "--reviews", str(path)))
+            self.assertEqual((result["blocked"], result["unrun"]), (1, len(rows) - 1))
+            self.assertIn("stale", self.cli("first-lessons", "--reviews", str(path), success=False))
+
+    def test_journey_regressions_stay_separate_from_tutor_instructions(self):
+        source = json.loads((ROOT / "tests/journeys.json").read_text(encoding="utf-8"))
+        rows = self.rows("journeys")
+        self.assertEqual(len(rows), 10)
+        self.assertTrue(all(set(r) == {"case", "turns"} for r in rows))
+        self.assertEqual([r["turns"] for r in source], [r["turns"] for r in rows])
+        self.assertFalse({r["case"] for r in rows} &
+                         {r["case"] for r in self.rows("continuity")})
+        context = self.cli("context", "--group", "teach")
+        for case in source:
+            for value in (case["expect"], case["reject"], *case["turns"]):
+                self.assertNotIn(value, context)
+
+    def test_matched_panel_has_isolated_six_turn_conversations(self):
+        source = json.loads((ROOT / "tests/panel.json").read_text(encoding="utf-8"))
+        rows = self.rows("panel")
+        self.assertEqual(len({r["case"] for r in rows}), 20)
+        self.assertEqual([r["turns"] for r in source], [r["turns"] for r in rows])
+        self.assertTrue(all(set(r) == {"case", "turns"} and len(r["turns"]) == 6 for r in rows))
+        self.assertIn("outside", self.cli("panel", "--group", "teach", success=False))
+
+    def test_first_lesson_reviews_keep_missing_runs_separate(self):
+        cases = self.rows("first-lessons")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "decisions.jsonl"
+            row = dict(case=cases[0]["case"], verdict="blocked", evidence="no reply")
+            path.write_text(json.dumps(row), encoding="utf-8")
+            result = json.loads(self.cli("first-lessons", "--reviews", str(path)))
+            self.assertEqual((result["passed"], result["blocked"], result["unrun"]),
+                             (0, 1, len(cases) - 1))
+            path.write_text(json.dumps(dict(row, case="stale")), encoding="utf-8")
+            self.assertIn("stale", self.cli("first-lessons", "--reviews", str(path), success=False))
+
     def test_inventory_matches_original_decisions_exactly(self):
         original = (ROOT / "docs/decisions/FLOW.md").read_text(encoding="utf-8")
         ids = re.findall(r"`([a-z0-9-]+)`",
@@ -52,6 +115,7 @@ class CapabilityChecks(unittest.TestCase):
         for group in ("teach", "practice", "assess", "review", "finish"):
             text = self.cli("context", "--group", group)
             self.assertIn("### AGENTS.md", text)
+            self.assertEqual(text.count("### teaching/MENTOR.md\n"), 1)
             self.assertEqual(text.count("### adapters/REPLY.md\n"), 1)
             self.assertIn(f"### skills/{group}/SKILL.md", text)
             sources = {case["source"].split("#")[0] for case in catalog

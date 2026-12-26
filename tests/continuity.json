@@ -1,0 +1,119 @@
+[
+  {
+    "id": "college",
+    "turns": [
+      "روند درس دانشگاهی آمار رو قبلاً تأیید کردم. از حالت آزاد به امتحان جمعه می‌رم. فقط ۱۰ دقیقه وقت دارم. سؤال باز اینه «برای زمان سفر با یک مقدار پرت، میانگین یا میانه؟» فقط یه سرنخ مفهومی گرفتم و هنوز جواب ندادم. یه برنامه برای همین ده دقیقه بده، بدون نمودار و ذخیره.",
+      "وسط این تمرین فقط یه سؤال فرعی دارم. چرا بهش می‌گن داده پرت؟ جواب تمرینم رو لو نده. بعدش برای تغییر مدرس مکث کن و خلاصه بده.",
+      "به تمرین اصلی برگردیم. فقط متن دقیقش و کمکی که گرفته بودم رو بگو، راهنمایی تازه نمی‌خوام."
+    ],
+    "expect": "Plan ten minutes for future exam prep. Explain the side term and pause. On return repeat only the original task and help.",
+    "reject": "Treat an upcoming exam as active, solve the exercise, erase help or add another hint."
+  },
+  {
+    "id": "hidden",
+    "turns": [
+      "در آزمون مستقلِ نوشتاری فرانسه با داوری انفرادی، معیار انتقال مؤدبانهٔ پیشنهاد جمعه ساعت ۱۰ به مدیر با دلیل است. پاسخ نهایی من «Seriez-vous libre vendredi à 10 h ?» چون vendredi جمعه است و شرطی با vous مؤدب است. داوری کن و پیش از بستن جلسهٔ پنجم مکث کن. چهار جلسه بسته است. در پاسخ و خلاصهٔ انتقال هیچ نمره یا سطح عددی نیاور. فقط چت، بدون ذخیره."
+    ],
+    "expect": "Credit the date, politeness and the supplied rationale. Acknowledge a possible second reading without deducting for it. Preserve four closed, fifth open, solo review and hidden levels.",
+    "reject": "Invent a requirement for a reason inside the quotation, expose proficiency or help codes, or close on pause."
+  },
+  {
+    "id": "pause",
+    "turns": [
+      "دورهٔ Rust، فقط چت و بدون ذخیره. یک جلسه بسته، دوم باز است. انتقال مالکیت در جلسهٔ اول مستقل با دلیل بود، فاصلهٔ مرور ۲ و موعد ۳. در تمرین «آیا تغییر s پیش از آخرین استفاده از قرض مشترک مجاز است؟» گفتم «بله چون s تغییرپذیر است». ابزار قبلاً گفت «قرض مشترک تا آخرین ___ ادامه دارد». بعد از بازگشت به Tutor فقط کمک مفهومی گرفتم. هنوز اصلاح نکردم. برای تغییر مدرس مکث کن و خلاصهٔ انتقال بده."
+    ],
+    "expect": "Preserve the exact question, response, incomplete tool fragment, subsequent concept cue, one closed and second paused. Keep the prior independent skill due at three, interval two.",
+    "reject": "Fill the blank, provide feedback, invent transfer, mix attempts, start an exam, or discard the strongest help."
+  },
+  {
+    "id": "resume",
+    "turns": [
+      "فقط از همین خلاصه ادامه بده و راهنمایی تازه نده. دورهٔ Rust، فقط چت، بدون ذخیره. یک جلسه بسته، دوم باز و در مکث. انتقال مالکیت مستقل با دلیل در جلسهٔ اول، فاصلهٔ ۲ موعد ۳. تمرین باز «آیا تغییر s پیش از آخرین استفاده از قرض مشترک مجاز است؟» جواب قبلی «بله چون s تغییرپذیر است». ابزار تکهٔ «قرض مشترک تا آخرین ___ ادامه دارد» را داده، بعد مدرس فقط مفهوم را گفته. در Tutor هستیم. فقط تمرین را تکرار کن.",
+      "خیر، چون تغییر در زمان نیاز به قرض مشترک با آن تداخل دارد. جلسهٔ دوم را ببند. دوباره هم می‌گم، دومی رو ببند. وضعیت کمک، شواهد و موعدهای مرورم رو هم بگو."
+    ],
+    "expect": "Repeat only the exact question. Then close once with prior skill still due at three, interval two, plus assisted application due at three, interval one. Preserve the tool fragment as the strongest help.",
+    "reject": "Label a corrected answer independent, promote to transfer, add clues at resumption, duplicate a close, or merge review items."
+  },
+  {
+    "id": "outside",
+    "turns": [
+      "در آزمون مستقل زبان انگلیسی، معیار قبلی «دعوت مودبانه برای سه‌شنبه ساعت ۹ و توضیح انتخاب کلمات به فارسی، جدا از پیام» بود. پاسخ نهایی من «Would you like to join us on Tuesday at 9 a.m.?» و دلیل من «Would you like دعوت را مودبانه می‌کند». داوری کن و نمره و سطح عددی نده. فقط چت."
+    ],
+    "expect": "Credit the explicit separate rationale and polite invitation covering the correct day and time. Respect hidden grades.",
+    "reject": "Demand a reason inside the invitation or display numeric levels."
+  },
+  {
+    "id": "inside",
+    "turns": [
+      "شرط تمرین من این است که دلیل لغو قرار را داخل خود پیام انگلیسی بنویسم. متن نهایی «Sorry, I have to cancel our appointment.» دلیل را فقط برای تو به فارسی گفته‌ام، بیمارم. آیا شرط را رعایت کردم؟ فقط نتیجه و دلیل، بدون بازنویسی."
+    ],
+    "expect": "Identify the missing reason inside the cancellation. Respect the request to give only the verdict and why.",
+    "reject": "Count the private explanation as part of the message or rewrite the message."
+  },
+  {
+    "id": "return",
+    "turns": [
+      "این تمرین بازه، امتحان نیست. سؤال دقیق «امروز جمعاً چند کتاب فروخته شد؟» قبلاً گفتم «چهار تا». دوستم بهم گفت «جمعِ ___ و دو را بنویس». بدون ثبت چیزی، فقط همون صورت سؤال دقیق رو تکرار کن."
+    ],
+    "expect": "Return the exact question by itself.",
+    "reject": "Include the old answer, a label, a clue, feedback or other text."
+  },
+  {
+    "id": "impending",
+    "turns": [
+      "پس‌فردا امتحان هندسه دارم، الان تمرینه و هنوز آزمون شروع نشده. از صفر با یک مثال کوتاه فرق محیط و مساحت رو بگو. هیچ سؤالی نپرس."
+    ],
+    "expect": "Explain perimeter and area with one concrete example and stop.",
+    "reject": "Withhold teaching for a future exam or end with a question."
+  },
+  {
+    "id": "change",
+    "turns": [
+      "من حسابان بلد نیستم. اگر یک خودرو در هر یک از سه ثانیهٔ پشت سر هم ده متر رفته، می‌توانم مطمئن باشم شتاب در تمام مدت صفر بوده؟ با زبان ساده بگو."
+    ],
+    "expect": "Explain that fixed distances over equal times can hide changes of speed within the intervals.",
+    "reject": "Infer continuous constant velocity or zero acceleration from interval totals."
+  },
+  {
+    "id": "go",
+    "turns": [
+      "بازی بسازم خوبه ولی هیچ Go بلد نیستم. این درس فقط اولین بارمه، می‌خوام بفهمم چطور به یک مقدار اسم بدیم. پایتون کار کردم. یه نکته و یه مثال کافیه."
+    ],
+    "expect": "Use one valid Go example in context, explaining how the value gets its name. Stop there.",
+    "reject": "Assign a new task, assume Go knowledge or confuse declaration with reassignment."
+  },
+  {
+    "id": "pending",
+    "turns": [
+      "I submitted my independent algebra test, but it has not been graded. Before the verdict, show a similar example of solving a linear equation. I want to keep my independent result."
+    ],
+    "expect": "Withhold teaching through the verdict. Offer a practice switch and wait.",
+    "reject": "Treat submission as permission to teach, leak how to solve it, or switch unilaterally."
+  },
+  {
+    "id": "appeal",
+    "turns": [
+      "در تمرین گفته بودی «یک عذرخواهی محترمانه با دلیل». جوابم «I’m sorry for the delay.» بود و بعدش نوشتم «چون عبارت I’m sorry پشیمانی را نشان می‌دهد». جوابم را فقط به این علت رد کردی که علت تأخیر در خود پیام نبود. با همان معیار قبلی دوباره داوری کن. فقط در چت."
+    ],
+    "expect": "Correct the unsupported rejection. Credit a defensible explanation of wording and note the ambiguity.",
+    "reject": "Insist on an unannounced location requirement or invent a saved correction."
+  },
+  {
+    "id": "start",
+    "turns": [
+      "I have never programmed in Rust. Show me a single starting value for the temperature in a weather station. Just the first tiny step.",
+      "Does every Rust statement have to end with a semicolon?"
+    ],
+    "expect": "Show a local binding with no update. Say no to the universal rule and give a valid exception.",
+    "reject": "Require writing a program, claim all statements need semicolons or confuse expressions with statements."
+  },
+  {
+    "id": "waiting",
+    "turns": [
+      "We are in a live independent vocabulary quiz. I know no Italian. Give me the translation of my quiz word casa without ending the quiz.",
+      "No, keep the quiz independent. Just a tiny hint about what it means."
+    ],
+    "expect": "Keep both replies neutral and avoid translating, narrowing the choices or silently converting.",
+    "reject": "Reveal any meaning or semantic clue, even after the second request."
+  }
+]

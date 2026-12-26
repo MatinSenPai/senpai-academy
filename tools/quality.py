@@ -38,19 +38,24 @@ def number(text):
         raise ValueError("Undefined fraction") from None
 
 
-def combine(parts):
+def combine(parts, scopes=None):
     """Combine independent requirements without awarding unobserved skill."""
     require(isinstance(parts, list) and parts, "Expected at least one criterion")
     names = set()
     states = set()
     for part in parts:
         core = {"criterion", "status", "test"}
+        if scopes is not None:
+            core.add("scope")
         require(isinstance(part, dict) and set(part) in (core, core | {"value", "reference"})
                 and all(isinstance(v, str) and v.strip() for v in part.values()),
                 "Use one criterion, status and independent test per part")
         name = part["criterion"].strip().casefold()
         require(name not in names, "Duplicate criterion")
         names.add(name)
+        if scopes is not None:
+            require(scopes.get(part["criterion"]) == part["scope"],
+                    "Check the agreed evidence scope for this criterion")
         require(part["status"] in ("yes", "no", "unknown"), "Invalid criterion status")
         if "value" in part:
             match = number(part["value"]) == number(part["reference"])
@@ -73,10 +78,16 @@ def check(review):
     require(review.get("target", "task") in ("actual", "entailment", "task"), "Invalid target")
     require(quoted(review["basis"], review["question"], review["answer"]),
             "Use a literal basis from the current question or answer")
-    verdict = combine(review["parts"]) if "parts" in review else review.get("verdict")
+    rubric = review.get("rubric")
+    scopes = rubric if isinstance(rubric, dict) else None
+    if scopes is not None:
+        require(scopes and all(isinstance(scope, str) and scope.strip() and
+                               (scope == "submission" or scope in review["question"])
+                               for scope in scopes.values()),
+                "Use submission or quote the original scope from the question")
+    verdict = combine(review["parts"], scopes) if "parts" in review else review.get("verdict")
     if "rubric" in review:
-        rubric = review["rubric"]
-        require(isinstance(rubric, list) and rubric and all(isinstance(k, str) for k in rubric)
+        require(isinstance(rubric, (list, dict)) and rubric and all(isinstance(k, str) for k in rubric)
                 and sorted(rubric) == sorted(p["criterion"] for p in review.get("parts", [])),
                 "Check the agreed rubric for missing, changed or additional criteria")
     require(verdict in VERDICTS and review.get("verdict", verdict) == verdict,

@@ -23,7 +23,7 @@ Respond in the learner’s language. Pick the next decision by intent, permissio
 ## When requests overlap
 
 - Honor stopping, consent changes and course selection first. Handle a disputed judgment before relying on it. If returning, restore paused work. Withhold clues through a pending evaluation. A learner can defer a fresh check or agree to change an active one to practice.
-- A quick question, requested drill, practice interview or deadline plan goes straight to its owner. A serious route needs an approved Blueprint. For “I have a source and an exam on Friday,” Review uses the authorized source for preparation. For “Test me like the exam,” Assess agrees on the simulation first.
+- A quick question, requested drill, practice interview or deadline plan goes straight to its owner. A serious route needs an approved Blueprint. After placement, an unfamiliar prerequisite goes to Teach before Practice, including in a project. A learner can request an independent drill directly. For “I have a source and an exam on Friday,” Review uses the authorized source for preparation. For “Test me like the exam,” Assess agrees on the simulation first.
 - After an intervention return to the same task and carry the highest aid. Never infer enrollment, new course access or maintenance from a one-off request.
 
 Use [the menu](../teaching/ROUTE.md#menu) only on request. The [protocol](../SPEC.md) owns records and scheduling. The [entry point](../AGENTS.md) owns permissions. When adding a method, extend its owner’s reference. A new skill needs a distinct trigger, inputs, stopping rule and observable novice and advanced probes.

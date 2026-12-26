@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Başlangıç paketini indir (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ İngilizce video · 58 sn](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[Başlangıç paketini indir (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ İngilizce video · 58 sn](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 ZIP dosyasını çıkar. Başlamak için Markdown dosyaları ve kendi asistanın yeterli. Python kurman gerekmiyor.
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## Bir alıştırma dene
+
+Sıfırdan başlıyorsan “Önce kısa bir örnekle anlat, sonra bir adımı kendim deneyeyim” diyebilirsin. Doğrudan pratik yapmak için aşağıdaki mesajı kullan.
 
 ```text
 AGENTS.md dosyasını oku. Fransızca tren bileti alma pratiği yapmak istiyorum. Gişe görevlisi rolünde bana Fransızca bir soru sor. Cevabımı bekle, sonra Türkçe geri bildirim ver. Hiçbir şey kaydetme.

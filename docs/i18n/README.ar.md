@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[تنزيل حزمة البداية (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ الفيديو بالإنجليزية · ٥٨ ثانية](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[تنزيل حزمة البداية (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ الفيديو بالإنجليزية · ٥٨ ثانية](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 فك ضغط الحزمة. ملفات Markdown تكفي للبدء دون تثبيت بايثون أو إنشاء حساب في الأكاديمية. ستحتاج إلى مساعدك الخاص.
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## جرّب تمرينًا قصيرًا
+
+إذا كنت تبدأ من الصفر، قل «اشرح لي الفكرة بمثال قصير، ثم دعني أجرّب خطوة واحدة». وللتدرّب مباشرةً، استخدم الرسالة التالية.
 
 ```text
 اقرأ AGENTS.md. لديّ خمس دقائق لأتدرّب على مقارنة الكسور. افترض أن لدينا فطيرتين متساويتين في الحجم. اسألني أيهما أكبر، ثلث الفطيرة الأولى أم ربع الثانية، وانتظر تفسيري. لا تحفظ شيئًا.
