@@ -20,6 +20,19 @@ The public repository describes how to teach. A learner owns the private record 
 
 The draft proposes boundaries. Folder names below are illustrative. No new location, record field, command or migration becomes active through this document.
 
+## Decisions for the 0.5.0 tutor
+
+Keep the ten procedures. Put the few decisions that change the very next reply in the [entry point](../AGENTS.md). A host may never load another file. Keep longer procedures in the [Mentor reference](../teaching/MENTOR.md) and subject examples alongside the relevant skill. Mirror these decisions in the [chat adapter](../adapters/CHAT.md) for hosts without files.
+
+| Decision | Owner | Evidence |
+| --- | --- | --- |
+| Start a course or answer now | Mentor | An approved, visible brief gates a course. A direct question can start now. |
+| Teach or ask for an attempt | Mentor | Prerequisites demonstrated on this skill, explicit request, current assessment state |
+| Record a result | Mentor | Original criterion, submission and help before submission. Feedback after grading stays separate. |
+| Summarize progress | [Course status](../tools/STATE.md) or the same Markdown fields | Assessment phase, open session and completed count have independent meanings. A scheduling flag alone cannot reopen a graded test. |
+
+Use the [matched panel](../tests/teaching-evals.md#matched-panel) to check these decisions across hosts. A script can test tutor behavior. Only an observed learner attempt can demonstrate a skill. Keep model access optional and provider errors separate from teaching decisions.
+
 ## Who decides what
 
 ```mermaid

@@ -269,7 +269,7 @@ def summary(root, snapshot, course, lesson, result):
                 open=course.number if lesson.task else None, mode=lesson.mode,
                 hint=lesson.hint, check="due" if course.exam_due else "none",
                 considered=int(protocol.get("Considered", 0)), held=course.has_holds,
-                evaluated=bool(lesson.verdict),
+                evaluated=bool(lesson.verdict), assessment=course.assessment_status,
                 consider=course.needs_decision, status=course.status)
 
 

@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[시작 패키지 다운로드 (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ 영어 영상 보기 · 58초](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[시작 패키지 다운로드 (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ 영어 영상 보기 · 58초](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 ZIP 파일의 압축을 풀어 주세요. 평소 쓰는 AI 에이전트와 패키지 안의 Markdown 파일만 있으면 Python을 설치하지 않아도 시작할 수 있어요.
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## 짧은 연습부터 시작하기
+
+처음이라면 “짧은 예시로 먼저 설명하고 한 단계만 제가 직접 해 보게 해 주세요”라고 말해 보세요. 바로 연습하고 싶다면 아래 메시지를 보내세요.
 
 ```text
 AGENTS.md를 읽어 주세요. 파이썬에서 반복문이 어떻게 작동하는지 연습하고 싶어요. 짧은 반복문을 하나 보여 주고 제가 출력 결과를 예상할 때까지 기다려 주세요. 아무것도 저장하지 마세요.

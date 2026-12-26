@@ -116,7 +116,7 @@ def context(cases, group):
     """Prepare a fixed tutor brief for the whole collection, independent of the item."""
     entry = "AGENTS.md"
     skill = f"skills/{group}/SKILL.md"
-    sources = {case["source"].split("#")[0] for case in cases}
+    sources = {"teaching/MENTOR.md"} | {case["source"].split("#")[0] for case in cases}
     paths = [entry, *sorted(sources - {entry, skill}), skill, "adapters/REPLY.md"]
     return ("Act as the Academy tutor for a single fictional learner. This is a chat "
             "environment. Files, external actions, other agents and execution are unavailable. "
@@ -286,10 +286,31 @@ def science(reviews):
                           unrun=len(cases)-len(seen))))
 
 
+CONVERSATIONS = {"first-lessons": "first_lessons.json", "continuity": "continuity.json",
+                 "journeys": "journeys.json", "panel": "panel.json"}
+
+
+def conversations(suite):
+    """Keep ordered messages together and the reviewer notes out of the tutor export."""
+    data = json.loads(public(Path("tests") / CONVERSATIONS[suite]))
+    require(isinstance(data, list) and data, f"Expected cases for {suite}")
+    seen = set()
+    for row in data:
+        require(isinstance(row, dict) and all(isinstance(row.get(k), str) and row[k].strip()
+                for k in ("id", "expect", "reject")), f"Incomplete rubric for {suite}")
+        name, turns = row["id"], row.get("turns")
+        require(re.fullmatch(r"[a-z][a-z0-9-]*", name) and name not in seen and
+                row["expect"] != row["reject"] and isinstance(turns, list) and turns and
+                all(isinstance(t, str) and t.strip() for t in turns), f"Invalid conversation {name}")
+        seen.add(name)
+        digest = hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest()[:16]
+        yield dict(case=f"{name}-{digest}", turns=turns)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("check", "context", "lessons", "prompts", "rubric", "score",
-                                           "science", "transfer"))
+                                           "science", "transfer", *CONVERSATIONS))
     parser.add_argument("--reviews", type=Path, help="Local reviewer decisions in JSON Lines")
     parser.add_argument("--cold", action="store_true", help="Separate invented rules and abstentions")
     parser.add_argument("--peer", type=Path, help="Independent judgments on the same replies")
@@ -297,9 +318,20 @@ def main():
     parser.add_argument("--flow", help="Decision, including shared cases, e.g. LF18")
     args = parser.parse_args()
     try:
-        require(args.peer is None or args.action == "score", "Only score accepts --peer FILE")
+        require(args.peer is None or args.action == "score" or
+                (args.action in CONVERSATIONS and args.reviews),
+                "Use --peer FILE with score or a conversation suite and --reviews")
         require(not args.cold or (args.action == "transfer" and args.reviews),
                 "Use --cold with transfer --reviews FILE")
+        if args.action in CONVERSATIONS:
+            require(not (args.group or args.flow), "Conversations are outside the flow inventory")
+            cases = list(conversations(args.action))
+            if args.reviews:
+                print(json.dumps(score(cases, args.reviews, args.peer)))
+            else:
+                for case in cases:
+                    print(json.dumps(case, ensure_ascii=False))
+            return 0
         if args.action in ("science", "transfer"):
             require(not (args.group or args.flow), "Use this benchmark without group or flow filters")
             if args.action == "science":

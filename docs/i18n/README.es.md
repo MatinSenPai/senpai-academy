@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Descargar el paquete inicial (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ Vídeo en inglés · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[Descargar el paquete inicial (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ Vídeo en inglés · 58 s](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 Descomprime el ZIP. Para empezar solo necesitas tu agente y los archivos Markdown. Python es opcional.
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## Prueba un ejercicio
+
+Si empiezas de cero, pide «Enséñame un ejemplo breve y luego déjame intentar un paso». Si prefieres practicar directamente, usa este mensaje.
 
 ```text
 Lee AGENTS.md. Quiero practicar inglés. Haz de recepcionista de un hotel que no encuentra mi reserva. Empieza en inglés, espera mi respuesta y dame comentarios en español. No guardes nada.

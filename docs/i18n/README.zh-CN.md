@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[下载入门包 (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ 英文视频 · 58 秒](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[下载入门包 (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ 英文视频 · 58 秒](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 解压 ZIP 文件。只要有自己的 AI 助手和包里的 Markdown 文件，就能开始学习，无需安装 Python。
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## 先试一道题
+
+如果是零基础，可以说“先用一个小例子讲解，再让我自己试一步”。想直接练习，可以发送下面这段话。
 
 ```text
 请先读 AGENTS.md。我想练习读懂折线图。给我一家书店连续五天的销量，让我找出销量增长最多的是哪一天。等我解释完再点评。不要保存任何内容。

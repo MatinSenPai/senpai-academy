@@ -6,7 +6,7 @@ Use this inside the existing teaching, practice, assessment and review flow. The
 
 Choose one decision the learner should be able to make without prompting. Agree on the observable criterion, any essential tools and the intended delay. Keep a private comparison task in reserve, outside the lesson and learner-facing notes. Do not expose its key or the trick it depends on. If placement was skipped, use the earliest suitable independent work as a baseline or say no baseline exists.
 
-1. Try a short fresh problem before instruction. Capture what the learner actually decided and one reason. Distinguish an unavailable rule from a misconception. Do not count a missing response as an error.
+1. When a baseline is appropriate, try a short accessible problem before instruction. Skip the probe for a declared beginner with no entry point or a declined check. Mark the baseline unavailable and [teach first](../skills/teach/methods.md#first-lesson). Capture what the learner actually decided and one reason. Distinguish an unavailable rule from a misconception. Do not count a missing response as an error.
 2. If the learner already succeeds, check the edge of their knowledge or skip familiar material. Easy wins can hide a ceiling. Preserve the original criterion when comparing results. Label a harder extension separately.
 3. Keep practice, a fresh check and a later check separate. Use equivalent difficulty where measuring change. Vary direction or constraint for transfer. Changing names or numbers alone tests near application.
 

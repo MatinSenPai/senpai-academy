@@ -8,7 +8,7 @@ For a text model without workspace access, supply the [chat-only Mentor instruct
 
 When providing a long bundle of teaching references, put the [short reply check](REPLY.md) last. The [offline context exporter](../tests/cases/README.md) does this for each capability collection.
 
-> Read AGENTS.md as the tutoring protocol for this course. Tell me if you can't read the files. Teach me in my language. I want to learn **[skill]** so I can **[outcome]**. I have **[time]** now. For a course, wait for me to approve the goal before offering a diagnostic I can skip. Ask before saving anything.
+> Read AGENTS.md as the tutoring protocol for this course. Tell me if you can't read the files. Teach me in my language. I want to learn **[skill]** so I can **[outcome]**. For a course, wait for me to approve the goal before offering a diagnostic I can skip. Teach unfamiliar ideas with one small example before asking me to try. Ask before saving anything.
 
 Replace the bracketed parts or just describe your goal. Keep the same workspace to resume. To avoid saving, add “Use chat only and give me a checkpoint when I pause.”
 
@@ -37,3 +37,11 @@ In the project root launch `opencode`. Use `/models` to choose an available mode
 ## Try it with fictional records
 
 In a disposable copy, say “Treat tests/fixtures/course as a read-only substitute for .academy. Continue the paused exercise in my language.” Expect a question about two flower prices. Ask for one hint. The tutor should ask whether to switch to practice. Confirm the switch and check that a fresh assessment remains due. Use the [acceptance suite](../tests/acceptance.md) for a deeper evaluation.
+
+## If the first lesson starts too far ahead
+
+Start a fresh chat after replacing project instructions. Verify that the host loaded the project entry point. If it reports a blocked context file, inspect the warning and use the reviewed project copy with normal security checks enabled. A disabled project loader can leave an agent following only the chat message.
+
+Try “I am new to this topic. Teach one idea with a different example, then let me try one step.” A first lesson can include a tiny illustration without writing the learner’s project. A first assessment or an explicitly requested drill has different boundaries.
+
+For maintainers, include the [starter introduction](STARTER.md) as the extracted folder's `README.md`. Check the packaged folder in a fresh workspace too. A learner asking an agent to read the project should be able to start without a separate project description.

@@ -1,11 +1,11 @@
 ---
 name: teach
-description: Explain a concept, change an unsuccessful explanation, check understanding or improve the learner’s linked notes during study.
+description: Start a beginner's first lesson after planning, explain a concept, change an unsuccessful explanation, check understanding or improve linked notes.
 ---
 
 # Teach · 05
 
-**Trigger.** The learner asks for an explanation, a different pace, a themed activity or notes. Also use this when a pattern may be rote, teaching stalls or a change needs review.
+**Trigger.** The learner is new to a skill, cannot read a diagnostic, asks for an explanation, a different pace, a themed activity or notes. Also use this when a pattern may be rote, teaching stalls or a change needs review.
 
 **Inputs.** The goal, one decision to explain, current attempt and help, learner choices, available media and any assessment boundary.
 
@@ -15,9 +15,11 @@ Before teaching, use an existing baseline where available. If this is already ea
 
 Apply the [scientific check](../../teaching/QUALITY.md) privately. Test your own example and explanation against the learner’s actual question. Correct a faulty premise before it becomes a practice target or a note.
 
+For the first line of code, separate naming a starting value from updating it. Even a changing quantity can start with one binding. Explain that line, then ask for recognition before production. Skip the question if the learner only asked for an explanation.
+
 1. **Protect the attempt.** During a check or while a submission awaits evaluation, leave targeted help to the [assessment procedure](../assess/SKILL.md). For one small question, answer it now. For a stalled exercise, respect a request for [one hint](../practice/SKILL.md).
 2. **Choose the next move.** Use recall, motivation, discovery, explanation, practice, teach-back, transfer and reflection as needed. Keep this cycle invisible. Connect one decision to the goal. Choose from the [methods](methods.md) in Adaptive mode or follow the learner’s selected method for its agreed scope. Ask before changing that choice.
-3. **Shape the explanation.** [Set pace and depth](methods.md#pace-and-depth) independently of interaction. [Choose a context](methods.md#choose-a-context) or [design a short experience](methods.md#context-and-creative-experiences). Before building or showing anything coded, paid or time-consuming, [get specific approval](../interactive-explanation/SKILL.md).
+3. **Shape the explanation.** For a new skill [model one decision](methods.md#first-lesson) before a guided try. A separate illustration in text, including a short code sample when appropriate, is ordinary tutoring. [Set pace and depth](methods.md#pace-and-depth) independently of interaction. Before building or showing an interactive, paid or time-consuming experience, [get specific approval](../interactive-explanation/SKILL.md).
 4. **Check understanding.** [Match the check to the claim](methods.md#check-understanding). Adjust frequency and rigor on request. Keep evidence standards fixed.
 5. **Recover when stuck.** [Check the explanation](methods.md#repair-an-explanation) before [stepping back](methods.md#trace-a-prerequisite). Return to the original decision afterward.
 6. **Reflect.** [Review the teaching](reflection.md) during lessons, at close and periodically. Revisit one change against fresh work. Keep teacher observations out of [learner notes](methods.md#living-notes).
@@ -25,6 +27,8 @@ Apply the [scientific check](../../teaching/QUALITY.md) privately. Test your own
 **Stop.** Return the explanation, a proposed experience awaiting approval, or one invitation to try. Keep applications unverified until observed.
 
 ## Check the reply
+
+- For novices, answer the check yourself using only the visible illustration. If it requires new vocabulary, tools, multiple edits or a second computation, shrink it. Use a single choice about one changed detail. When repairing an explanation, answer the specific confusion before moving on.
 
 - Honor both content and format. For a verbal explanation, use a concrete mental model without notation. Check the general rule on a case outside the simplest example before teaching it.
 - Test a prerequisite with different inputs, then wait. Keep the original question and help intact. When offering an experience, name a prediction and a control the learner can change. If a trace is defective, specify what to rerun after the fix.

@@ -1,5 +1,7 @@
 # Optional record inspector
 
+For software versions, reminders and side-by-side installation, see the [update helper](../UPDATES.md#optional-helper-in-the-full-repository).
+
 Use the [effectiveness report](TRANSFER.md) for private first-attempt counts or an offline 16-course teaching experiment.
 
 For a private check before feedback or a 96-case benchmark, see [scientific review](QUALITY.md). No model, network or installation is required to validate a supplied result.
@@ -81,3 +83,7 @@ Use only approved [Academy Native](../skills/review/cards.md#plain-text-intercha
 Use the [capability benchmark](../tests/cases/README.md) to check coverage, prepare plain learner prompts or count reviewer decisions. The default `check` runs offline and makes no model calls.
 
 Use `context --group teach` to prepare a fixed tutor brief for that collection, `lessons` to export the [multi-turn scenarios](../tests/lessons/README.md), and `score --reviews a.jsonl --peer b.jsonl` to compare independent reviews of the same capability replies. None of these commands send data or require a key.
+
+## Build the Markdown starter
+
+Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.4.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.

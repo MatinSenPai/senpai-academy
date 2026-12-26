@@ -2,7 +2,7 @@
 
 # Nine ways to start a course
 
-Choose the nearest example and adapt it to the learner's language, goal, time, materials and prior evidence. Give just the **first prompt** with a criterion, then wait. Ask for the reason on a later turn if needed. The milestones are provisional. A single exercise can stand alone.
+Choose the nearest example and adapt it to the learner's language, goal, time, materials and prior evidence. These prompts assume a starting point. For an unseen concept, [model one decision](../skills/teach/methods.md#first-lesson) and guide a small change first. When ready, give just the **first prompt** with a criterion, then wait. Ask for the reason on a later turn if needed. The milestones are provisional. A single exercise can stand alone.
 
 [Agent entry point](../AGENTS.md) · [Teaching playbook](PLAYBOOK.md) · [Course route](ROUTE.md) · [Teaching roles](ROLES.md)
 

@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import subprocess
 import unittest
+import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIVATE_DIRS = {".academy", ".learner", ".obsidian", ".trash", ".claude", ".codex",
@@ -94,6 +95,15 @@ class Package(unittest.TestCase):
                 for level in ("Novice", "Advanced"):
                     self.assertRegex(card, rf"(?m)^- \*\*{level}\.\*\* \S")
 
+    def test_auto_loaded_instructions_have_no_invisible_format_controls(self):
+        # A Persian non-joiner caused Hermes to discard the entire project context.
+        # Limit the check to auto-loaded instructions. Normal Persian prose can use it.
+        for name in ("AGENTS.md", "CLAUDE.md", "GEMINI.md"):
+            text = self.public_file(name).read_text(encoding="utf-8")
+            controls = [(n, f"U+{ord(ch):04X}") for n, line in enumerate(text.splitlines(), 1)
+                        for ch in line if unicodedata.category(ch) == "Cf"]
+            self.assertEqual(controls, [], name)
+
     def test_academy_routes(self):
         index = self.public_file("skills/README.md").read_text(encoding="utf-8")
         for slug in ("plan", "teach", "practice", "assess", "review", "finish",
@@ -103,6 +113,7 @@ class Package(unittest.TestCase):
         self.assertCountEqual(stages, [f"{i:02}" for i in range(11)])
 
     def test_demo_links_match_across_languages(self):
+        version = self.public_file("VERSION").read_text(encoding="ascii").strip()
         def destinations(name):
             body = self.public_file(name).read_text(encoding="utf-8")
             for anchor in ("start", "uses", "lesson", "watch", "course", "notebook", "faq"):
@@ -119,7 +130,7 @@ class Package(unittest.TestCase):
             self.assertNotRegex(still, r"@keyframes|<animate|animation\s*:")
             page = "fa.html" if language else ""
             site = f"https://matinsenpai.github.io/senpai-academy/{page}"
-            self.assertIn(f'id="watch" href="{site}?v=0.4.0#film"', body)
+            self.assertIn(f'id="watch" href="{site}?v={version}#film"', body)
             self.assertNotIn("assets/preview.gif", body)
             self.assertNotIn("Paper-Wave-v", body)
             film = ("https://github.com/MatinSenPai/senpai-academy/releases/"
@@ -132,15 +143,16 @@ class Package(unittest.TestCase):
         self.assertEqual(destinations("README.md"), destinations("README.fa.md"))
 
     def test_lightweight_start_in_every_language(self):
+        version = self.public_file("VERSION").read_text(encoding="ascii").strip()
         guides = [Path("README.fa.md"), Path("README.md"), *tracked("docs/i18n/README.*.md")]
         self.assertGreaterEqual(len(guides), 12)
         repo = "https://github.com/MatinSenPai/senpai-academy"
         for guide in guides:
             body = self.public_file(guide).read_text(encoding="utf-8")
             with self.subTest(guide=guide):
-                self.assertIn(f"{repo}/releases/download/v0.4.0/academy-starter.zip", body)
+                self.assertIn(f"{repo}/releases/download/v{version}/academy-starter.zip", body)
                 self.assertIn(f"git clone --depth 1 --single-branch {repo}.git", body)
-                self.assertIn("?v=0.4.0#film", body)
+                self.assertIn(f"?v={version}#film", body)
                 self.assertIn("AGENTS.md", body)
                 self.assertIn("CHAT.md", body)
                 self.assertIn("issues/new/choose", body)

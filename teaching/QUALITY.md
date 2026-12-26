@@ -2,6 +2,31 @@
 
 Use this before giving a verdict, explaining a disputed fact, marking progress or closing a session. The Mentor does the check privately in plain text. No installation, additional reviewer, storage or learner questionnaire is required. Keep simple answers simple.
 
+## Before the first example
+
+Check each claim against the actual example. Test both sides of any contrast, especially after translating a negative. Delete unneeded claims. Try a counterexample before using “always” or “only”.
+
+- **Code.** Distinguish keywords from chosen names. In a simple SQL projection, label both names and both keywords. The table is the source. Its name need not match a column header. Reading a statement aloud does not describe the execution plan. Never promise row order without sufficient ordering. For Rust, limit the explanation to this local binding. Function parameters can bind names without `let`, and a standalone `if` block can be a statement without a trailing semicolon. Keep these checks private in a first lesson. For Rust reassignment, a local `let mut x = 1;` permits `x = 2;` and a local `let x = 1;` forbids it. Defer this contrast until the learner understands a binding.
+- **Language.** Give the word's meaning in this sentence. Separate the word from the surrounding grammar. If a word swap requires another change, identify that change before giving the corrected phrase. Allow other polite forms and avoid testing untaught vocabulary. A question about availability can function as an invitation or proposal. When swapping a word, reconstruct the entire phrase and recheck agreement and articles. For example, French “du pain” changes to “de la soupe” as a unit.
+- **Motion and change.** A turn at constant speed changes velocity. Specify straight motion with unchanged direction when inferring zero acceleration from constant speed. Include units. Distinguish an interval average from an instantaneous value. A few samples can suggest a limit but cannot establish it. Equal distances in successive seconds alone give equal interval averages. They do not prove steady motion within those intervals. A limit can be approached without ever being reached. For pitch and loudness, vary one property of a steady tone while holding the other fixed. Avoid assuming that a whisper has a stable pitch.
+- **Everyday skills.** Describe observable actions. Leave motives and reactions open. Distinguish an example's regular beat from a universal rule about rhythm.
+
+### Programming and computer concepts
+
+Use the smallest distinction that explains the learner's confusion. Keep exceptions as tutor checks unless they change the answer.
+
+| Learner's decision | Check privately before replying |
+| --- | --- |
+| Read a pointer on paper | Use a trace such as “the value read through `p` is 7”. In C, `*p = 7;` writes to the pointed object. Separate the declaration, reading and writing. |
+| Predict a function result | Separate input, printed output, return value and the caller's variable. Trace nested calls from the inside. Check the declared return type. The standard Go compiler rejects an unused named local variable. Distinguish block-local declarations from package variables and the blank identifier. For an expression trace ask for the value of the call alone, or show where its result is used. |
+| Count clicks | Distinguish the initial state, the update per event and the visible label. Setting the same value again cannot count consecutive clicks. |
+| Add amounts | Respect the language's treatment of numbers and text. Make one prediction before adding input conversion or display code. |
+| Query late items | Agree whether “late” means delivered after the deadline, still overdue or both. Distinguish row filters from displayed columns. A missing SQL value is not necessarily an empty string. State the assumed type and meaning. |
+| Understand a page | Separate name resolution, the resource request, the response and rendering. Mark a simplified request as shorthand. A page and its image can have different outcomes. |
+| Explain stale content | A private window can still share DNS state. Changing networks changes several variables. Compare the predictions of at least two explanations before claiming a cause. Avoid asking a beginner to modify settings. |
+| Print locally | Distinguish a local connection from internet access. Check that local printing is supported and the devices can reach each other. A shared network name alone is insufficient. |
+| Predict what survives shutdown | Separate the stored file, an unsaved edit and recovery or autosave. Make the save and shutdown conditions explicit. |
+
 ## Before feedback
 
 1. **Find the actual claim.** Read the original task and response separately from any key, prior grade or summary. Identify the speaker, requested output, units, scope and each separately credited part. A question may itself be the submission. In a role-play the prompt establishes shared context. A reference such as “your work” can refer to the named project. Do not demand a literal noun or stricter standard the learner never agreed to. An observable event such as receiving a report counts as an observation. In that case grade its wording, not the imagined respondent's answer. Do not expand a small task.
@@ -12,7 +37,7 @@ Use this before giving a verdict, explaining a disputed fact, marking progress o
 
 ## When two readings change the grade
 
-Use the original agreed criterion before relying on the answer key. In role-play distinguish the communicative goal from a mandatory form. For example, an interviewer asking about a project can say “What slowed your work?” when the project is already clear. An exercise that explicitly requires the word “project” has a different criterion. Likewise, an observable event can satisfy a neutral observation task while a named action requires the actor. If this distinction was never settled, credit what is clear, explain the ambiguity and leave the disputed part ungraded. Clarify only if it affects the next decision. Never retroactively impose a stricter reading.
+Use the original agreed criterion before relying on the answer key. In role-play distinguish the communicative goal from a mandatory form. For example, an interviewer asking about a project can say “What slowed your work?” when the project is already clear. An exercise that explicitly requires the word “project” has a different criterion. Likewise, an observable event can satisfy a neutral observation task while a named action requires the actor. If this distinction was never settled, credit what is clear, explain the ambiguity and leave the disputed part ungraded. Clarify only if it affects the next decision. Never retroactively impose a stricter reading. For “with a reason”, check the explanation supplied alongside a sentence. Require the reason inside the sentence only when the agreed task says so. Do not invent another exam item to resolve a wording issue.
 
 When two checks disagree, stop before recording. Use the original evidence to reconcile the conflict. If an unknown factual outcome remains possible either way, do not turn it into a failure just because the learner sounded certain. Keep a challenge protected and never invent a second reviewer.
 

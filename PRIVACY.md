@@ -17,3 +17,7 @@ To move a course, privately copy its course folder after pausing. Bring the enti
 The examples in this project are fictional. For a public contribution, recreate the behavior with a small invented case. Avoid including even anonymized details that could identify a learner.
 
 **Obsidian.** Home exposes course titles, lesson counts and due counts to anyone with access to that vault. Vault-wide indexing also reads those course records. Keep different learners in separate vaults. External folders, backups and sync providers have their own controls. Never study in the tracked example folder.
+
+## Software updates
+
+An optional [weekly reminder](UPDATES.md) uses one date outside the project. Enabling it does not authorize network requests. Checking a release contacts GitHub only on request. The optional update helper never reads a course or sends a learner identifier. Downloading a starter requires separate permission and goes to a new folder. Declining a check, reminder or update leaves study available.

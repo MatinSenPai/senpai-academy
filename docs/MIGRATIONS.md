@@ -24,6 +24,10 @@ The optional [Python helpers](../tools/README.md) use Python 3.9+ and the standa
 
 Existing learners keep the location they chose. A change to the default applies to new choices only. The exact suggested path per platform and how the Mentor remembers a location remain open for review.
 
+## Software updates
+
+Use the [update guide](../UPDATES.md) for a manual version check, optional local reminders and a separately approved installation. Release 0.5.0 continues to use protocol 0.4. No automatic course migration is needed.
+
 ## Proposed change procedure
 
 **Keep software updates, location changes and format upgrades independent.** For an Academy update, explain the target release, compatibility, relevant changes and recovery path before the learner opts in. Preserve local modifications and every learner directory, including ignored ones. Changing teaching instructions must never trigger a bulk record rewrite. Publish format requirements and reader compatibility with each [release](ROADMAP.md).

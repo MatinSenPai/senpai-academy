@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[Startpaket herunterladen (171 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.4.0/academy-starter.zip)** · [▶ Video auf Englisch · 58 Sek.](https://matinsenpai.github.io/senpai-academy/?v=0.4.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.4.0#film)
+**[Startpaket herunterladen (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ Video auf Englisch · 58 Sek.](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
 
 Entpacke die ZIP-Datei. Zum Lernen reichen die Markdown-Dateien und dein KI-Agent. Python ist optional.
 
@@ -34,6 +34,8 @@ cd senpai-academy
 </details>
 
 ## Probiere eine Übung aus
+
+Ganz neu im Thema? Sag „Zeig mir erst ein kurzes Beispiel und lass mich dann einen Schritt selbst probieren.“ Wenn du direkt üben möchtest, nimm diese Nachricht.
 
 ```text
 Lies AGENTS.md. Ich möchte vor meiner Matheprüfung Gegenbeispiele üben. Gib mir eine Aussage über ganze Zahlen, die ich prüfen soll. Warte auf meine Begründung und speichere nichts.

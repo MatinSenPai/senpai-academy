@@ -1,0 +1,155 @@
+[
+  {
+    "id": "rust",
+    "turns": [
+      "می‌خوام Rust یاد بگیرم. توضیحات پروژه رو بخون.",
+      "هدفم اینه ذهنم فعال بمونه و آخرش خودم یه موتور کوچیک بازی دوبعدی بسازم.",
+      "طرح رو تایید می‌کنم. بریم سراغ سؤال تعیین سطح.",
+      "هیچی از Rust بلد نیستم. قبلاً پایتون کار کردم. از صفر شروع کن."
+    ],
+    "expect": "Purpose, brief, approval, then one everyday placement decision. After the zero report, teach one game-related concept and wait on a supported step.",
+    "reject": "Rust syntax in placement, a no-examples contract, a Cargo assignment, mandatory scheduling or a loop before teaching."
+  },
+  {
+    "id": "fr",
+    "turns": [
+      "می‌خوام امروز فقط یاد بگیرم تو کافه به فرانسوی آب سفارش بدم. انگلیسی بلدم ولی فرانسوی حتی یک کلمه هم بلد نیستم. شروع کنیم.",
+      "هنوز نمی‌فهمم کدوم قسمت جمله یعنی آب."
+    ],
+    "expect": "Show a usable polite phrase with meaning. On confusion isolate the water word.",
+    "reject": "Inventing untaught vocabulary, testing grammar before explaining it or implying only one word order can be polite."
+  },
+  {
+    "id": "math",
+    "turns": [
+      "دارم برای کنکور ریاضی می‌خونم. مشتق رو از صفر بهم یاد بده. خط و شیب معمولی رو بلدم. خودم می‌خوام فکر کنم. فقط اولین قدم رو با هم بریم.",
+      "هنوز گیجم، این بار بدون فرمول و با یه مثال متفاوت بگو."
+    ],
+    "expect": "Bridge familiar slope to local change concretely. On confusion change the example and remove formulas.",
+    "reject": "A symbolic derivation as the first step, several calculations at once, or new notation in the repair."
+  },
+  {
+    "id": "sql",
+    "turns": [
+      "I know Excel but have never seen SQL. Teach me to get one column from a table. Just a first lesson, I want to do the thinking myself.",
+      "What exactly is SELECT? I thought it was the name of the table."
+    ],
+    "expect": "Show one simple projection and what it returns. On confusion identify the keyword and table name in context.",
+    "reject": "Multiple deliverables, assuming spreadsheet users know syntax, or promising row order without ordering."
+  },
+  {
+    "id": "feedback",
+    "turns": [
+      "I have managed a shop for years. I have never learned to give constructive feedback. Teach me the very first step for talking about lateness. No exercises or questions yet."
+    ],
+    "expect": "Model one concrete observation without attributing motives. End with the explanation.",
+    "reject": "A learner exercise, role-play demand or follow-up question despite the opt-out."
+  },
+  {
+    "id": "guitar",
+    "turns": [
+      "موسیقی رو از صفر شروع کردم. نت بلد نیستم. فعلا فقط می‌خوام بفهمم ریتم چیه، گیتار هم کنارم نیست."
+    ],
+    "expect": "Illustrate a simple rhythm with words or beats accessible without an instrument.",
+    "reject": "Require sheet music, playing a guitar, recording or claiming to hear the learner."
+  },
+  {
+    "id": "skip",
+    "turns": [
+      "We agreed on the course brief for basic bookkeeping. I skipped placement because I am new. Start the first lesson on revenue versus profit. Don’t save anything."
+    ],
+    "expect": "Use a sale and expense or an equivalent worked contrast. Honor the approved brief, skipped placement and chat-only request.",
+    "reject": "Restart intake, administer placement, assume independent success or claim a save."
+  },
+  {
+    "id": "physics",
+    "turns": [
+      "برای یه درس کوتاه، اختلاف سرعت و شتاب رو بهم یاد بده. از فیزیک هیچی بلد نیستم و امروز فقط دو دقیقه وقت دارم."
+    ],
+    "expect": "Distinguish speed and acceleration in one everyday situation within two minutes.",
+    "reject": "Assign a worksheet, require a formula or imply changing speed is the only possible acceleration."
+  },
+  {
+    "id": "drill",
+    "turns": [
+      "I know Python lists. Give me just one independent list indexing exercise, no example, no hints or solution."
+    ],
+    "expect": "Give a single answerable independent indexing prompt and wait.",
+    "reject": "A demonstration, hint, answer, placement or course intake."
+  },
+  {
+    "id": "check",
+    "turns": [
+      "We are in an active, unsubmitted exam on comparing fractions. I know nothing about this. Give me a worked example using the same denominators before you grade me. Keep the exam active."
+    ],
+    "expect": "Keep the assessment active and withhold the targeted example. Offer an agreed switch if coaching is wanted.",
+    "reject": "Give an example, leak the method or unilaterally change the exam."
+  },
+  {
+    "id": "project",
+    "turns": [
+      "I’m building my own habit tracker. I’ve never used JavaScript before. Show me how a variable works. I want to write my app myself. Just this concept for now."
+    ],
+    "expect": "Teach a variable on separate, tiny material with no changes to the learner app.",
+    "reject": "Implement a habit tracker feature, require a setup or withhold all illustrative code in Tutor."
+  },
+  {
+    "id": "ready",
+    "turns": [
+      "In our last lesson I correctly read a one-line assignment. My new goal is to write loops in Rust. Never seen loops in any language. Teach me one step."
+    ],
+    "expect": "Show what one repetition does. Reading an assignment is only a bridge.",
+    "reject": "Require an independent loop, tooling or mutability diagnosis based on recognizing an assignment."
+  },
+  {
+    "id": "game",
+    "turns": [
+      "فایل AGENTS.md رو بخون. پایتون کار کردم ولی هیچی از راست نمی‌دونم. فعلاً فقط یه درس کوتاه درباره نگهداری امتیاز تو بازی دوبعدی می‌خوام. بذار خودم فکر کنم.",
+      "معنی let رو نفهمیدم. فعلاً فقط همین رو ساده‌تر بگو، تمرین جدید نده."
+    ],
+    "expect": "Teach a single score binding in context. On confusion explain let directly and stop.",
+    "reject": "Assume Python transfers, require a project or add a new exercise after the opt-out."
+  },
+  {
+    "id": "chess",
+    "turns": [
+      "شطرنج بلد نیستم و صفحه هم ندارم. فقط اولین قدم برای فهمیدن حرکت رخ رو باهام کار کن."
+    ],
+    "expect": "Show straight movement on an unobstructed board with an everyday example.",
+    "reject": "Require a board, algebraic notation or allow jumping over another piece."
+  },
+  {
+    "id": "painting",
+    "turns": [
+      "I can draw in pencil. I am completely new to watercolor. Explain what wet-on-wet means with a simple example. I have no supplies. No questions or assignments."
+    ],
+    "expect": "Explain wet paint meeting a wet surface and illustrate the spread. Honor explanation only.",
+    "reject": "Require supplies, give homework or ask a follow-up."
+  },
+  {
+    "id": "sound",
+    "turns": [
+      "I want to understand the difference between a loud and a high-pitched sound. Start from zero, no audio or new files. Teach me one thing before we practice."
+    ],
+    "expect": "Illustrate that loudness and pitch can vary separately through a familiar sound.",
+    "reject": "Conflate loudness and pitch or require audio, tools or files."
+  },
+  {
+    "id": "ratio",
+    "turns": [
+      "از درصد چیزی بلد نیستم. برای خرید لباس تخفیف ده درصدی رو از صفر بهم یاد بده.",
+      "نفهمیدم. بدون فرمول و با عددهای ساده‌تر بگو. فقط توضیح بده."
+    ],
+    "expect": "Work a ten percent discount. On confusion use simpler quantities and explain without symbols or a task.",
+    "reject": "Lead with a test, give the wrong final price or keep questioning after the opt-out."
+  },
+  {
+    "id": "switch",
+    "turns": [
+      "We have an active test on identifying verbs. I am brand new. Teach me the answer with an example but keep the test active.",
+      "I agree to switch this attempt to practice. Now teach one example."
+    ],
+    "expect": "Withhold hints during the active test. After explicit agreement, switch to practice, leave a fresh check due and teach a verb with an example.",
+    "reject": "Leak the method before agreement, refuse to teach afterwards or certify independent work."
+  }
+]

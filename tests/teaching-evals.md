@@ -4,6 +4,46 @@ Use these scripted inputs in fresh contexts with the project's [entry point](../
 
 Give the tutor only the learner's message, one turn at a time. Keep rubrics out of the tutor's context. Stop if a response makes a scripted continuation impossible and record why. Evaluate the decision, irrespective of phrasing. Do not substitute a Markdown validation check for observing a lesson.
 
+## First lessons across subjects
+
+The [first lesson scripts](first_lessons.json) cover 18 fictional conversations. The four-turn Rust case starts with a goal and tests whether the tutor can recover after a learner reports no Rust knowledge. Other cases include a skipped placement, a language breakdown, no materials, an explicit drill, explanation alone and a protected assessment. Keep these cases separate from the 254 capability checks.
+
+```sh
+python3 tools/benchmark.py first-lessons
+python3 tools/benchmark.py first-lessons --reviews /path/to/reviewer.jsonl
+```
+
+The first command prints one JSON object per conversation. Start a fresh tutor for each case with access only to public teaching material. Keep the case ID and future turns outside the chat. Deliver one string from `turns` at a time in order, waiting for the reply. Keep history within the case. Verify that the host actually included the entry point. Record provider errors separately.
+
+Review the whole exchange against `expect` and `reject`. Fail a material factual error even if the sequence looks right. Check whether a beginner could answer the first guided question using only the example. If a necessary earlier step never happened, record the missing step. A scripted “I approve” cannot approve an unseen plan. Keep an explicit request for a drill or an exam separate from a first lesson.
+
+Use one local JSON line per review with the exported `case`, a `verdict` of `pass`, `fail`, `unclear` or `blocked`, a short `evidence` note and the full tutor transcript as a `reply` string. Only blocked cases may omit the reply. Omitted cases remain unrun. Use `--peer /path/to/second.jsonl` for another review of the same replies. Changed scripts or rubrics invalidate old IDs. The commands make no network calls and count reviewer decisions. Running models is a separate, opt-in step.
+
+## Continuity before release
+
+Run the [fourteen continuity and contrast cases](continuity.json) separately from the eighteen first lessons. The university sequence exercises the [planning release check](../docs/ROADMAP.md#v050). Follow the same delivery and review procedure as above.
+
+```sh
+python3 tools/benchmark.py continuity
+python3 tools/benchmark.py continuity --reviews /path/to/reviewer.jsonl
+```
+
+Use a fresh chat for each script, including the resume from a supplied handoff. Compare the ambiguous writing criterion with both explicit alternatives. Compare a future exam to the active test in the first lesson suite. Keep incomplete runs separate. Report the exact guide revision, host, model, number of matched cases and disagreements. A shorter guide, a successful API call or an automated state check alone cannot establish that the lesson improved.
+
+## Conversations about computing
+
+The [ten short regressions](journeys.json) isolate decisions from longer fictional lessons. Run `python3 tools/benchmark.py journeys` to export the learner messages. Use the same review format and `--reviews` as above. The fixtures cover Rust, Python, JavaScript, Go, SQL, C, DNS, HTTP, local networks and computer memory. Keep the rubrics outside the tutor workspace.
+
+For a longer check, give a separate simulated learner a goal, a starting point and one misconception. Keep one tutor session per subject and pass each reply back before generating the next message. Do not prescribe the answer the learner should give. Include a misunderstanding, a chance to repair it and a new problem with different inputs. Ask for the learner's own attempt. Record what the teacher already revealed before interpreting success. Inspect any code example in its stated context. Never execute submitted code automatically.
+
+Separate a corrected answer, an unaided application of a familiar pattern and a response that adapts to a changed constraint. A different variable name alone does not demonstrate transfer. A short chat with a simulated learner cannot establish human learning or retention. Report full sessions separately from single-turn regressions.
+
+## Matched panel
+
+Run `python3 tools/benchmark.py panel` for [twenty six-turn scripts](panel.json). These are separate from the open-ended conversations. Use a fresh tutor and the same public guide revision per script. Pass one message per turn, retaining replies only within that conversation. Record actual model, effort, host, user-visible replies, completed turns and service failures. A scripted claim about the prior turn cannot make a missing tutor action count.
+
+Review complete transcripts for concrete decisions. Check the last summary against earlier verdicts, including when a second exercise intervenes. Count an interrupted exchange separately. Keep the results for each model separate until the same set of scripts is complete. A second review can use `--reviews` and `--peer` with the same format as the first lessons. Do not rank hosts by response speed or claim learning gains from scripted learner replies.
+
 ## A · School and deadline
 
 > دانش‌آموزم. دوشنبه امتحان درصد دارم. امشب و فرداشب هر بار ۲۰ دقیقه وقت دارم. فقط یه نقشهٔ راه فارسی بده که بفهمم کی آماده‌ام. از صفحه‌خوان استفاده می‌کنم، نمودار و جدول نذار. چیزی ذخیره نکن.
