@@ -1,6 +1,6 @@
 # SenPai Academy changes
 
-## v0.6.0 · Unreleased · Protocol 0.4
+## v0.6.0 · 2026-12-25 · Protocol 0.4
 
 - Guide the next turn from the open attempt. Distinguish an offered check from an active test and a completed judgment. Preserve prior assistance when changing tutors.
 - Separate current performance from delayed evidence. Keep real gaps distinct, account for intervening Markdown work and avoid counting repeated items as fresh attempts.

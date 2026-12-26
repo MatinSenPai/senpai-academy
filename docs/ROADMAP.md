@@ -2,7 +2,7 @@
 
 [Design 0.1.0-draft.3](README.md) · Implementation reference · Protocol 0.4
 
-**[v0.6.0 draft](../CHANGELOG.md)** · Check the next teaching decision against explicit evidence. Measure transfer on a changed problem and record comparable uninterrupted intervals separately. The public starter stays on v0.5.0 until publication.
+**[v0.6.0](../CHANGELOG.md)** · Check the next teaching decision against explicit evidence. Measure transfer on a changed problem and record comparable uninterrupted intervals separately. The public starter and release notes now point to v0.6.0.
 
 **[v0.5.0](../CHANGELOG.md)** · The existing plan and continuity flow now includes a first lesson from zero, a [first lesson benchmark](../tests/teaching-evals.md#first-lessons-across-subjects) and [opt-in updates](../UPDATES.md). Course records remain at 0.4.
 

@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[تنزيل حزمة البداية (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ الفيديو بالإنجليزية · ٥٨ ثانية](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
+**[تنزيل حزمة البداية](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.6.0/academy-starter.zip)** · [▶ الفيديو بالإنجليزية · ٥٨ ثانية](https://matinsenpai.github.io/senpai-academy/?v=0.6.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#film)
 
 فك ضغط الحزمة. ملفات Markdown تكفي للبدء دون تثبيت بايثون أو إنشاء حساب في الأكاديمية. ستحتاج إلى مساعدك الخاص.
 

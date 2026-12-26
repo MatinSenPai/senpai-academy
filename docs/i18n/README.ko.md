@@ -15,7 +15,7 @@
   <a href="https://github.com/cline/cline"><img src="../../assets/agents/cline.svg" width="74" height="32" alt="Cline"></a>
 </p>
 
-**[시작 패키지 다운로드 (190 KB)](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.5.0/academy-starter.zip)** · [▶ 영어 영상 보기 · 58초](https://matinsenpai.github.io/senpai-academy/?v=0.5.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.5.0#film)
+**[시작 패키지 다운로드](https://github.com/MatinSenPai/senpai-academy/releases/download/v0.6.0/academy-starter.zip)** · [▶ 영어 영상 보기 · 58초](https://matinsenpai.github.io/senpai-academy/?v=0.6.0#film) · [فارسی](https://matinsenpai.github.io/senpai-academy/fa.html?v=0.6.0#film)
 
 ZIP 파일의 압축을 풀어 주세요. 평소 쓰는 AI 에이전트와 패키지 안의 Markdown 파일만 있으면 Python을 설치하지 않아도 시작할 수 있어요.
 

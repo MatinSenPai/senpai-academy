@@ -96,7 +96,7 @@ It checks local resources, no dynamic execution or network calls, reversible con
 
 ## Build the Markdown starter
 
-Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.5.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
+Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.6.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
 
 ### Learning trials
 

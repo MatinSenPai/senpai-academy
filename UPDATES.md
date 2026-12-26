@@ -1,6 +1,6 @@
 # Updating SenPai Academy
 
-Check the installed release in `VERSION`. The 0.6.0 development build uses course protocol 0.4. Earlier downloads without this file may identify their release in START.txt or the Git tag. A protocol number alone cannot identify a release.
+Check the installed release in `VERSION`. The 0.6.0 release uses course protocol 0.4. Earlier downloads without this file may identify their release in START.txt or the Git tag. A protocol number alone cannot identify a release.
 
 ## Ask your agent
 
