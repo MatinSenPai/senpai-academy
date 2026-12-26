@@ -28,6 +28,15 @@ class InteractiveReferenceChecks(unittest.TestCase):
         self.assertIn("Reset", self.html)
         self.assertIn("read-only quality references", self.readme)
 
+    def test_reference_has_narrow_viewport_layout_guards(self):
+        for marker in (
+            "html,body { width:100%; max-width:100%; overflow-x:hidden; }",
+            ".code-line code { min-width:0; overflow-wrap:anywhere; word-break:break-word; }",
+            "main { width:calc(100% - 20px); max-width:calc(100% - 20px);",
+            "h1 { font-size:clamp(1.8rem,9vw,2.6rem); }",
+        ):
+            self.assertIn(marker, self.html)
+
     def test_code_and_animation_share_a_four_step_state_table(self):
         self.assertEqual(self.html.count('data-step="'), 4)
         for marker in ("ownership-token", "runtime-stage", "compare-grid", "after-snapshot", "predict-other", "const states=[",
