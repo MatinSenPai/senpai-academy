@@ -9,6 +9,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "tools" / "interactive_quality.py"
 REFERENCE = ROOT / "examples/interactive/ownership.html"
+REQUEST_REFERENCE = ROOT / "examples/interactive/request-journey.html"
 
 
 class InteractiveQualityGateChecks(unittest.TestCase):
@@ -18,6 +19,11 @@ class InteractiveQualityGateChecks(unittest.TestCase):
 
     def test_reference_passes(self):
         result = self.run_gate(REFERENCE)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("PASS", result.stdout)
+
+    def test_request_journey_reference_passes(self):
+        result = self.run_gate(REQUEST_REFERENCE)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("PASS", result.stdout)
 

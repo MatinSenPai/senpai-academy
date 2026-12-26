@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 class InteractiveReferenceChecks(unittest.TestCase):
     def setUp(self):
         self.html = (ROOT / "examples/interactive/ownership.html").read_text(encoding="utf-8")
+        self.request_html = (ROOT / "examples/interactive/request-journey.html").read_text(encoding="utf-8")
+        self.manifest = (ROOT / "examples/interactive/manifest.json").read_text(encoding="utf-8")
         self.readme = (ROOT / "examples/interactive/README.md").read_text(encoding="utf-8")
 
     def test_reference_is_local_and_has_a_text_equivalent(self):
@@ -36,6 +38,12 @@ class InteractiveReferenceChecks(unittest.TestCase):
             "h1 { font-size:clamp(1.8rem,9vw,2.6rem); }",
         ):
             self.assertIn(marker, self.html)
+
+    def test_request_journey_uses_a_different_visual_language(self):
+        for marker in ("route map lab", "journey-path", "packet", "paper-and-cobalt", "five checkpoints"):
+            self.assertIn(marker, self.request_html + self.readme)
+        for marker in ("request-journey.html", "metro-style route map and notes", "paper-cobalt-coral-lime"):
+            self.assertIn(marker, self.manifest + self.readme)
 
     def test_code_and_animation_share_a_four_step_state_table(self):
         self.assertEqual(self.html.count('data-step="'), 4)
