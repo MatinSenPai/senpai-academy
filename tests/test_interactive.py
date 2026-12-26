@@ -44,6 +44,8 @@ class InteractiveReferenceChecks(unittest.TestCase):
             self.assertIn(marker, self.request_html + self.readme)
         for marker in ("request-journey.html", "metro-style route map and notes", "paper-cobalt-coral-lime"):
             self.assertIn(marker, self.manifest + self.readme)
+        for marker in ("packetSnapTimer", "packet.style.transition", "packetSnapTimer=setTimeout"):
+            self.assertIn(marker, self.request_html)
 
     def test_code_and_animation_share_a_four_step_state_table(self):
         self.assertEqual(self.html.count('data-step="'), 4)
