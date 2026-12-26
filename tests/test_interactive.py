@@ -41,7 +41,9 @@ class InteractiveReferenceChecks(unittest.TestCase):
         self.assertEqual(self.html.count('data-step="'), 4)
         for marker in ("ownership-token", "runtime-stage", "compare-grid", "after-snapshot", "predict-other", "const states=[",
                        "nameBinding.classList.toggle", "otherBinding.classList.toggle",
-                       "compilePill.textContent"):
+                       "compilePill.textContent", "const stage=document.querySelector('#stage'), token=document.querySelector('#token')",
+                       "token.style.left=state.owner==='other'?'auto':'19%'",
+                       "token.style.right=state.owner==='other'?'19%':'auto'", "motion-cue", "stage.classList.add('is-moving')"):
             self.assertIn(marker, self.html)
         # The initial document must ask for a prediction without exposing the moved state.
         initial = self.html.split("<script>", 1)[0]
