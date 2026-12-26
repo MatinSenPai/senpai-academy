@@ -8,6 +8,7 @@
 - Protect adjacent teaching stages with explicit precedence. Active tests, lecture-style locks, feedback checkpoints, direct lesson requests, handoffs and finished-course rechecks now keep their own boundaries.
 - Make interactive explanations deliberate. Temporary, saved and evolving modes are separate, coded experiences require specific approval, and the local reference demonstrates a paused, keyboard-accessible, text-equivalent animation with reduced-motion behavior.
 - Extend the offline capability inventory to 262 cases, including planning gates and interactive quality and consent checks. The new cases are structural and remain unrun against live providers.
+- Add an offline interactive quality gate for generated code-plus-animation demos. It rejects missing snapshots, unsynchronized state, missing text fallback, unsafe external resources and unwired motion controls. Luna smoke drafts across Python, math, French and networking were checked against it.
 
 ### فارسی
 
