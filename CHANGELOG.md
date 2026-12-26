@@ -1,5 +1,21 @@
 # SenPai Academy changes
 
+## v0.6.0 · 2026-12-25 · Protocol 0.4
+
+- Guide the next turn from the open attempt. Distinguish an offered check from an active test and a completed judgment. Preserve prior assistance when changing tutors.
+- Separate current performance from delayed evidence. Keep real gaps distinct, account for intervening Markdown work and avoid counting repeated items as fresh attempts.
+- Teach the full rule before relying on an example. Check a new decision before claiming transfer. Add [fresh chat checks](docs/TESTING.md#fresh-chats-and-delayed-evidence) with synthetic tasks. Keep ten skills, optional Python and plain Markdown.
+- Protect adjacent teaching stages with explicit precedence. Active tests, lecture-style locks, feedback checkpoints, direct lesson requests, handoffs and finished-course rechecks now keep their own boundaries.
+- Make interactive explanations deliberate. Temporary, saved and evolving modes are separate, coded experiences require specific approval, and the local reference demonstrates a paused, keyboard-accessible, text-equivalent animation with reduced-motion behavior.
+- Extend the offline capability inventory to 262 cases, including planning gates and interactive quality and consent checks. The new cases are structural and remain unrun against live providers.
+- Add an offline interactive quality gate for generated code-plus-animation demos. It rejects missing snapshots, unsynchronized state, missing text fallback, unsafe external resources and unwired motion controls. Luna smoke drafts across Python, math, French and networking were checked against it.
+
+### فارسی
+
+- تصمیم برای ادامهٔ درس بر اساس وضعیت همان تمرین گرفته می‌شود. موعد آزمون، آزمون فعال و پاسخ داوری‌شده از هم جدا می‌مانند.
+- در گزارش ماندگاری، تمرین بین دو جلسه، دریافت کمک و تکرار سؤال لحاظ می‌شود. بازگشت بعد از چند هفته به‌تنهایی چیزی را ثابت نمی‌کند.
+- برای سنجش آموزش، حل مسئله‌ای با شرط تازه از تکرار مثال جدا شد. ساختار ده مهارت و امکان استفاده بدون نصب حفظ شده است.
+
 ## v0.5.0 · 2026-12-26 · Protocol 0.4
 
 [Release checklist](https://github.com/MatinSenPai/senpai-academy/issues/9) · [Milestone](https://github.com/MatinSenPai/senpai-academy/milestone/2)

@@ -84,6 +84,20 @@ Use the [capability benchmark](../tests/cases/README.md) to check coverage, prep
 
 Use `context --group teach` to prepare a fixed tutor brief for that collection, `lessons` to export the [multi-turn scenarios](../tests/lessons/README.md), and `score --reviews a.jsonl --peer b.jsonl` to compare independent reviews of the same capability replies. None of these commands send data or require a key.
 
+## Check a generated interactive explanation
+
+Run the offline quality gate before showing a coded experience.
+
+```sh
+python3 tools/interactive_quality.py examples/interactive/ownership.html
+```
+
+It checks local resources, no dynamic execution or network calls, reversible controls, text state, reduced motion, learner prediction, a before/after snapshot, multiple trace states, visible code-to-state updates and JavaScript syntax. It cannot prove browser layout, animation timing, contrast at every zoom level or teaching quality. Keep those checks separate and disclose when they were not observed.
+
 ## Build the Markdown starter
 
-Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.4.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
+Run `python3 tools/build_starter.py /path/to/academy-starter.zip` from the full checkout. The command accepts a new file only, packages an explicit set of teaching files and validates the result with the installer's checks. For an unpublished preview add `--link-tag v0.6.0` to keep optional external links on the last published release. Build again without that override for publication. Test the extracted folder as a new workspace.
+
+### Learning trials
+
+Maintainers can run [fresh return scenarios and isolated practice trials](../docs/TESTING.md#fresh-chats-and-delayed-evidence) with `benchmark.py return` and [study.py](study.py). Both work offline. For learner records, [state status](STATE.md#next-turn) suggests the next action. The [effectiveness report](TRANSFER.md#reading-the-intervals) shows comparable observation intervals separately.

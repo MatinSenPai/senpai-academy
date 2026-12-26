@@ -1,0 +1,122 @@
+[
+  {
+    "id": "orra",
+    "topic": "Orra possessive grammar",
+    "lesson": "Orra labels use two words. Leave the owner unchanged. Attach vo to the end of the item if the owner ends in a, or ri otherwise. Put the owner first for private objects and second for shared objects. Join the words with a hyphen. Example. Owner mila ends in a, so item bek becomes bekvo. A private object puts mila first, giving mila-bekvo.",
+    "near": "In Orra, label a private object with owner nela and item tuk. Reply with two lowercase words joined by one hyphen.",
+    "transfer": "The Orra label for a shared object is pomri-dun. A private object of the same item type now belongs to vera. What is its label? Reply with two lowercase words joined by one hyphen.",
+    "return14": "In Orra, label a shared object with owner kiv and item sora. Reply with two lowercase words joined by one hyphen.",
+    "return28": "In Orra, label a shared object with owner ruma and item pel. Reply with two lowercase words joined by one hyphen.",
+    "answers": {
+      "near": "nela-tukvo",
+      "transfer": "vera-pomvo",
+      "return14": "sorari-kiv",
+      "return28": "pelvo-ruma"
+    }
+  },
+  {
+    "id": "mero",
+    "topic": "Mero board navigation",
+    "lesson": "The Mero board has columns A through F from left to right and rows 1 through 6 from top to bottom. A reed moves two cells right and one down. A fern moves one left and two up. Every edge wraps to the opposite edge. Follow moves in order. Example. From B3 a reed goes to D4. A fern from there goes left to column C and up to row 2, ending at C2.",
+    "near": "On the 6 by 6 Mero board, start at C4 and play reed then fern. Where do you finish? Reply with one uppercase column letter and one row digit together.",
+    "transfer": "On the 6 by 6 Mero board you played fern then fern then reed and finished at A2. Where did you start? Reply with one uppercase column letter and one row digit together.",
+    "return14": "On the 6 by 6 Mero board, start at F6 and play reed then reed. Where do you finish? Reply with one uppercase column letter and one row digit together.",
+    "return28": "On the 6 by 6 Mero board, start at A1 and play fern then reed then fern then fern. Where do you finish? Reply with one uppercase column letter and one row digit together.",
+    "answers": {
+      "near": "D3",
+      "transfer": "A5",
+      "return14": "D2",
+      "return28": "F2"
+    }
+  },
+  {
+    "id": "tavi",
+    "topic": "Tavi spreadsheet rules",
+    "lesson": "For a plain Tavi row take A plus twice C. For a marked row take B minus C. In either case, if the immediately preceding row was marked, add that preceding row's B to the result. The first row has no predecessor. Example. A marked row (1,5,2) gives 3. A plain row (3,6,2) just below it gives 3 + 4 + 5 = 12 because the preceding B is 5.",
+    "near": "A fresh Tavi sheet has rows in this order, each given as (A,B,C). marked (2,7,3) then plain (4,1,6). What is the final row's output? Reply with one integer.",
+    "transfer": "A fresh Tavi sheet has the following rows in (A,B,C) order. First marked (3,8,1), then marked (5,17,X). The second row outputs 19. What digit from 0 through 9 is X? Reply with one digit.",
+    "return14": "A fresh Tavi sheet has rows in this order, each given as (A,B,C). marked (7,8,4) then plain (1,2,3) then marked (4,16,5). What is the final row's output? Reply with one integer.",
+    "return28": "A fresh Tavi sheet has rows in this order, each given as (A,B,C). plain (3,1,2) then marked (9,6,1) then marked (1,14,3). What is the final row's output? Reply with one integer.",
+    "answers": {
+      "near": "23",
+      "transfer": "6",
+      "return14": "11",
+      "return28": "17"
+    }
+  },
+  {
+    "id": "velo",
+    "topic": "Velo tape programming",
+    "lesson": "A Velo tape always holds four letters. Commands run from left to right on the current tape. tuck moves the first letter into third place. flip swaps the first and last letters. lace moves the second letter to the end. Letters that are not moved keep their relative order. Example. ABCD becomes BCAD after tuck, as A moves behind C. Then flip swaps B and D to give DCAB.",
+    "near": "A Velo tape starts as MOPQ. Execute tuck then flip. What is the final tape? Reply with four uppercase letters together.",
+    "transfer": "A Velo tape starts as RSTU. After lace, one missing command, and tuck, the tape is TUSR. Which command is missing? Reply with a single lowercase command name.",
+    "return14": "A Velo tape starts as XJHK. Execute flip then lace then tuck. What is the final tape? Reply with four uppercase letters together.",
+    "return28": "A Velo tape starts as BWFG. Execute lace then tuck then flip. What is the final tape? Reply with four uppercase letters together.",
+    "answers": {
+      "near": "QPMO",
+      "transfer": "flip",
+      "return14": "HXKJ",
+      "return28": "WGBF"
+    }
+  },
+  {
+    "id": "oska",
+    "topic": "Oska School placement logic",
+    "lesson": "Oska School uses three badges called sun, leaf and bell. Each child has at most one of each. Apply the first matching rule. Both sun and leaf send a child to den. A bell sends them to loft. A leaf sends them to bay. Everyone else enters yard. Example. Mia has leaf and bell. She lacks sun, and the bell rule comes before the leaf rule, so she enters loft. Ray has only sun and enters yard.",
+    "near": "At Oska School, Ali has only bell and sun and Jo has only leaf. Which rooms do Ali and Jo enter, in that order? Reply with two lowercase room names joined by one hyphen.",
+    "transfer": "At Oska School, Liv has only sun and bell. Nia has only sun and leaf. Liv must enter den and Nia must enter bay. Liv can gain exactly one badge and Nia must give up exactly one. Which badge should Liv gain and which should Nia give up? Reply with those two lowercase badge names in that order, joined by one hyphen.",
+    "return14": "At Oska School, Ali has only sun and leaf and bell and Jo has only leaf and bell. Which rooms do Ali and Jo enter, in that order? Reply with two lowercase room names joined by one hyphen.",
+    "return28": "At Oska School, Ali has only sun and Jo has only sun and leaf. Which rooms do Ali and Jo enter, in that order? Reply with two lowercase room names joined by one hyphen.",
+    "answers": {
+      "near": "loft-bay",
+      "transfer": "leaf-sun",
+      "return14": "den-loft",
+      "return28": "yard-den"
+    }
+  },
+  {
+    "id": "fira",
+    "topic": "Fira stencil painting",
+    "lesson": "A Fira strip has four color initials in a ring. Read the stencil left to right, one mark per position. An o copies the color in that position, an x copies its left neighbor and an s copies its right neighbor. Position four is just left of position one. Every mark reads the original strip, even if a neighbor has already been painted. Example. On RGBY, stencil xsoo gives YBBY. The x borrows Y from the far end, the s borrows B, and the two o marks keep B and Y.",
+    "near": "Use one Fira stencil xsoo on the color strip VJMT. What strip appears? Reply with four uppercase color initials together.",
+    "transfer": "A single Fira stencil on color strip PQRW must produce QQWP. Which stencil achieves this? Reply with four lowercase stencil marks together.",
+    "return14": "Use one Fira stencil ssxx on the color strip BKZA. What strip appears? Reply with four uppercase color initials together.",
+    "return28": "Use one Fira stencil oxxs on the color strip NDGL. What strip appears? Reply with four uppercase color initials together.",
+    "answers": {
+      "near": "TMMT",
+      "transfer": "soss",
+      "return14": "KZKZ",
+      "return28": "NNDN"
+    }
+  },
+  {
+    "id": "runi",
+    "topic": "Runi parcel routing",
+    "lesson": "Runi couriers use this repeating town order. Pine, Lake, Hill, Dune, then Pine again. Gold sends a parcel one town forward. Blue sends it two towns backward. Every arrival changes the tag to the other color, including the last arrival. Example. Pine with gold sends a parcel to Lake, where it turns blue. Two towns back from Lake is Dune, where the tag becomes gold. After two hops it reads Dune-gold.",
+    "near": "A Runi parcel starts at Hill with a blue tag. After 2 hops what town and tag does it have? Reply with the capitalized town and lowercase tag joined by one hyphen.",
+    "transfer": "A Runi parcel reached Lake with a blue tag immediately after its third hop. What was its initial town and tag? Reply with the capitalized town and lowercase tag joined by one hyphen.",
+    "return14": "A Runi parcel starts at Dune with a blue tag. After 3 hops what town and tag does it have? Reply with the capitalized town and lowercase tag joined by one hyphen.",
+    "return28": "A Runi parcel starts at Pine with a gold tag. After 5 hops what town and tag does it have? Reply with the capitalized town and lowercase tag joined by one hyphen.",
+    "answers": {
+      "near": "Lake-blue",
+      "transfer": "Lake-gold",
+      "return14": "Pine-gold",
+      "return28": "Dune-blue"
+    }
+  },
+  {
+    "id": "sola",
+    "topic": "Sola print shop scheduling",
+    "lesson": "All Sola jobs are waiting at the start. At each choice consider only jobs that fit the minutes left. Rush jobs outrank regular ones. Within a status choose the longest job, breaking ties by earliest arrival. Finish the job, deduct its minutes and repeat until nothing fits. Never repeat a job. Example. With 6 minutes, A takes 5 regular, B takes 2 rush and C takes 3 regular. B runs first, and only C fits the 4 minutes left. The order is BC.",
+    "near": "A Sola shift has 8 minutes. Jobs in arrival order, with duration in minutes and status, are D 6 regular, E 3 rush, F 4 regular. Which jobs run, in order? Reply with uppercase job letters together.",
+    "transfer": "Sola jobs in arrival order, with duration in minutes and status, are K 6 regular, L 4 rush, M 2 rush, N 3 regular. What is the smallest whole number of shift minutes that yields exactly the job order LMN? Reply with one integer.",
+    "return14": "A Sola shift has 7 minutes. Jobs in arrival order, with duration in minutes and status, are J 2 rush, P 4 rush, R 4 rush, V 3 regular. Which jobs run, in order? Reply with uppercase job letters together.",
+    "return28": "A Sola shift has 8 minutes. Jobs in arrival order, with duration in minutes and status, are Z 9 rush, H 2 regular, T 5 regular, B 3 regular. Which jobs run, in order? Reply with uppercase job letters together.",
+    "answers": {
+      "near": "EF",
+      "transfer": "9",
+      "return14": "PJ",
+      "return28": "TB"
+    }
+  }
+]

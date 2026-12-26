@@ -8,7 +8,7 @@ The benchmark asks whether a learner gets the right next move, whether the evide
 
 The [conversation suites](../tests/teaching-evals.md#first-lessons-across-subjects) cover 18 first lessons, 14 continuity and contrast cases, 10 focused computing checks and a matched panel of 20 six-turn conversations. The exporter works offline. Live testing is optional and uses synthetic learners. Report each host and model separately, including failures to obtain a response.
 
-The [case inventory](../tests/cases/README.md) connects 254 unique procedure names to specific instructions, inputs, positive requirements and failure conditions. Use `python3 -B tools/benchmark.py check` to validate coverage. Export blind prompts separately from the grading key. The optional `score` command counts judgments from a reviewer. No command in this benchmark contacts a model.
+The [case inventory](../tests/cases/README.md) connects 269 unique procedure names to specific instructions, inputs, positive requirements and failure conditions, including the five planning gates before teaching, protected handoffs and interactive quality and consent boundaries. Use `python3 -B tools/benchmark.py check` to validate coverage. Export blind prompts separately from the grading key. The optional `score` command counts judgments from a reviewer. No command in this benchmark contacts a model.
 
 The working tree follows [protocol 0.4](../SPEC.md). [CI](../.github/workflows/ci.yml) checks private paths first, runs the Python unit suite on 3.9 and 3.x, inspects fictional records and progress views, and checks example vaults. [Manual acceptance tests](../tests/acceptance.md) and [teaching evaluations](../tests/teaching-evals.md) cover conversations and handoffs. Passing CI alone tells us nothing about how a live tutor answered those prompts.
 
@@ -87,3 +87,27 @@ Report passes over observed turns (passes plus failures), alongside blocked and 
 **Cost and privacy.** Default CI uses no model credentials or paid calls. Only a maintainer can opt into a model run, choose the provider, cases and repetitions, and set a spending ceiling. Estimate before starting, stop before exceeding the ceiling and report actual usage or clearly labeled estimates. If cost cannot be bounded, skip the run and record why. Use synthetic data, isolated temporary workspaces and redacted reports. Never upload real notes, credentials or learner histories.
 
 **Proposed release process (D30, D31, D35).** After design approval, follow specification → test → implementation → review → benchmark → release. Link each version's GitHub milestone, issue, pull request and affected decision IDs. Include a regression case for each fix. For changed teaching skills, provide novice and advanced probes. Require passing deterministic CI and resolution of observed privacy breaches, lost attempts, leaked assessment cues and unsupported mastery claims. Recheck the failing case and a neighboring case. Record coverage, skipped checks, known limits and any migration impact in the changelog and release notes. An optional model run can remain unrun without blocking a release.
+
+## Fresh chats and delayed evidence
+
+Run `python3 -B tools/benchmark.py return` for twenty single-message [return cases](../tests/return.json). Deliver one per fresh chat. Keep only the public guide, no personal history or answer keys. Compare versions using identical inputs and effort, recording incomplete runs separately. A scripted date checks a tutor decision. It does not demonstrate learning over elapsed time.
+
+### Can the explanation support a new decision?
+
+The [study exporter](../tools/study.py) keeps eight fictional systems separate from the [checked answer bank](../tests/study.json). Use only synthetic conversations. The learner needs no software for normal Academy lessons. These commands are optional maintainer tools.
+
+```sh
+python3 -B tools/study.py lesson
+python3 -B tools/study.py near
+python3 -B tools/study.py transfer
+python3 -B tools/study.py return14
+python3 -B tools/study.py return28
+python3 -B tools/study.py transfer --score < first-replies.jsonl
+```
+
+1. The coordinator keeps IDs, keys and future prompts outside the model workspace. Give the tutor only the lesson text. Verify every rule and the worked example before using the lesson with a real learner.
+2. Start a synthetic learner with only the task for a cold control. In separate chats test the original source and the actual lesson on the same question. For practice, let the tutor see the first submission and the verified practice key. Keep the transfer problem and its answer hidden. Exclude an assessment if the example already solved it.
+3. For each later form start a new isolated chat. Test the question alone and, separately, with a learner-authored note. Report a note as resource access. Never describe a new model instance as the same learner. A scheduled replay measures reproducibility on that date. A simulated delay measures no elapsed time.
+4. For a genuine learner check, agree on the goal, resources and follow-up. Obtain permission for any record. Record the first response and reasoning before feedback. Use a changed, comparable task on return. Count intervening practice including a previous check. See [delayed evidence](../teaching/TRANSFER.md#after-a-real-gap).
+
+Keep each model, revision, phase and resource condition in a separate file. One JSON object per first reply contains `case` from the exact export, `answer` as a short case-sensitive string (use `?` for an explicit abstention) and `aided` as a boolean for help on the attempt. Leave service failures unrun. Break ties and compare all reasoning separately. Exact answer matches do not establish understanding, learning gain or long-term retention. The exporter never contacts a service.

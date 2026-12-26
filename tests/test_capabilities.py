@@ -66,6 +66,11 @@ class CapabilityChecks(unittest.TestCase):
             for value in (case["expect"], case["reject"], *case["turns"]):
                 self.assertNotIn(value, context)
 
+    def test_fresh_returns_hide_grading_criteria(self):
+        rows = self.rows("return")
+        self.assertEqual(len({r["case"] for r in rows}), 20)
+        self.assertTrue(all(set(r) == {"case", "turns"} and len(r["turns"]) == 1 for r in rows))
+
     def test_matched_panel_has_isolated_six_turn_conversations(self):
         source = json.loads((ROOT / "tests/panel.json").read_text(encoding="utf-8"))
         rows = self.rows("panel")
@@ -90,29 +95,30 @@ class CapabilityChecks(unittest.TestCase):
         original = (ROOT / "docs/decisions/FLOW.md").read_text(encoding="utf-8")
         ids = re.findall(r"`([a-z0-9-]+)`",
                          "\n".join(line for line in original.splitlines() if line.startswith("- LF")))
-        self.assertEqual((len(ids), len(set(ids))), (255, 254))
+        self.assertEqual((len(ids), len(set(ids))), (270, 269))
         self.assertEqual(len(list((ROOT / "skills").rglob("SKILL.md"))), 10)
         catalog = self.rows("rubric")
         self.assertCountEqual([row["id"] for row in catalog], set(ids))
-        self.assertIn("254", self.cli("check"))
+        self.assertIn("269", self.cli("check"))
         for flow in ("LF18", "LF30"):
             appeals = [r for r in self.rows("rubric", "--flow", flow) if r["id"] == "evaluation-appeal"]
             self.assertEqual([r["flows"] for r in appeals], [["LF18", "LF30"]])
 
     def test_prompts_are_blind_and_join_the_reviewer_key(self):
         prompts = self.rows("prompts")
-        self.assertEqual(len(prompts), 254)
+        self.assertEqual(len(prompts), 269)
         for row in prompts:
             self.assertEqual(set(row), {"case", "prompt"})
         key = {row["case"]: row["prompt"] for row in self.rows("rubric")}
-        self.assertEqual(len(set(key.values())), 254)
+        self.assertEqual(len(set(key.values())), 269)
         self.assertEqual({row["case"]: row["prompt"] for row in prompts}, key)
-        self.assertEqual(len(self.rows("prompts", "--group", "teach")), 20)
+        self.assertEqual(len(self.rows("prompts", "--group", "plan")), 5)
+        self.assertEqual(len(self.rows("prompts", "--group", "teach")), 24)
         self.assertIn("No cases", self.cli("prompts", "--flow", "LF99", success=False))
 
     def test_model_context_is_stable_across_questions_and_excludes_keys(self):
         catalog = self.rows("rubric")
-        for group in ("teach", "practice", "assess", "review", "finish"):
+        for group in ("plan", "teach", "practice", "assess", "review", "finish"):
             text = self.cli("context", "--group", group)
             self.assertIn("### AGENTS.md", text)
             self.assertEqual(text.count("### teaching/MENTOR.md\n"), 1)
@@ -156,7 +162,7 @@ class CapabilityChecks(unittest.TestCase):
             write(a, ["pass", "fail", "pass", "blocked", "unclear", "pass"])
             write(b, ["pass", "fail", "fail", "blocked", "pass"])
             self.assertEqual(json.loads(self.cli(*args, str(b))),
-                             dict(total=20, passed=1, failed=1, blocked=1, split=2, unrun=15))
+                             dict(total=24, passed=1, failed=1, blocked=1, split=2, unrun=19))
             self.assertIn("different", self.cli(*args, str(a), success=False))
             write(b, ["pass"], "different private marker")
             error = self.cli(*args, str(b), success=False)
@@ -178,7 +184,7 @@ class CapabilityChecks(unittest.TestCase):
                 return self.cli("score", "--group", "teach", "--reviews", str(path),
                                 success=success)
             result = json.loads(score(decisions))
-            self.assertEqual(result, dict(total=20, passed=1, failed=1, blocked=1, unrun=17))
+            self.assertEqual(result, dict(total=24, passed=1, failed=1, blocked=1, unrun=21))
             self.assertIn("duplicate", score(decisions + decisions, False))
             for bad in (dict(verdict="unknown"), dict(case="stale"), dict(evidence=""),
                         dict(reply="")):
@@ -200,7 +206,7 @@ class CapabilityChecks(unittest.TestCase):
             skill.write_text("# Teach\n## Reflect\nProbe the new example.\n", encoding="utf-8")
             header = "id\tbefore\tsource\tprompt\texpect\treject\n"
             valid = "reflect\tpartial\tskills/teach/SKILL.md#reflect\tTry?\tAsk\tTell\n"
-            for group in ("review", "assess", "practice", "finish"):
+            for group in ("plan", "review", "assess", "practice", "finish"):
                 (cases / f"{group}.tsv").write_text(header, encoding="utf-8")
             for text, code in ((valid, 0), ("", 1), (valid * 2, 1),
                                (valid.replace("#reflect", "#unknown"), 1),

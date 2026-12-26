@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "file": "ownership.html",
+      "topic": "rust-ownership",
+      "layout": "two-panel stack and heap",
+      "palette": "dark-red-cyan-amber",
+      "motion": "ownership token transfer",
+      "interaction": "prediction then trace"
+    },
+    {
+      "file": "request-journey.html",
+      "topic": "web-request-path",
+      "layout": "metro-style route map and notes",
+      "palette": "paper-cobalt-coral-lime",
+      "motion": "packet travels through checkpoints",
+      "interaction": "prediction then route"
+    }
+  ]
+}

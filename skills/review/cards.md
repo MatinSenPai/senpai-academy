@@ -1,5 +1,7 @@
 # Academy Native cards
 
+Before showing a card front or back, check for an active test or a submission awaiting verdict. Use the protected response and wait for a switch to practice. A due flag never authorizes a card, and a card request never reveals an interim grade or assessment cue.
+
 Use cards for a repeatable, testable decision. Prefer an actual performance for fluency, design or social judgment. No account, plugin, external deck, sync or separate scoring system is needed.
 
 ## Create and use a card

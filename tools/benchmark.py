@@ -12,7 +12,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = ("teach", "practice", "assess", "review", "finish")
+GROUPS = ("plan", "teach", "practice", "assess", "review", "finish")
 FIELDS = ("id", "before", "source", "prompt", "expect", "reject")
 
 
@@ -287,7 +287,8 @@ def science(reviews):
 
 
 CONVERSATIONS = {"first-lessons": "first_lessons.json", "continuity": "continuity.json",
-                 "journeys": "journeys.json", "panel": "panel.json"}
+                 "journeys": "journeys.json", "panel": "panel.json",
+                 "return": "return.json"}
 
 
 def conversations(suite):

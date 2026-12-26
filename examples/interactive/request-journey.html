@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request journey lab · SenPai Academy</title>
+  <style>
+    :root { color-scheme:light; --paper:#f8f2e7; --paper-2:#fffaf1; --ink:#17213d; --muted:#64708b; --line:#d7cdbb; --cobalt:#214aa5; --coral:#e65d50; --lime:#d8e95b; --sun:#f6bf4f; --focus:#153d9b; font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    * { box-sizing:border-box; } html,body { width:100%; max-width:100%; overflow-x:hidden; } body { margin:0; min-width:320px; background:radial-gradient(circle at 92% 6%,#dce7ff 0,transparent 30%),var(--paper); color:var(--ink); line-height:1.5; }
+    main { width:min(1240px,calc(100% - 32px)); min-width:0; margin:auto; padding:34px 0 56px; } .eyebrow { color:var(--coral); font-size:.72rem; font-weight:850; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { max-width:850px; margin:9px 0 8px; font-size:clamp(2.2rem,5vw,5rem); line-height:.94; letter-spacing:-.055em; overflow-wrap:anywhere; } .lede { max-width:760px; margin:0; color:var(--muted); font-size:1.08rem; overflow-wrap:anywhere; }
+    .code-strip { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:14px; align-items:center; margin-top:26px; padding:14px 16px; border:2px solid var(--ink); background:var(--ink); color:#fffaf1; box-shadow:7px 7px 0 var(--coral); } .code-strip strong { color:var(--lime); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; } .code-strip code { min-width:0; overflow-wrap:anywhere; font:600 .93rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; } .code-strip span { color:#b9c9ff; font-size:.76rem; white-space:nowrap; }
+    .journey-grid { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); gap:18px; margin-top:26px; min-width:0; } .panel { min-width:0; border:2px solid var(--ink); background:var(--paper-2); box-shadow:7px 7px 0 var(--ink); } .panel-head { display:flex; min-width:0; align-items:center; justify-content:space-between; gap:12px; padding:15px 17px; border-bottom:2px solid var(--ink); } .panel-head h2 { margin:0; font-size:1rem; } .tag,.phase { padding:4px 9px; border:1px solid var(--cobalt); border-radius:999px; color:var(--cobalt); font:800 .7rem ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .map { position:relative; min-height:520px; overflow:hidden; padding:20px; background:linear-gradient(135deg,#fffaf1,#eef3ff); } .map::before { content:""; position:absolute; inset:0; opacity:.5; background-image:linear-gradient(#d7cdbb 1px,transparent 1px),linear-gradient(90deg,#d7cdbb 1px,transparent 1px); background-size:28px 28px; mask-image:linear-gradient(to bottom,#000,transparent 84%); } .journey-path { position:absolute; z-index:1; top:10%; bottom:10%; left:50%; width:4px; transform:translateX(-50%); border-radius:99px; background:repeating-linear-gradient(to bottom,var(--cobalt) 0 12px,transparent 12px 22px); opacity:.5; }
+    .station { position:absolute; z-index:2; width:45%; padding:12px 14px; border:2px solid var(--line); background:#fffdf8; transition:border-color .3s ease,background .3s ease,transform .3s ease,box-shadow .3s ease; } .station.left { left:4%; } .station.right { right:4%; } .station.s0 { top:5%; } .station.s1 { top:25%; } .station.s2 { top:45%; } .station.s3 { top:65%; } .station.s4 { top:78%; } .station::after { content:""; position:absolute; top:50%; width:15%; height:2px; background:var(--line); } .station.left::after { right:-15%; } .station.right::after { left:-15%; } .station.active { border-color:var(--cobalt); background:#edf2ff; box-shadow:0 0 0 5px #214aa51f,5px 5px 0 var(--lime); transform:translateY(-3px); } .station .station-kicker { color:var(--coral); font:850 .68rem ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.1em; text-transform:uppercase; } .station strong { display:block; margin-top:3px; font-size:1.04rem; } .station p { margin:4px 0 0; color:var(--muted); font-size:.78rem; }
+    .packet { position:absolute; z-index:4; left:calc(50% - 21px); top:calc(10% - 21px); width:42px; height:42px; display:grid; place-items:center; border:3px solid var(--coral); border-radius:50%; background:var(--sun); color:var(--ink); font:900 .66rem ui-monospace,SFMono-Regular,Menlo,monospace; box-shadow:0 0 0 7px #e65d5024,0 12px 24px #17213d33; transition:top .75s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease; } .map.is-moving .packet { animation:packetPulse .85s ease; } .map.is-moving .journey-path { animation:pathPulse .85s ease; }
+    @keyframes packetPulse { 0%,100% { transform:scale(1); } 45% { transform:scale(1.16); box-shadow:0 0 0 12px #e65d5033,0 16px 30px #17213d44; } } @keyframes pathPulse { 0%,100% { opacity:.5; } 45% { opacity:1; filter:drop-shadow(0 0 7px #214aa577); } }
+    .map-caption { position:absolute; z-index:3; right:20px; bottom:14px; max-width:42%; padding:3px 6px; background:#fffaf1cc; color:var(--muted); font-size:.76rem; text-align:right; } .map-caption strong { color:var(--ink); }
+    .checkpoint { min-height:100%; padding:18px; display:flex; flex-direction:column; gap:14px; background:#fffdf8; } .checkpoint .phase { align-self:flex-start; } .status { padding:15px; border-left:5px solid var(--coral); background:#fff0df; } .status strong { display:block; color:var(--coral); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; } .status p { margin:5px 0 0; font-size:1.03rem; } .lesson-card { padding:15px; border:1px solid var(--line); background:#f6f0e5; } .lesson-card h3 { margin:0 0 5px; font-size:.9rem; } .lesson-card p { margin:0; color:var(--muted); font-size:.86rem; } .compare-grid { display:grid; grid-template-columns:1fr 1fr; gap:9px; } .snapshot { min-height:90px; padding:11px 12px; border:1px solid var(--line); background:#fffaf1; } .snapshot strong { display:block; color:var(--muted); font-size:.7rem; letter-spacing:.08em; text-transform:uppercase; } .snapshot p { margin:6px 0 0; font-size:.82rem; }
+    .controls { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:18px; align-items:end; margin-top:18px; padding:17px; border:2px solid var(--ink); background:#fffdf8; box-shadow:7px 7px 0 var(--cobalt); } .prediction h2 { margin:0 0 3px; font-size:1rem; } .prediction p { margin:0 0 11px; color:var(--muted); font-size:.86rem; } .choices,.buttons { display:flex; flex-wrap:wrap; gap:8px; } button { min-height:44px; padding:0 15px; border:2px solid var(--ink); border-radius:0; background:#fffaf1; color:var(--ink); font:inherit; cursor:pointer; transition:transform .18s ease,background .18s ease,border-color .18s ease; } button:hover { transform:translate(-2px,-2px); box-shadow:4px 4px 0 var(--lime); } button:focus-visible { outline:3px solid var(--focus); outline-offset:3px; } button:disabled { cursor:not-allowed; opacity:.4; transform:none; box-shadow:none; } button.primary { border-color:var(--cobalt); background:var(--cobalt); color:#fff; font-weight:800; } button.choice.selected { background:var(--lime); border-color:var(--ink); } .buttons { justify-content:flex-end; }
+    .timeline { display:grid; grid-template-columns:repeat(5,1fr); gap:6px; margin-top:auto; } .timeline span { height:7px; background:#d7cdbb; } .timeline span.active { background:var(--cobalt); } .transcript { margin-top:18px; padding:11px 12px; border:2px solid var(--ink); background:#edf2ff; color:var(--muted); font-size:.84rem; } .transcript strong { color:var(--ink); } .footer-note { margin:18px 0 0; color:#727b91; font-size:.78rem; }
+    @media (max-width:900px) { .journey-grid,.controls { grid-template-columns:1fr; } .buttons { justify-content:flex-start; } }
+    @media (max-width:560px) { main { width:calc(100% - 20px); max-width:calc(100% - 20px); padding-top:22px; } h1,.lede { width:100%; max-width:100%; } h1 { font-size:clamp(1.85rem,9vw,2.7rem); } .code-strip { grid-template-columns:1fr; gap:7px; } .code-strip span { white-space:normal; } .panel,.controls { box-shadow:4px 4px 0 var(--ink); } .map { min-height:470px; padding:12px; } .station { width:47%; padding:9px 10px; } .station p { display:none; } .station.left { left:2%; } .station.right { right:2%; } .checkpoint { padding:14px; } .compare-grid { grid-template-columns:1fr; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">SenPai Academy · route map lab</div>
+    <h1>Follow one request across the internet.</h1>
+    <p class="lede">Predict the checkpoint first. Then watch a fictional request travel from a browser to a server and back, one visible decision at a time.</p>
+    <div class="code-strip"><strong>request.js</strong><code>const address = cache.get(host) ?? lookup(host); send(address); render(response);</code><span>trace only · no network</span></div>
+    <div class="journey-grid">
+      <section class="panel" aria-labelledby="map-title">
+        <div class="panel-head"><h2 id="map-title">Journey map</h2><span class="tag">five checkpoints</span></div>
+        <div class="map" id="map" aria-label="Request journey diagram">
+          <div class="journey-path" aria-hidden="true"></div>
+          <article class="station left s0" data-step="0"><span class="station-kicker">01 · start</span><strong>Browser</strong><p>Build the request.</p></article>
+          <article class="station right s1" data-step="1"><span class="station-kicker">02 · resolve</span><strong>DNS lookup</strong><p>Find the server address.</p></article>
+          <article class="station left s2" data-step="2"><span class="station-kicker">03 · connect</span><strong>Server</strong><p>Receive the request.</p></article>
+          <article class="station right s3" data-step="3"><span class="station-kicker">04 · reply</span><strong>Response</strong><p>Return the result.</p></article>
+          <article class="station left s4" data-step="4"><span class="station-kicker">05 · render</span><strong>Browser view</strong><p>Turn data into a page.</p></article>
+          <div class="packet" id="packet" aria-hidden="true">PKT</div>
+          <div class="map-caption"><strong>Reading the map</strong> · the packet follows the highlighted checkpoint.</div>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="checkpoint-title">
+        <div class="panel-head"><h2 id="checkpoint-title">Checkpoint notes</h2><span class="phase" id="phase-label">compose</span></div>
+        <div class="checkpoint">
+          <div class="status" role="status" aria-live="polite"><strong id="status-title">Step 1 · compose</strong><p id="status-text">The browser prepares a request for the host name.</p></div>
+          <div class="lesson-card"><h3>Why this matters</h3><p id="rule-text">A request can only travel after the browser has a destination. The cache may already know it.</p></div>
+          <div class="lesson-card"><h3>Look for this clue</h3><p id="notice-text">The first checkpoint is local. No packet has left the browser yet.</p></div>
+          <div class="compare-grid" aria-label="Before and after snapshots"><article class="snapshot"><strong>Before the lookup</strong><p>Host name is ready, address is unknown.</p></article><article class="snapshot"><strong>After the lookup</strong><p id="after-snapshot">Make a prediction, then press Next to reveal the address.</p></article></div>
+          <div class="timeline" aria-label="Journey progress"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </section>
+    </div>
+    <section class="controls" aria-labelledby="controls-title">
+      <div class="prediction"><h2 id="controls-title">Choose the next checkpoint</h2><p id="prediction-prompt">Will the browser reuse a cached address or perform a fresh lookup?</p><div class="choices" role="group" aria-label="DNS prediction"><button type="button" class="choice" id="predict-cached">cached address</button><button type="button" class="choice" id="predict-lookup">fresh lookup</button></div></div>
+      <div class="buttons" aria-label="Journey controls"><button type="button" id="back">Back</button><button type="button" class="primary" id="next">Next checkpoint</button><button type="button" id="reset">Reset</button><button type="button" id="play">Play journey</button><button type="button" id="stop" disabled>Stop</button></div>
+    </section>
+    <div class="transcript"><strong>Text state</strong> · <span id="transcript">After step 1, the browser has a host name but no resolved address.</span></div>
+    <p class="footer-note">Fictional, local reference. It never opens a network connection or executes learner code. Use the text state when motion is unavailable or distracting.</p>
+  </main>
+  <script>
+    (() => {
+      const map=document.querySelector('#map'), packet=document.querySelector('#packet'), phaseLabel=document.querySelector('#phase-label'), statusTitle=document.querySelector('#status-title'), statusText=document.querySelector('#status-text'), ruleText=document.querySelector('#rule-text'), noticeText=document.querySelector('#notice-text'), afterSnapshot=document.querySelector('#after-snapshot'), transcript=document.querySelector('#transcript'), predictionPrompt=document.querySelector('#prediction-prompt'), stations=[...document.querySelectorAll('.station[data-step]')], timeline=[...document.querySelectorAll('.timeline span')], predictButtons=[...document.querySelectorAll('.choice')], playButton=document.querySelector('#play'), stopButton=document.querySelector('#stop'), reducedMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      let step=0,timer=null,motionTimer=null,packetSnapTimer=null,prediction='';
+      const states=[
+        {phase:'compose',title:'The browser prepares the request.',rule:'A request can only travel after the browser has a destination. The cache may already know it.',notice:'The first checkpoint is local. No packet has left the browser yet.',text:'After step 1, the browser has a host name but no resolved address.'},
+        {phase:'resolve',title:'The address is resolved before the request leaves.',rule:'This trace shows a cache miss, so a DNS lookup turns the host name into an address.',notice:'Your prediction is recorded, then the map reveals the actual checkpoint.',text:'After step 2, the host resolves to 93.184.216.34.'},
+        {phase:'connect',title:'The browser sends the request to the server.',rule:'Now the destination is known. The request can travel to the server.',notice:'The packet is no longer local. The server is the next decision point.',text:'After step 3, the server receives GET /lesson.'},
+        {phase:'reply',title:'The server returns a response.',rule:'A response carries a status and data back toward the browser.',notice:'The request and response are different directions on the same journey.',text:'After step 4, the server returns 200 OK with lesson data.'},
+        {phase:'render',title:'The browser turns the response into a view.',rule:'Rendering is the final visible step. The browser uses the response to build the page.',notice:'The journey ends at a screen the learner can read and interact with.',text:'After step 5, the browser renders the lesson view.'}
+      ];
+      const packetTops=['10%','30%','50%','70%','90%'];
+      function stop(){clearTimeout(timer);timer=null;stopButton.disabled=true;playButton.disabled=!prediction||step===states.length-1;}
+      function render(){
+        const state=states[step], isMoving=step>0, targetTop='calc('+packetTops[step]+' - 21px)'; map.className='map'; if(motionTimer)clearTimeout(motionTimer); if(packetSnapTimer)clearTimeout(packetSnapTimer); if(isMoving&&!reducedMotion){map.classList.add('is-moving');motionTimer=setTimeout(()=>map.classList.remove('is-moving'),900);} packet.style.transition=reducedMotion?'none':'top .75s cubic-bezier(.2,.8,.2,1)'; packet.style.top=targetTop; if(!reducedMotion){packetSnapTimer=setTimeout(()=>{packet.style.transition='none';packet.style.top=targetTop;requestAnimationFrame(()=>{packet.style.transition='top .75s cubic-bezier(.2,.8,.2,1)';});},820);} phaseLabel.textContent=state.phase; statusTitle.textContent='Step '+(step+1)+' · '+state.phase; statusText.textContent=state.title; ruleText.textContent=state.rule; noticeText.textContent=state.notice; transcript.textContent=state.text; afterSnapshot.textContent=step===0?'Make a prediction, then press Next to reveal the address.':'After step 2, the address is known and the request can move toward the server.'; stations.forEach((station,index)=>{const active=index===step;station.classList.toggle('active',active);if(active)station.setAttribute('aria-current','step');else station.removeAttribute('aria-current');}); timeline.forEach((bar,index)=>bar.classList.toggle('active',index<=step)); predictionPrompt.textContent=prediction?'Prediction recorded: '+prediction+'. Continue to compare it with the route.':(step===0?'Will the browser reuse a cached address or perform a fresh lookup?':'You can revisit the route or reset and make the prediction again.'); document.querySelector('#back').disabled=step===0; document.querySelector('#next').disabled=step===states.length-1||(step===0&&!prediction); if(!timer)playButton.disabled=!prediction||step===states.length-1; predictButtons.forEach(button=>button.classList.toggle('selected',button.textContent===prediction));
+      }
+      function setStep(next){step=Math.max(0,Math.min(states.length-1,next));render();}
+      predictButtons.forEach(button=>button.addEventListener('click',()=>{prediction=button.textContent;render();}));
+      document.querySelector('#back').addEventListener('click',()=>{stop();setStep(step-1);});
+      document.querySelector('#next').addEventListener('click',()=>{stop();setStep(step+1);});
+      document.querySelector('#reset').addEventListener('click',()=>{stop();prediction='';setStep(0);});
+      playButton.addEventListener('click',()=>{stop();setStep(0);if(reducedMotion){setStep(1);return;}playButton.disabled=true;stopButton.disabled=false;let count=0;const advance=()=>{count+=1;setStep(count);if(count<states.length-1)timer=setTimeout(advance,900);else stop();};timer=setTimeout(advance,900);});
+      stopButton.addEventListener('click',stop);
+      document.addEventListener('keydown',event=>{if(event.target instanceof HTMLElement&&['INPUT','TEXTAREA','BUTTON'].includes(event.target.tagName))return;if(event.key==='ArrowDown')setStep(step+1);if(event.key==='ArrowUp')setStep(step-1);if(event.key.toLowerCase()==='r'){stop();prediction='';setStep(0);}});
+      if(reducedMotion)playButton.remove();
+      render();
+    })();
+  </script>
+</body>
+</html>
