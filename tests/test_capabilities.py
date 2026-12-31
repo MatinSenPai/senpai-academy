@@ -126,7 +126,7 @@ class CapabilityChecks(unittest.TestCase):
         ids = re.findall(r"`([a-z0-9-]+)`",
                          "\n".join(line for line in original.splitlines() if line.startswith("- LF")))
         self.assertEqual((len(ids), len(set(ids))), (275, 274))
-        self.assertEqual(len(list((ROOT / "skills").rglob("SKILL.md"))), 10)
+        self.assertEqual(len(list((ROOT / "skills").rglob("SKILL.md"))), 11)
         catalog = self.rows("rubric")
         self.assertCountEqual([row["id"] for row in catalog], set(ids))
         self.assertIn("274", self.cli("check"))

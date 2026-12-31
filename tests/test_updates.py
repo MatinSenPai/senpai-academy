@@ -161,7 +161,8 @@ class Updates(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         with zipfile.ZipFile(output) as archive:
             names = archive.namelist()
-            self.assertEqual(sum(name.endswith('/SKILL.md') for name in names), 10)
+            self.assertEqual(sum(name.endswith('/SKILL.md') for name in names), 11)
+            self.assertIn('senpai-academy/skills/adaptive-incremental-reading/SKILL.md', names)
             for name in ('VERSION', 'AGENTS.md', 'README.md', 'UPDATES.md',
                          'adapters/CHAT.md', 'teaching/MENTOR.md'):
                 self.assertIn('senpai-academy/' + name, names)

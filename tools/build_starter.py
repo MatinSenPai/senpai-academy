@@ -13,6 +13,8 @@ from updates import PROJECT, ROOT, VERSION, read_starter, version
 FILES = """
 AGENTS.md CLAUDE.md GEMINI.md LICENSE OBSIDIAN.md PRIVACY.md SECURITY.md SPEC.md
 VERSION UPDATES.md docs/PERMISSIONS.md skills/README.md
+skills/adaptive-incremental-reading/SKILL.md
+skills/adaptive-incremental-reading/references/edition.md skills/adaptive-incremental-reading/references/editorial.md
 skills/assess/DESIGN.md skills/assess/EVIDENCE.md skills/assess/REPORT.md skills/assess/SKILL.md
 skills/correction/SKILL.md skills/course-transfer/SKILL.md
 skills/finish/CHALLENGE.md skills/finish/OUTPUTS.md skills/finish/SKILL.md skills/finish/TRANSITION.md

@@ -1,0 +1,17 @@
+# Persian editorial pass
+
+Write for a technically literate Persian reader. Explain a decision through its consequence. Use a short, natural sentence when a literal translation would force the reader to decode it. Keep an example when it saves explanation. Give jargon a reason to appear. Keep one coherent example across levels when it illuminates successive layers of a concept.
+
+- Keep map labels short. In examples, name the actor, describe the change and show its consequence. Use the source's precise technical terms and explain them in context.
+- Read each sentence aloud once. If the subject or the scope of a condition is unclear, split it into two sentences. Check the final rendered prose after edits for duplicated words, dangling clauses, misplaced punctuation and competing verbs. Replace a vague comparison with a concrete difference in the two cases.
+
+- Maintain a term list across chapters. Keep industry expressions, identifiers, acronyms and API names in English, including Coupling, Cohesion, Trade-off, Architecture Characteristics and Dependency Injection. Preserve original spelling and casing in code. Do not substitute phonetic Persian spellings or attach Persian endings to English verbs.
+- Explain new concepts in Persian in context. Use ordinary Persian verbs and connectors. Leave generic language in Persian. Write «اگر پرداخت به پاسخ فوری سرویس دیگری نیاز داشته باشد، اختلال آن سرویس می‌تواند پرداخت را هم متوقف کند.» Avoid «وقتی سرویس را sync صدا می‌زنی، timeout می‌گیری.»
+- Replace «توزیع‌شده شدن یک لیست قیمت دارد» with concrete meaning such as «با جدا شدن سرویس‌ها، تأخیر شبکه و شکست ارتباط هم روی اجرای درخواست اثر می‌گذارند.» Preserve may, often, only if, exceptions, versions, units and scope. Check arithmetic. Do not silently fix a questionable figure in the source.
+- Use standard Persian ک and ی and نیم‌فاصله. Keep technical spans together, including version numbers, hyphens, paths and parentheses that belong to them. Keep sentence punctuation outside. Keep code unchanged.
+- For a hypothetical reader familiar with Coupling, move the definition into an optional reminder. Open with a concrete decision. Explore a dependency on availability in a later unit. In the next, examine which guarantee is lost when introducing a queue, only if supported. Do not force this sequence or add these claims to an unrelated source.
+- Distinguish «author says» from «AI suggests» by placement. Keep hypothetical backend examples added by AI in extra. Keep original cases in the main text. Never let the source of an invented example appear to be the book.
+- Prefer a small, specific visual over a generic picture. Do not imply the number of edges alone measures Coupling. An unavailable table cell stays unknown. If source prose and figure conflict, note it in a short optional note.
+
+- Audit for technical transliterations that slip through a first draft, including کوپلینگ، تریدآف، ورک‌فلو، کلاینت، سرور and مونولیت. Use the English term when it names a technical role or concept. Write natural Persian around it, such as «اگر پاسخ به دست Client نرسد، ممکن است Server پرداخت را قبلاً ثبت کرده باشد.» Use English for named mechanisms such as Atomic Reservation if the source treats them as terms. Do not capitalize generic phrases as if they were named patterns.
+- When the first level flags a hazard, defer its full remedy and worked example to the level where it is explained, unless the remedy is essential for a safe, accurate overview. Remove AI notes that merely repeat a mechanism the book already illustrates.

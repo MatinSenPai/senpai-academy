@@ -22,7 +22,7 @@ Read the official release page only on request. With no network, give the link a
 1. Explain the changes, compatibility, destination and how to return. Ask before downloading or installing, even with an automatic permission preset. A check or a reminder is never approval to install.
 2. Pause open work under existing permissions. Keep a verified checkpoint or give a text handoff. Preserve the current folder, local edits, course directory and vault.
 3. For a starter, use the official release's `academy-starter.zip`. For the full project, use a fresh checkout of that exact tag. Use a new empty folder outside the old project and all learner directories. Never merge over an existing directory, run downloaded code or move records during the update.
-4. Verify the version, AGENTS.md and ten teaching skills. Open a fresh agent chat in the new folder. Reconnect only the course the learner selects. If a legacy course lives inside the old copy, keep using that copy until the learner chooses a separate migration.
+4. Verify the version, AGENTS.md and the teaching skills listed in skills/README.md. Open a fresh agent chat in the new folder. Reconnect only the course the learner selects. If a legacy course lives inside the old copy, keep using that copy until the learner chooses a separate migration.
 5. On failure, stop and name what was written. Reopen the previous folder to roll back. Never resume the same course from two writers.
 
 In plain chat the learner can paste the new chat instructions into a fresh conversation with an approved handoff. A chat-only tutor cannot update a workspace.

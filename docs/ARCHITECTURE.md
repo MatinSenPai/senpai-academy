@@ -12,7 +12,7 @@ The public repository describes how to teach. A learner owns the private record 
 | --- | --- | --- |
 | Entry | [AGENTS.md](../AGENTS.md) distinguishes learning from maintenance | Keep a short entry. Resolve intent, state and permissions before loading a stage |
 | Teaching | [Playbook](../teaching/PLAYBOOK.md), [route guide](../teaching/ROUTE.md), [roles](../teaching/ROLES.md) and [subject starters](../teaching/SUBJECTS.md) | Add the approved Blueprint gate, adaptable chapters, personalized practice and graduation |
-| Procedures | [Ten skills](../skills/README.md) include a consent-based interactive explanation | Keep stages 00–10 in the index. Group related decisions into six main skills and four shared procedures |
+| Procedures | [Eleven skills](../skills/README.md) include a consent-based interactive explanation | Keep stages 00–10 in the index. Group related decisions into six main skills and five shared procedures |
 | Record contract | [Protocol 0.4](../SPEC.md#records) uses profile, checkpoint and numbered lessons. A lesson can contain both evidence and explanatory prose | Preserve existing readers and explicitly separate new living notes, teaching memory and learning evidence |
 | Location | [Vault guide](../OBSIDIAN.md) supports a visible Academy directory and a legacy course | Offer an external workspace by default, keeping custom and existing locations |
 | Tools | [Optional helpers](../tools/README.md) inspect courses and maintain vault indexes | Keep deterministic functions optional. Extend coverage for health, recovery and views as each feature ships |
@@ -22,7 +22,7 @@ The draft proposes boundaries. Folder names below are illustrative. No new locat
 
 ## Decisions for the 0.5.0 tutor
 
-Keep the ten procedures. Put the few decisions that change the very next reply in the [entry point](../AGENTS.md). A host may never load another file. Keep longer procedures in the [Mentor reference](../teaching/MENTOR.md) and subject examples alongside the relevant skill. Mirror these decisions in the [chat adapter](../adapters/CHAT.md) for hosts without files.
+Keep the eleven procedures. Put the few decisions that change the very next reply in the [entry point](../AGENTS.md). A host may never load another file. Keep longer procedures in the [Mentor reference](../teaching/MENTOR.md) and subject examples alongside the relevant skill. Mirror these decisions in the [chat adapter](../adapters/CHAT.md) for hosts without files.
 
 | Decision | Owner | Evidence |
 | --- | --- | --- |

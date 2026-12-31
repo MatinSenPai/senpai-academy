@@ -1,6 +1,6 @@
 # Capability checks
 
-Each named procedure in the [flow register](../../docs/decisions/FLOW.md) has a fictional decision to test. These are contributor tools. During a lesson the Mentor follows the [ten skills](../../skills/README.md) and never loads the answer keys.
+Each named procedure in the [flow register](../../docs/decisions/FLOW.md) has a fictional decision to test. These are contributor tools. During a lesson the Mentor follows the [eleven skills](../../skills/README.md) and never loads the answer keys.
 
 | Collection | Primary cases | Scope |
 | --- | ---: | --- |

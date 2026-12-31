@@ -15,6 +15,7 @@ Respond in the learner’s language. Pick the next decision by intent, permissio
 
 | Event | Skill | Return |
 | --- | --- | --- |
+| A learner requests a layered edition of a conceptual technical textbook or chapter | [Adaptive Incremental Reading](adaptive-incremental-reading/SKILL.md) | A personalized reading edition with source locations and optional deeper paths |
 | Pause, resume, close, change of host | [Session handoff](session-handoff/SKILL.md) | Exact pending decision or one verified close |
 | An experiment or animation could clarify a change | [Interactive explanation](interactive-explanation/SKILL.md) | A scoped offer, then a fresh check after authorized delivery |
 | A claim, source or grade is challenged | [Correction](correction/SKILL.md) | Revised judgment, affected records and remaining uncertainty |

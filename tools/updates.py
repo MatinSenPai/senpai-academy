@@ -127,7 +127,10 @@ def read_starter(payload, tag):
             files[path] = data
     if not {"AGENTS.md", "README.md"} <= files.keys() or files.get("VERSION", b"").strip() != tag[1:].encode():
         raise ValueError("incomplete or mismatched starter")
-    if len([p for p in files if re.fullmatch("skills/[^/]+/SKILL[.]md", p)]) != 10:
+    # Older starters contain the original ten cards. AIR adds one optional card.
+    cards = {p for p in files if re.fullmatch("skills/[^/]+/SKILL[.]md", p)}
+    cards.discard("skills/adaptive-incremental-reading/SKILL.md")
+    if len(cards) != 10:
         raise ValueError("unexpected teaching skill count")
     return files
 

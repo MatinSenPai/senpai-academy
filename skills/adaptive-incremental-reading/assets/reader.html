@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>@@PLAIN@@</title>
+<style>
+:root{color-scheme:light dark;--paper:#fbfaf6;--ink:#1d2d33;--shade:#59696a;--accent:#14665d;--wash:#edf3ef;--line:#d8e0da}
+@media(prefers-color-scheme:dark){:root{--paper:#192126;--ink:#edf2ee;--shade:#bac7c6;--accent:#8edac3;--wash:#253337;--line:#3a4b50}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:18px/2.1 Vazirmatn,"Noto Sans Arabic",Tahoma,"DejaVu Sans",sans-serif;overflow-wrap:anywhere;text-align:start}
+main,.rail{max-width:46rem;margin:auto;padding:0 1.4rem}main{padding-bottom:24vh}header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
+.rail,nav,footer{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}.rail{padding-block:.5rem;font-size:.82rem;justify-content:space-between}
+a,summary,button{color:var(--accent);cursor:pointer;text-decoration-thickness:1px;text-underline-offset:.28em}button,nav a,.rail a{border:1px solid var(--line);border-radius:.55rem;background:transparent;padding:.37em .84em;font:inherit;line-height:1.65;text-decoration:none}
+button[aria-pressed=true],button:hover,nav a:hover{background:var(--accent);color:var(--paper)}
+bdi,pre{unicode-bidi:isolate}bdi{font-family:system-ui,sans-serif;font-size:.94em}
+h1,h2,h3{line-height:1.65;text-wrap:pretty}h1{margin:2.2rem 0 .25rem;font-size:clamp(1.55rem,5vw,2.25rem)}h2{font-size:1.1rem;color:var(--accent);margin:2.6rem 0 0;border-bottom:2px solid var(--accent);padding-bottom:.5rem}
+h3{font-size:1.38rem;margin:0 0 .6rem}article,h2{scroll-margin-top:6.5rem}article{padding:1.7rem 0;border-bottom:1px solid var(--line)}p{margin:.7rem 0}.lead{font-weight:600}
+small,figcaption,#note{color:var(--shade);font-size:.84rem}nav{margin-top:1.2rem;font-size:.9rem}
+details{margin:.8rem 0;font-size:.94em}details[open]{background:var(--wash);border-radius:.6rem;padding:.65rem 1rem}summary{font-size:.94rem}
+footer{font-size:.85rem;margin-top:1.25rem}.deeper{margin-inline-start:auto}
+figure{margin:1.4rem auto;text-align:center}img{display:block;max-width:100%;height:auto;margin:auto;border-radius:.4rem}pre,.table{overflow:auto}pre{font: .9rem/1.75 monospace;background:var(--wash);text-align:left;padding:1rem;border-radius:.5rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{padding:.5rem .75rem;border-block-end:1px solid var(--line);text-align:start}th{background:var(--wash)}
+ul,ol{padding-inline-start:1.5em}li{margin-block:.35rem}[hidden]{display:none!important}
+.map{margin:1rem 0}.map h2{margin:0;padding:.65rem 1rem;text-align:center;background:var(--accent);color:var(--paper);border-radius:.7rem;font-size:1.24rem}
+.map>p{font-weight:600;line-height:1.85}
+.tree,.tree ul{list-style:none;padding:0;margin:0}
+.tree{display:grid;gap:.8rem 2rem;grid-template-columns:repeat(2,minmax(0,1fr));margin:1.3rem 0;background:linear-gradient(var(--accent),var(--accent)) center/2px 100% no-repeat}
+.tree>li{position:relative;background:var(--wash);border-radius:.7rem;padding:.8rem 1rem;margin:0;line-height:1.55;direction:ltr}
+.tree>li::before{content:"";position:absolute;right:-1rem;top:1.55rem;width:1rem;border-top:2px solid var(--accent)}
+.tree>li:nth-child(odd)::before{right:auto;left:-1rem}
+.tree>li:last-child:nth-child(odd){grid-column:1/-1}
+.tree>li:last-child:nth-child(odd)::before{left:50%;top:-.8rem;width:0;height:.8rem;border:0;border-left:2px solid var(--accent)}
+.tree strong{color:var(--accent);display:block;font-size:1.05em}
+.tree ul{border-left:2px solid var(--line);margin:.55rem 0 .15rem .35rem}
+.tree ul li{position:relative;padding-left:1rem;margin:.65rem 0}
+.tree ul li::before{content:"";position:absolute;left:0;top:.75em;width:.75rem;border-top:2px solid var(--line)}
+.tree a{font-weight:600;display:inline-block}
+.tree small{display:block;margin-top:.15rem}
+.examples article{padding:.2rem 0}.examples article>details{margin:.3rem 0}
+@media(max-width:650px){.tree{grid-template-columns:1fr;margin-left:.4rem;padding-left:1rem;background-position:left}.tree>li:nth-child(n)::before{right:auto;left:-1rem;top:1.55rem;width:1rem;height:0;border:0;border-top:2px solid var(--accent)}}
+@media(max-width:550px){body{font-size:16px}main,.rail{padding-inline:1rem}.rail{font-size:.76rem}h3{font-size:1.2rem}footer{font-size:.78rem}}
+@media print{header,nav,footer,#note,details:not([open]){display:none}body{font-size:11pt;background:white;color:black}main{max-width:none;padding:0}h2,h3{break-after:avoid}figure,tr{break-inside:avoid}pre{white-space:pre-wrap}}
+</style>
+</head>
+<body>
+<header hidden><div class="rail"><span id="count" aria-live="polite"></span><a id="revisit" hidden>مرور</a><a id="resume" hidden>ادامهٔ مطالعه</a><a href="#index">فهرست</a></div></header>
+<main>
+<h1>@@TITLE@@</h1>
+<small>@@SCOPE@@</small>
+<nav id="index" aria-label="سطح‌های مطالعه" style="scroll-margin-top:6.5rem">@@NAV@@</nav>
+@@MAP@@
+<div id="note" hidden>ذخیره در این مرورگر در دسترس نیست. پیشرفت فقط تا بستن صفحه می‌ماند.</div>
+@@BODY@@
+</main>
+<script>
+(()=>{
+const key='air-@@KEY@@',units=Array.from(document.querySelectorAll('article')),count=document.querySelector('#count'),resume=document.querySelector('#resume');
+let state={marks:{},last:''};
+const warn=()=>document.querySelector('#note').hidden=false;
+try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&saved.marks&&typeof saved.marks==='object')state=saved;localStorage.setItem(key,JSON.stringify(state))}catch(e){warn()}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch(e){warn()}};
+const digits=x=>x.toLocaleString('fa-IR');
+function refresh(){
+ const total=val=>units.filter(x=>state.marks[x.id]===val).length;
+ count.textContent=digits(total('known')+total('read'))+' از '+digits(units.length)+' بخش · '+digits(total('review'))+' برای مرور';
+ const revisit=document.querySelector('#revisit');
+ const first=units.find(x=>state.marks[x.id]==='review');
+ revisit.hidden=!first;if(first)revisit.href='#'+first.id;
+ const target=units.find(x=>x.id===state.last);
+ resume.hidden=!target;if(target)resume.href='#'+target.id;
+ for(const x of units)for(const b of x.querySelectorAll('button[data-mark]'))b.setAttribute('aria-pressed',state.marks[x.id]===b.dataset.mark?'true':'false');
+}
+units.forEach((x,i)=>{
+ const f=x.querySelector('footer');f.hidden=false;
+ const next=units.slice(i+1).find(y=>y.dataset.topic===x.dataset.topic);
+ if(next){const a=document.createElement('a');a.href='#'+next.id;a.className='deeper';a.textContent='ادامهٔ همین موضوع';f.append(a)}
+ f.addEventListener('click',e=>{
+   const m=e.target.dataset.mark;if(!m)return;
+   const old=state.marks[x.id];if(old===m)delete state.marks[x.id];else state.marks[x.id]=m;
+   state.last=old===m?x.id:(units.slice(i+1).find(y=>!state.marks[y.id])||units.find(y=>!state.marks[y.id])||units.find(y=>state.marks[y.id]==='review'))?.id||'';
+   save();refresh();
+ });
+});
+document.querySelector('#revisit').addEventListener('click',event=>{
+ const list=units.filter(x=>state.marks[x.id]==='review');
+ if(list.length){event.preventDefault();const i=list.findIndex(x=>'#'+x.id===location.hash);location.hash=list[(i+1)%list.length].id}
+});
+document.querySelector('header').hidden=false;refresh();
+const tree=document.querySelector('.tree');
+if(tree){
+ const reveal=()=>{
+   const item=units.find(x=>'#'+x.id===location.hash);
+   if(item?.closest('.examples')){
+     item.closest('.first-level').open=true;
+     item.firstElementChild.open=true;
+     item.scrollIntoView();
+   }
+ };
+ tree.addEventListener('click',e=>{
+   const link=e.target.closest('a');
+   if(link?.hash===location.hash)reveal();
+ });
+ window.addEventListener('hashchange',reveal);
+ reveal();
+}
+let timer;
+window.addEventListener('scroll',()=>{clearTimeout(timer);timer=setTimeout(()=>{
+ if(window.scrollY<80)return;
+ const current=units.find(u=>{const box=u.getBoundingClientRect();return box.top<=innerHeight*.38&&box.bottom>innerHeight*.38});
+ if(current && !['known','read'].includes(state.marks[current.id])){state.last=current.id;save();refresh()}
+},350)},{passive:true});
+})();
+</script>
+</body></html>
